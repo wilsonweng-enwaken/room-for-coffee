@@ -1,0 +1,18 @@
+# Room for Coffee · Design library
+
+Architectural precedents, finished examples and field exercises for the spaces people inhabit over coffee.
+
+[Start here](START_HERE.md) · [Principles by topic](principles.md) · [Agent-readable catalog](catalog.json) · [Room for Coffee stories](../README.md)
+
+## Cases
+
+| Story | Site | Applied architectural precedent | Daily reference | Main design topics |
+| --- | --- | --- | --- | --- |
+| [001 · A table above the books](cases/cafe-aalto.md) | Café Aalto, Helsinki, Finland | [Nordic Pavilion, Venice · early roof sections](https://drawingmatter.org/review-excerpt-68%C2%BD-degrees-sverre-fehn-and-the-nordic-pavilion/) | [The Canal Residence · slide 4](https://www.instagram.com/p/DgYYZY1DG-0/?img_index=4) | Section, enclosure and volume, Daylight and electric lighting, Human scale, furniture and clearances |
+| [002 · A waterfall on 53rd Street](cases/paley-park.md) | Paley Park, Midtown Manhattan, New York City | [La Lira Theatre Public Open Space, Ripoll · project section](https://www.pritzkerprize.com/sites/default/files/file_fields/field_files_inline/2017PritzkerPrize_ImageBook.pdf#page=10) | Separate daily reference undocumented | Site, context and thresholds, Human scale, furniture and clearances, Acoustics and environmental comfort, Section, enclosure and volume |
+| [003 · The next table is uphill](cases/indian-coffee-house.md) | Indian Coffee House, Thampanoor, Thiruvananthapuram, Kerala, India | [Seattle Central Library · Books Spiral diagram](https://rex-ny.com/project/seattle-library/) | Separate daily reference undocumented | Space planning, circulation and adjacencies, Site, context and thresholds, Human scale, furniture and clearances, Materials, assemblies and detailing |
+| [004 · A poet saves you a seat](cases/a-brasileira.md) | A Brasileira do Chiado, Lisbon, Portugal | [Centre Pompidou · public piazza and site drawings](https://www.rpbw.com/project/centre-georges-pompidou) | Separate daily reference undocumented | Accessibility and public life, Site, context and thresholds, Human scale, furniture and clearances |
+
+The four cases cover all 23 finished panels. Each case links to the built site evidence, a named precedent, the exact panel that applies the idea, and a test for another project. Daily references are dated where documented. Finished examples link to the original episode artwork.
+
+The architectural precedents include work from the laureates’ wider portfolios. Daily references may be design communication studies. Observe the site and excerpts in their original context before transferring a lesson.

@@ -1,0 +1,93 @@
+{
+  "episode": "004",
+  "source_date": "2026-12-11",
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "printed_indices": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "printed_total": 5,
+  "files": [
+    {
+      "path": "caption.txt",
+      "bytes": 1955,
+      "sha256": "e46d3c6e956f77e14ef1ba87500aefdef3608ad6fe6b4082ecee050acc6e768b"
+    },
+    {
+      "path": "reel-caption.txt",
+      "bytes": 1977,
+      "sha256": "bf76b81f829b761f334691470be52ced3cf691a4cb016b0bd130f741a30a2438"
+    },
+    {
+      "path": "alt-text.txt",
+      "bytes": 1347,
+      "sha256": "8fab344406abf3d4aa177f26448df630e2c6668f99e9342d3e0584cf5930d89e"
+    },
+    {
+      "path": "photo-credits.md",
+      "bytes": 2947,
+      "sha256": "af0128c096b03e15cffba06f980aae309d45fc00d1c42cece48f3c736d2bbbd3"
+    },
+    {
+      "path": "photo-credits.json",
+      "bytes": 7543,
+      "sha256": "49baedbd5c2770a0c5ed23580dda0d1ffba06f50fdceda9265fbba7632899637"
+    },
+    {
+      "path": "research-sources.json",
+      "bytes": 5821,
+      "sha256": "eee6adf87d3f23c77aea3b0c14b34719077132b4d1fe5ebaa4ba8a7a5f950ea5"
+    },
+    {
+      "path": "design-notes.txt",
+      "bytes": 5308,
+      "sha256": "992b402ca6a20718b394d587723f4a51bd14f0341975f2fb16c0dc80fb54c77a"
+    },
+    {
+      "path": "storyboard.json",
+      "bytes": 2976,
+      "sha256": "782eac401618bf4b3c0e15224c1f48abfb454ad5fc9426cf997959c8f33285b0"
+    },
+    {
+      "path": "motion-storyboard.json",
+      "bytes": 1009,
+      "sha256": "85fc25e07f3716f7296a1b4e4257aa4d52a9cb0d6ffc0b7ba7806267e3bbdf61"
+    },
+    {
+      "path": "photo-essay.mp4",
+      "bytes": 1548791,
+      "sha256": "607b07f980ef05693b071a6b4763d0730b49b0715e7beaba7c6f13a49fd44961"
+    },
+    {
+      "path": "panels/01_A_poet_saves_you_a_seat.png",
+      "bytes": 1483484,
+      "sha256": "3f84b29c35d1591ce62d76a0073ad5ae05bab294fa4e400ca3b480e59af444a2"
+    },
+    {
+      "path": "panels/02_Coffee_came_first.png",
+      "bytes": 1278456,
+      "sha256": "3dceaf854b51714ff9be6b3f4d0966a22b98f08b1ee82ebbf1cebbcb8bd577b1"
+    },
+    {
+      "path": "panels/03_Count_the_chairs.png",
+      "bytes": 136877,
+      "sha256": "86d1685fb5f3ec5a34c7b109fae70cf29b675508a6169b167f330b884e9c22c4"
+    },
+    {
+      "path": "panels/04_Take_the_other_seat.png",
+      "bytes": 1740124,
+      "sha256": "fdcc362abe8a1b455198586a5fb33593b46aef8da765444490fd5de00bba1dee"
+    },
+    {
+      "path": "panels/05_Read_an_empty_chair.png",
+      "bytes": 129732,
+      "sha256": "5ff00c06d7da350f224994a4a6d2f5909abd254dc9e31b3cb3c62a870d0ed48b"
+    }
+  ]
+}

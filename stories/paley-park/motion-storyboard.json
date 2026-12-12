@@ -1,0 +1,47 @@
+{
+  "series": "Room for Coffee",
+  "episode": "002",
+  "location": "Paley Park, Midtown Manhattan, New York City",
+  "format": "Stationary photographic essay with direct cuts",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "cards": [
+    {
+      "position": 1,
+      "hold": 4.75,
+      "headline": "A waterfall on 53rd Street",
+      "source_png": "instagram/01_A_waterfall_on_53rd_Street.png"
+    },
+    {
+      "position": 2,
+      "hold": 5.75,
+      "headline": "Leave the sidewalk",
+      "source_png": "instagram/02_Leave_the_sidewalk.png"
+    },
+    {
+      "position": 3,
+      "hold": 5.75,
+      "headline": "Pick your distance",
+      "source_png": "instagram/03_Pick_your_distance.png"
+    },
+    {
+      "position": 4,
+      "hold": 6.5,
+      "headline": "The wall you hear",
+      "source_png": "instagram/04_The_wall_you_hear.png"
+    },
+    {
+      "position": 5,
+      "hold": 7.0,
+      "headline": "Cut through the park",
+      "source_png": "instagram/05_Cut_through_the_park.png"
+    },
+    {
+      "position": 6,
+      "hold": 6.5,
+      "headline": "Try two listening spots",
+      "source_png": "instagram/06_Try_two_listening_spots.png"
+    }
+  ]
+}

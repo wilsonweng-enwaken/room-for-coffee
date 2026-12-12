@@ -1,0 +1,54 @@
+Room for Coffee 004
+A poet saves you a seat
+A Brasileira do Chiado, Lisbon, Portugal  ·  11 December 2026
+
+The question
+
+What makes an empty chair look available? On Rua Garrett a bronze poet sits at a small café table. A second bronze chair beside him is empty. Someone on their way through Chiado can step into the group, take the seat and appear in a photograph with Fernando Pessoa. That single change of position carries the episode.
+
+Why here
+
+This was a real meeting place for Pessoa. A Brasileira opened as a shop selling Brazilian coffee in 1905, and a coffee room followed in 1908. In a letter dated 10 July 1913, Pessoa asks for two men to meet him at the café between three and four on Sunday to collect letters of introduction. On 13 June 1988, the centenary of his birth, Lisbon unveiled Lagoa Henriques’s bronze outside the café. A municipal history and a visitor’s published account document the custom of sitting beside the poet for a photograph.
+
+Pessoa’s letter no. 17, p. 313
+https://docs.revistasdeideias.net/extras/0000000304.pdf#page=13
+The café’s historical account
+https://www.abrasileira.pt/history/?lang=en
+Lisbon municipal history, pp. 30–37
+https://www.lisboa.pt/fileadmin/informacao/publicacoes/revista_lisboa/Revista_Lisboa_23.pdf#page=31
+A visitor’s account and photograph, fig. 3
+https://textjournal.scholasticahq.com/api/v1/articles/25400-literary-tourism-readers-writers-and-being-there.pdf#page=5
+Lisbon Municipal Archive unveiling record
+https://arquivomunicipal3.cm-lisboa.pt/X-arqWeb/Result.aspx?id=3980571&type=PCD
+
+The design archive
+
+In the Paris Centre Pompidou, Renzo Piano and Richard Rogers devoted half the site to a piazza. In the architects’ drawings, the area a passerby can occupy matters as much to the project as the building. The archive indexes this work under Piano (P1998-02) and Rogers (P2007-01). The square in Paris and the chair in Lisbon make an editorial comparison across scales.
+
+On frame 3, both chairs have equal graphic weight. A hat and shoulders fill one of them. You can see the background through the other. On the next frame, a real visitor occupies the place the diagram left open. Following that change in two pictures shows what the unoccupied part of a design can do.
+
+Studio project and drawings
+https://www.rpbw.com/project/centre-georges-pompidou
+Pritzker laureate archives
+https://www.pritzkerprize.com/laureates/1998
+https://www.pritzkerprize.com/laureates/2007
+
+Five frames
+
+1. A poet saves you a seat. The full seating group comes before the history, so the reader can spot the free chair. The opening names the café, city and poet.
+2. Coffee came first. A documented 1992 street photograph places the table outside a working café. Two printed dates separate the coffee shop’s opening from the arrival of its coffee room.
+3. Count the chairs. The camera gives way to a small overhead study. It describes the relationship between the chairs and the table. The geometry is schematic.
+4. Take the other seat. Two independent photographs make the difference between a vacant chair and an occupied one visible. João Carvalho photographed the empty chair in 2011. Pedro Ribeiro Simões photographed a visitor in 2003. The sequence is an editorial comparison of separate moments.
+5. Read an empty chair. Outside another café, pick a seat, look at the direction it faces, and trace a path to it from the pavement. Which signal made it look available?
+
+Visual language and editing
+
+The pages use the spacing of a literary title page, a double rule, an italic serif and a small place line. These choices tie the typography to the poet and keep the story legible at phone size. Green-black picks up the bronze patina and painted storefront, with brass in the table symbol and burgundy for the open-ended question. The photographs retain their visible differences in season, daylight and camera. Each was individually cropped and given a small brightness and saturation adjustment. The portrait pair holds both people’s faces, a seat, and the pavement in view across the two images.
+
+Each card is 1080 × 1350 (4:5). The silent 40-second photo essay holds the same five compositions edge to edge. The drawings can be edited as vectors and every text element remains live in the SVGs. The photographs are embedded. Baskerville and Gill Sans are the preferred faces; Georgia and Helvetica Neue/Arial are set as fallbacks.
+
+Open Gallery.html for a local preview. The instagram folder contains the five PNGs in posting order. Caption.txt, Reel_caption.txt and Alt_text.txt accompany the exports. The photos folder holds the four source JPEGs. Photo_credits.md and Photo_credits.json give source links, dates, creator credits, the licence on each photograph and the terms for adapted panels. Carry the photographer and sculptor credits with the post.
+
+Rebuilding
+
+With Node.js and the sharp package installed, run node render.mjs from this episode folder to regenerate the graded photographs, SVGs and PNGs. The layouts and line breaks are in render.mjs. Storyboard.json contains the narrative and accessibility text. Image_selection.json defines source crops and colour grades. See motion_src/Rebuild.md to regenerate the matching video. Research_and_design.xlsx records the source evidence and design decisions.

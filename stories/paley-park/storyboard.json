@@ -1,0 +1,59 @@
+{
+  "series": "Room for Coffee",
+  "episode": "002",
+  "title": "A waterfall on 53rd Street",
+  "place": "Paley Park, Midtown Manhattan, New York City",
+  "date": "2026-12-09",
+  "panels": [
+    {
+      "slug": "01_A_waterfall_on_53rd_Street",
+      "headline": "A waterfall on 53rd Street",
+      "body": "Where would you take a coffee break in Midtown Manhattan? Follow the sound of water into Paley Park.",
+      "alt": "A summer photograph shows people seated under honey locust trees at Paley Park in Midtown Manhattan, with the waterfall behind them. The cover asks where to take a coffee break on 53rd Street.",
+      "photos": [
+        "courtyard"
+      ]
+    },
+    {
+      "slug": "02_Leave_the_sidewalk",
+      "headline": "Leave the sidewalk",
+      "body": "A refreshment stand sits at the entrance. Bring a coffee through the gate. From 53rd Street you can already see the white sheet of water at the back.",
+      "alt": "A March 2008 photograph looks between open iron gates. Three shallow steps, trees and a path lead to the bright wall of water. Text identifies the entrance refreshment stand and credits the landscape to Zion & Breen Associates in 1967.",
+      "photos": [
+        "entrance"
+      ]
+    },
+    {
+      "slug": "03_Pick_your_distance",
+      "headline": "Pick your distance",
+      "body": "Wire chairs sit loose beneath honey locusts. Pull one up to a table. Or pick a different spot and hear the park from there.",
+      "alt": "A line of white wire chairs and round tables runs beside an ivy-covered brick wall. The waterfall appears at the far left. Two small drawings identify the loose chair and café table.",
+      "photos": [
+        "chairs"
+      ]
+    },
+    {
+      "slug": "04_The_wall_you_hear",
+      "headline": "The wall you hear",
+      "body": "Water falls 20 feet at the back of the park. Its steady rush helps mask traffic. The street is still there, but another sound has come forward.",
+      "alt": "Close view of Paley Park’s curtain of water splashing into a narrow trough. The text gives the height of the complete waterwall as 20 feet or around 6.1 metres. The caption includes a link to an on-site recording.",
+      "photos": [
+        "water"
+      ]
+    },
+    {
+      "slug": "05_Cut_through_the_park",
+      "headline": "Cut through the park",
+      "body": "Viewed from the side, a small rise, a canopy of trees and a wall of water define a place to sit between buildings.",
+      "alt": "An original longitudinal section reads from left to right. A sidewalk rises into the park, a seated person rests under a tree canopy, and the water falls down the rear wall. The interpretive diagram is not to scale.",
+      "photos": []
+    },
+    {
+      "slug": "06_Try_two_listening_spots",
+      "headline": "Try two listening spots",
+      "body": "On your next coffee break, pause at the entrance of a public space, then sit farther inside. Close your eyes for ten seconds at each spot. Which sound comes forward? Which one recedes?",
+      "alt": "A field exercise marks two listening positions, one at an entrance and one farther inside. It asks the reader to listen for ten seconds at each and name the sound that comes forward.",
+      "photos": []
+    }
+  ]
+}

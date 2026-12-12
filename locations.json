@@ -1,0 +1,70 @@
+[
+  {
+    "id": "cafe-aalto",
+    "episode": "001",
+    "title": "A table above the books",
+    "place": "Café Aalto, Helsinki, Finland",
+    "label": "Café Aalto · Helsinki",
+    "date": "2026-12-07",
+    "coordinates": [
+      24.94333,
+      60.1678
+    ],
+    "location_source": "https://en.wikipedia.org/wiki/Kirjatalo",
+    "place_source": "https://palvelukartta.hel.fi/en/unit/56482",
+    "summary": "A seat on the bookstore gallery has a low ceiling overhead and a view into a tall public room.",
+    "gallery": "stories/cafe-aalto/README.md",
+    "frame_count": 6
+  },
+  {
+    "id": "paley-park",
+    "episode": "002",
+    "title": "A waterfall on 53rd Street",
+    "place": "Paley Park, Midtown Manhattan, New York City",
+    "label": "Paley Park · New York",
+    "date": "2026-12-09",
+    "coordinates": [
+      -73.97522,
+      40.76009
+    ],
+    "location_source": "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700040697",
+    "place_source": "https://www.paleypark.org/vistorinfo",
+    "summary": "A waterfall a few steps off East 53rd Street changes what you hear from a coffee table.",
+    "gallery": "stories/paley-park/README.md",
+    "frame_count": 6
+  },
+  {
+    "id": "indian-coffee-house",
+    "episode": "003",
+    "title": "The next table is uphill",
+    "place": "Indian Coffee House, Thampanoor, Thiruvananthapuram, Kerala, India",
+    "label": "Indian Coffee House · Kerala",
+    "date": "2026-12-10",
+    "coordinates": [
+      76.94839,
+      8.48861
+    ],
+    "location_source": "https://culturalheritage.coop/sites-and-elements/tangible-cooperatives/indian-coffee-house",
+    "place_source": "https://culturalheritage.coop/sites-and-elements/tangible-cooperatives/indian-coffee-house",
+    "summary": "At Laurie Baker’s Indian Coffee House, the aisle climbs around a central core and each booth stays level.",
+    "gallery": "stories/indian-coffee-house/README.md",
+    "frame_count": 6
+  },
+  {
+    "id": "a-brasileira",
+    "episode": "004",
+    "title": "A poet saves you a seat",
+    "place": "A Brasileira do Chiado, Lisbon, Portugal",
+    "label": "A Brasileira · Lisbon",
+    "date": "2026-12-11",
+    "coordinates": [
+      -9.14205,
+      38.71069
+    ],
+    "location_source": "https://en.wikipedia.org/wiki/Caf%C3%A9_A_Brasileira",
+    "place_source": "https://www.abrasileira.pt/history/?lang=en",
+    "summary": "An empty bronze chair beside Fernando Pessoa lets a passerby join a café table in Chiado.",
+    "gallery": "stories/a-brasileira/README.md",
+    "frame_count": 5
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "series": "Room for Coffee",
+  "episode": "001",
+  "title": "A table above the books",
+  "place": "Café Aalto, Helsinki, Finland",
+  "canvases": [
+    1080,
+    1350
+  ],
+  "panels": [
+    {
+      "slug": "01_A_table_above_the_books",
+      "headline": "A table above the books",
+      "body": "Café Aalto, Helsinki. How do you give a coffee table a corner of its own inside a busy bookshop?",
+      "alt": "Cover of Room for Coffee, a Helsinki case study. A documentary photograph introduces the Academic Bookstore and its gallery. The headline asks how a café can make a place to sit inside the bookshop.",
+      "photos": [
+        "roof"
+      ]
+    },
+    {
+      "slug": "02_A_seat_at_the_edge",
+      "headline": "A seat at the edge",
+      "body": "Café Aalto occupies the bookstore’s lower gallery. You can leave the browsing floor, take a seat and still see across the hall.",
+      "alt": "A 2014 photograph shows Café Aalto’s occupied tables, dark chairs and low ceiling beside a brass handrail. In a second photograph, the marble gallery edge gives way to the tall bookstore hall. The café occupies the lower gallery.",
+      "photos": [
+        "cafe",
+        "edge"
+      ]
+    },
+    {
+      "slug": "03_Where_the_light_enters",
+      "headline": "Where the light enters",
+      "body": "Three prism-shaped skylights bring daylight into the central hall. The café shares that light-filled space from the side.",
+      "alt": "A photograph looks into the tall bookstore hall, with angular skylights overhead and pale gallery edges below. A drawn prism directs attention to the shape that admits daylight.",
+      "photos": [
+        "hall"
+      ]
+    },
+    {
+      "slug": "04_See_it_in_section",
+      "headline": "See it in section",
+      "body": "Imagine slicing vertically through the room. The gallery gives the café its own floor. The opening beside it keeps the hall in view.",
+      "alt": "An original schematic section, labelled not to scale, places a café table beside the open hall, above the browsing floor. Arrows mark a view across the hall and daylight entering from a roof prism. A seated figure establishes scale.",
+      "photos": []
+    },
+    {
+      "slug": "05_The_furniture_had_a_past",
+      "headline": "The furniture had a past",
+      "body": "Alvar Aalto’s bookstore opened in 1969. When Roy Mänttäri designed the café that opened in 1986, some furniture came from the former café in Helsinki’s Rautatalo building.",
+      "alt": "A photographic detail of the café interior accompanies two dates. Alvar Aalto’s bookstore opened in 1969. The Roy Mänttäri café opened in 1986 and reused furniture from the nearby Rautatalo café. The photograph documents the interior as a whole.",
+      "photos": [
+        "cafe"
+      ]
+    },
+    {
+      "slug": "06_Try_it_with_one_chair",
+      "headline": "Try it with one chair",
+      "body": "In a room you know, try a chair in the middle and then at the edge, facing the room. From which seat can you see the room without having to pull your feet in when someone walks past?",
+      "alt": "Two original plan sketches show the same chair and table in different positions. In one, the route passes close to the seat. In the other, the chair sits at an edge looking into the room, with the route passing beside it. This is a small-space exercise.",
+      "photos": []
+    }
+  ]
+}

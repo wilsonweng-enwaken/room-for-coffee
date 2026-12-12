@@ -1,0 +1,27 @@
+# Start here · Room for Coffee design library
+
+Use these records to study the design of real spaces and learn how to explain a spatial decision with a photograph, sketch or diagram. The archive carries the evidence and reasoning between projects and agents.
+
+## Read a case for the problem you have
+
+1. Open the [principles index](principles.md) and name the spatial decision you are trying to make.
+2. Choose a comparable case from the [case index](README.md). Read the built site evidence, the architectural precedent and any separate daily reference. A dated daily reference can help with the way you draw the idea.
+3. Open the exact finished panel. Read **Transfer to another space**, **Try it** and **Evidence** together. Match conditions such as occupancy, climate, scale and operating hours before deciding what transfers.
+4. Make a quick plan, section or mock-up for the new brief. Check it with a real route, seat, surface, light source or listening position. Record what would require a site survey or a performance test.
+5. Verify local requirements, user needs and actual dimensions. Test assumptions that affect access, building performance and operations.
+
+## Capture a new study
+
+| Record | What to save |
+| --- | --- |
+| Site | Place, use, documented authorship, observation date, spatial question and source |
+| Precedent | Architect or team, project, date, exact drawing or photograph, source link and what was learned |
+| Daily reference | Exact link and frame or timestamp, creator, date checked, observed technique and relevance |
+| Application | Finished panel number and file, principle, what the reader can see, what the case suggests and what needs checking |
+| Review | Test in a second space, refinements from feedback, image credits, reuse terms and the verified portfolio revision |
+
+Keep missing creator, date or daily-link attribution explicit. Link to original source images unless their reuse terms are documented. Use original analysis and credited episode artwork for examples.
+
+## Read the structured catalog
+
+[catalog.json](catalog.json) supplies stable category IDs, practice references and one record per episode. Each episode has daily, precedent and applications records. An application identifies the exact panel path, category IDs, evidence type, illustrated observation and its limits. Paths in the catalog are relative to the repository root. The galleries contain original captions and image credits.

@@ -1,0 +1,59 @@
+{
+  "series": "Room for Coffee",
+  "episode": "003",
+  "date": "2026-12-10",
+  "title": "The next table is uphill",
+  "place": "Indian Coffee House, Thampanoor, Thiruvananthapuram, Kerala, India",
+  "panels": [
+    {
+      "slug": "01_The_next_table_is_uphill",
+      "headline": "The next table is uphill",
+      "body": "At Indian Coffee House in Thiruvananthapuram, looking for a free table takes you up a spiral.",
+      "alt": "A photograph taken inside Indian Coffee House shows a curving aisle on the left, occupied dark booths stepping up along the wall at right, and daylight entering through stepped brick openings. The headline reads The next table is uphill.",
+      "photos": [
+        "ramp"
+      ]
+    },
+    {
+      "slug": "02_Across_from_the_station",
+      "headline": "Across from the station",
+      "body": "In Thampanoor, opposite the central railway station, a red-brick tower houses a workers’ coffee cooperative. Architect Laurie Baker wrapped its dining room around a central core.",
+      "alt": "Street photograph of the Indian Coffee House. Its curved red-brick façade rises in bands of triangular openings above shop signs and pedestrians. Text places it across from the central railway station in Thampanoor.",
+      "photos": [
+        "exterior"
+      ]
+    },
+    {
+      "slug": "03_Follow_the_curve",
+      "headline": "Follow the curve",
+      "body": "The aisle winds up around the central core. Built-in tables follow the outside wall. Walk past an occupied table and the next one is a little higher.",
+      "alt": "A plan of one turn shows a central core, a dashed route around it and three example booths along the outer wall. The numbers repeat below on an unrolled rising line, showing that the next table is higher. The drawings are schematic.",
+      "photos": []
+    },
+    {
+      "slug": "04_Pull_in_for_coffee",
+      "headline": "Pull in for coffee",
+      "body": "The aisle slopes. Each pair of benches stands on a level platform beside it, with a table between them. People can keep walking past.",
+      "alt": "A server wearing a white uniform turns toward customers in a fixed booth. Beyond him the wall curves away. An original plan sketch places two benches facing a table and an aisle along their open ends.",
+      "photos": [
+        "booth"
+      ]
+    },
+    {
+      "slug": "05_Light_through_brick",
+      "headline": "Light through brick",
+      "body": "Gaps in the brickwork form a screen called a jaali. Air and daylight pass through the wall beside the tables.",
+      "alt": "A close crop of the curved red façade shows rows of stepped triangular openings in the brick. An enlarged schematic repeats the openings. Text identifies the screen as a jaali and explains that it admits daylight and air.",
+      "photos": [
+        "brick"
+      ]
+    },
+    {
+      "slug": "06_Try_it_at_your_table",
+      "headline": "Try it at your table",
+      "body": "At the next café you visit, trace the route someone takes from the door to a seat. Where can they pause to greet a friend while another person walks past?",
+      "alt": "A short observation exercise pairs a simple plan of a café table with an invitation to trace a walking route and a place to pause. The plan illustrates the exercise.",
+      "photos": []
+    }
+  ]
+}

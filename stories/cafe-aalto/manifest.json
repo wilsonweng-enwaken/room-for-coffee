@@ -1,0 +1,99 @@
+{
+  "episode": "001",
+  "source_date": "2026-12-07",
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "printed_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "printed_total": 6,
+  "files": [
+    {
+      "path": "caption.txt",
+      "bytes": 1563,
+      "sha256": "b8c2c6d95da6b59364b8a5fd17c2c70620a882252a98bb3c0dc67ca72f9156b6"
+    },
+    {
+      "path": "reel-caption.txt",
+      "bytes": 1437,
+      "sha256": "84a5d2becd6cbca9c4c54ab04eab31ed66a008cfcb6260e175eeac057d66ba16"
+    },
+    {
+      "path": "alt-text.txt",
+      "bytes": 1513,
+      "sha256": "cbd38bb8f43f264a263fb06948bf4e25e26e6dfcff6d898e391b69fc075f2815"
+    },
+    {
+      "path": "photo-credits.md",
+      "bytes": 1952,
+      "sha256": "1e28c8244a737eb154ffd62d28c353fb3426a682af6ca96e93713f85cebc7c48"
+    },
+    {
+      "path": "photo-credits.json",
+      "bytes": 4775,
+      "sha256": "c063976f52d98a85101b12c15b1e42d058b96388e56c7326a41d006587d4988d"
+    },
+    {
+      "path": "research-sources.json",
+      "bytes": 3290,
+      "sha256": "33c591db4e6d18bad667e8cd6a4a41e229f479b5d7c70031ce758386e4d33025"
+    },
+    {
+      "path": "design-notes.txt",
+      "bytes": 4237,
+      "sha256": "320f82588310e9efc2c685cb5e598be443ad23c37144aaea4a24ee577568c2e9"
+    },
+    {
+      "path": "storyboard.json",
+      "bytes": 3399,
+      "sha256": "ff98e88c1ec5267a3f80672a57c7473136c39ba3cb89ef69b295a06f4f8e1d16"
+    },
+    {
+      "path": "motion-storyboard.json",
+      "bytes": 1169,
+      "sha256": "eac0151d17cbfff836af23e15025bf80a1bd162d7194d30dc6c41c61d745630b"
+    },
+    {
+      "path": "photo-essay.mp4",
+      "bytes": 1528942,
+      "sha256": "70af6675eaa277e3f4e674813faba0b27b3dd3ab71a2d998728ee88ea1dd2869"
+    },
+    {
+      "path": "panels/01_A_table_above_the_books.png",
+      "bytes": 1360931,
+      "sha256": "d7a03ddaacad7d0eba709b55843896067e90ea64fa8669339eadb39437b591f9"
+    },
+    {
+      "path": "panels/02_A_seat_at_the_edge.png",
+      "bytes": 1510151,
+      "sha256": "d82bfbffd307da30a27308d7592d60bfbf632d320893d1161dbf453dc8ce41a9"
+    },
+    {
+      "path": "panels/03_Where_the_light_enters.png",
+      "bytes": 965825,
+      "sha256": "76b4d5ba607450a71df032fd3cc939cb92c509ceecbf8e4c857ef2b0c691eb45"
+    },
+    {
+      "path": "panels/04_See_it_in_section.png",
+      "bytes": 113354,
+      "sha256": "631150e175cd76619ab35a92ff6a4df98b5c9884997d9dd6818de9ad8fdbf2da"
+    },
+    {
+      "path": "panels/05_The_furniture_had_a_past.png",
+      "bytes": 1233876,
+      "sha256": "2bf6aa7804fd4c244d0efb436b2a15f1e8ffa0141fe4b81c18b0b04056cc4cb5"
+    },
+    {
+      "path": "panels/06_Try_it_with_one_chair.png",
+      "bytes": 121992,
+      "sha256": "0c677547505f81fa73be481a83fbefa0e7a37155f9ac08acd8fb49aed284fff7"
+    }
+  ]
+}

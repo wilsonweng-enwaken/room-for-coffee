@@ -1,0 +1,26 @@
+ROOM FOR COFFEE 003
+The next table is uphill
+Indian Coffee House · Thampanoor, Thiruvananthapuram, Kerala, India
+10 December 2026
+
+THE WALK TO A TABLE
+Opposite Thiruvananthapuram’s central railway station, a workers’ coffee cooperative occupies Laurie Baker’s curved brick building. A visitor looking for a table follows the rising aisle. Booths occupy level platforms on the outer edge, close to the perforated wall. A photograph shows benches taking successive steps up the building while the aisle continues on its slope. The booth beside that aisle is the place to sit with another person and set down a cup.
+https://culturalheritage.coop/sites-and-elements/tangible-cooperatives/indian-coffee-house
+https://www.re-thinkingthefuture.com/case-studies/a2385-indian-coffee-house-by-laurie-baker-neo-vernacular-architecture-of-india/
+
+THE ARCHIVE STUDY
+The Seattle Central Library by OMA and LMN organises part of its collection along the Books Spiral. The project team’s Book Spiral diagram, catalogued as P2000-09 in the design archive under Rem Koolhaas, makes the continuity of the route visible. Rem Koolhaas received the 2000 Pritzker Architecture Prize; the library is an example from his broader portfolio. Seattle supplies an analytical precedent for drawing the café. The Kerala building is by Laurie Baker.
+https://rex-ny.com/project/seattle-library/
+https://www.spl.org/hours-and-locations/central-library/central-library-highlights
+
+Frame three applies the idea. First, see where the aisle turns around the core. Then imagine unrolling that turn. Three numbered example tables reappear on a rising line in the same order. The gap in the plan separates the two ends of the illustrated turn. Numbers are editorial examples. The drawing illustrates relative positions and makes no claim about dimensions or gradients.
+
+PHOTOGRAPHY AND GRAPHIC DESIGN
+The first view starts in the dining room, where someone is walking past occupied booths. The street view follows, connecting the interior curve to the red-brick frontage. A server and a booth establish human scale. A detail of the stepped openings explains the brick screen, or jaali, that admits daylight and air beside the diners. The photographs were taken in different years. The source table records the known date or dating basis for each.
+
+Brick-red text and stepped cutouts pick up a form visible in the photographs. A contrasting indigo page signals the switch from an observed scene to a schematic. Warm paper and unhurried serif headlines make the short observations readable on a phone. The last drawing asks the reader to watch the point where someone leaves a route to take a seat.
+
+SOURCES AND FILES
+Published accounts differ on the construction date, so the carousel describes the place through attributed architectural features and documented photographs. The original drawing scales and exact booth positions were unavailable for this study. Source links and specific claims are recorded in Research_and_design.xlsx and Research_sources.json.
+
+Upload the six numbered PNGs in instagram/ in order. Caption.txt includes the copy, hashtags and credits. Alt_text.txt gives a description per panel. The silent MP4 shares the same 1080 × 1350 frame and has its own Reel_caption.txt. The gallery works offline after the full pack is extracted. The six SVGs in editable/ contain live type, vector artwork and embedded photo crops. The retained photographic sources in photos/ are verified 960-pixel Wikimedia renditions. Photo_credits.json links the full-size repository originals. The digital grades are in graded/ and the build instructions for the video are in motion_src/Rebuild.md. Run node render.mjs with Node.js and Sharp available to regenerate the artwork. The layouts use Georgia, Helvetica Neue and Courier New.

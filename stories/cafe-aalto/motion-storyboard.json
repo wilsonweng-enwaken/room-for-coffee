@@ -1,0 +1,47 @@
+{
+  "series": "Room for Coffee",
+  "episode": "001",
+  "location": "Café Aalto, Helsinki, Finland",
+  "format": "Silent photographic essay with direct cuts",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "cards": [
+    {
+      "position": 1,
+      "hold": 4.75,
+      "headline": "A table above the books",
+      "source_png": "instagram/01_A_table_above_the_books.png"
+    },
+    {
+      "position": 2,
+      "hold": 5.25,
+      "headline": "A seat at the edge",
+      "source_png": "instagram/02_A_seat_at_the_edge.png"
+    },
+    {
+      "position": 3,
+      "hold": 5.75,
+      "headline": "Where the light enters",
+      "source_png": "instagram/03_Where_the_light_enters.png"
+    },
+    {
+      "position": 4,
+      "hold": 7,
+      "headline": "See it in section",
+      "source_png": "instagram/04_See_it_in_section.png"
+    },
+    {
+      "position": 5,
+      "hold": 6,
+      "headline": "The furniture had a past",
+      "source_png": "instagram/05_The_furniture_had_a_past.png"
+    },
+    {
+      "position": 6,
+      "hold": 6,
+      "headline": "Try it with one chair",
+      "source_png": "instagram/06_Try_it_with_one_chair.png"
+    }
+  ]
+}

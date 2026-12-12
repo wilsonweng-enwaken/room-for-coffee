@@ -1,0 +1,47 @@
+{
+  "series": "Room for Coffee",
+  "episode": "003",
+  "location": "Indian Coffee House, Thampanoor, Thiruvananthapuram, Kerala, India",
+  "format": "Stationary photographic essay with direct cuts",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "cards": [
+    {
+      "position": 1,
+      "hold": 5,
+      "headline": "The next table is uphill",
+      "source_png": "instagram/01_The_next_table_is_uphill.png"
+    },
+    {
+      "position": 2,
+      "hold": 6.5,
+      "headline": "Across from the station",
+      "source_png": "instagram/02_Across_from_the_station.png"
+    },
+    {
+      "position": 3,
+      "hold": 7.5,
+      "headline": "Follow the curve",
+      "source_png": "instagram/03_Follow_the_curve.png"
+    },
+    {
+      "position": 4,
+      "hold": 6,
+      "headline": "Pull in for coffee",
+      "source_png": "instagram/04_Pull_in_for_coffee.png"
+    },
+    {
+      "position": 5,
+      "hold": 6.25,
+      "headline": "Light through brick",
+      "source_png": "instagram/05_Light_through_brick.png"
+    },
+    {
+      "position": 6,
+      "hold": 6.75,
+      "headline": "Try it at your table",
+      "source_png": "instagram/06_Try_it_at_your_table.png"
+    }
+  ]
+}

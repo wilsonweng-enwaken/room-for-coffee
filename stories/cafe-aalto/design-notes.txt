@@ -1,0 +1,32 @@
+ROOM FOR COFFEE
+Architecture from a seat at the table
+
+A working title for a series about the rooms, corners and thresholds where people stop for coffee. “Room” can mean a physical space or the time someone makes for a break. A kitchen window, a library landing and a public courtyard can all belong. Two other possible mastheads are Coffee, in Section for a more architectural voice, and Where We Sit for a more personal one.
+
+The first question in an episode is one a person could answer from a seat. What can I see? Where does the queue pass? Where can I put my bag? Follow one decision through a real photograph, a simple drawing and a small test readers can try. The subject determines how many frames that takes.
+
+001   A TABLE ABOVE THE BOOKS
+Café Aalto · Helsinki, Finland · 7 December 2026
+
+Start with a problem of scale. From the sales floor, the Academic Bookstore reads as a tall public hall. Up on the lower gallery, a café customer has a ceiling close overhead. Turn toward the rail and the bookstore opens out to the side. That change of view is the episode’s subject.
+
+A timeline keeps the two commissions clear. The bookstore, designed by Alvar Aalto, opened in 1969. Roy Mänttäri was the architect for Café Aalto, which opened on 16 November 1986. Part of its furniture came from the earlier Rautatalo café. The 2014 photographs document the room’s arrangement. The carousel makes no provenance claim for any individual chair shown.
+https://visit.alvaraalto.fi/en/destinations/academic-bookstore/
+https://www.cafeaalto.fi/story-eng
+
+WHAT WE LEARNED FROM THE CANAL RESIDENCE
+In the fourth image of Studio CognitivePulse’s Instagram carousel, a frontal canal-house render occupies the lower part of the poster. The row of houses and the water read first. A small plan and section float in the pale sky above the roof. Dotted leaders guide the eye between the drawing and the building. The spacing lets the viewer switch from seeing a house from across the water to asking how it is put together. The studio calls the images conceptual renders.
+
+Frame three uses that relationship twice. A reader first sees the roof from a shopper’s standing height, then follows a dotted line from a real glass prism to its simplified outline. Frame four turns the idea through 90 degrees and slices the room vertically. One seated figure is enough to connect café floor, ceiling and sightline. The linework is original and interpretive. Nothing is dimensioned or traced from an architect’s construction drawing.
+https://www.instagram.com/p/DgYYZY1DG-0/?img_index=4
+
+FROM THE AWARD ARCHIVE
+Sverre Fehn, 1997 Pritzker Architecture Prize. His Nordic Pavilion in Venice uses deep crossing roof beams to diffuse daylight. Fehn explored the roof in early sections. That suggested a specific way to look at Helsinki: start at the opening where light enters and draw down to the person who occupies the room. Aalto’s prismatic roof openings and Fehn’s concrete grid use different forms. Fehn supplies the analytical method for frames three and four. The case itself is by Aalto and Mänttäri.
+https://www.pritzkerprize.com/laureates/1997
+https://drawingmatter.org/review-excerpt-68%C2%BD-degrees-sverre-fehn-and-the-nordic-pavilion/
+
+VISUAL DECISIONS
+Museum photographs keep the bright marble, dark chairs and brass rails recognisable. Small tone and saturation adjustments bring the photographs together. Warm paper carries the text, while rust marks the observed skylight, daylight and routes. A deep green page signals a pause to read the building in section. The last two plan sketches translate the question back to a chair and table the reader can move today.
+
+PRODUCTION
+Six 1080 × 1350 carousel frames and a silent photo essay use the same composition. All four original photographs were taken on 8 July 2014. Full credits and links are in Photo_credits.json. The six SVGs in editable/ contain live text, vector diagrams and embedded photographic crops. Typography uses Helvetica Neue, Baskerville and Courier New. render.mjs regenerates the artwork with Node.js and sharp. The photographed originals are in photos/ and the individual digital grades are in graded/. See motion_src/Rebuild.md for the video.

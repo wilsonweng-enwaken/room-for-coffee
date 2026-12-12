@@ -1,0 +1,656 @@
+{
+  "version": 1,
+  "checked": "2026-12-12",
+  "series": "Room for Coffee",
+  "scope": "Architectural precedent and panel studies for spaces people inhabit over coffee.",
+  "categories": [
+    {
+      "id": "site-and-thresholds",
+      "title": "Site, context and thresholds",
+      "question": "Study where a visitor first notices the destination, how the street connects to it and what changes on entry.",
+      "test": "Draw the street edge, first visible or audible cue, entrance condition and first stopping point. Check more than one approach."
+    },
+    {
+      "id": "program-and-circulation",
+      "title": "Space planning, circulation and adjacencies",
+      "question": "Map activities and who needs to move between them, including diners, staff and people passing through.",
+      "test": "Draw the diner and staff paths separately. Sketch the queue, seats and service points together, then test the overlap at busy times."
+    },
+    {
+      "id": "section-and-volume",
+      "title": "Section, enclosure and volume",
+      "question": "Compare floor and ceiling levels, overhead enclosure and views between spaces at an occupant’s eye level.",
+      "test": "Cut a section through one important route or seat. Mark what can be seen, what provides cover and where volume opens up."
+    },
+    {
+      "id": "furniture-and-clearances",
+      "title": "Human scale, furniture and clearances",
+      "question": "Lay out furniture with the body, the direction a chair faces and the space people need when the chair is occupied.",
+      "test": "Draw occupied and unoccupied layouts, including a pulled-out chair and a passing person. Check service access and the applicable clearances."
+    },
+    {
+      "id": "materials-and-assembly",
+      "title": "Materials, assemblies and detailing",
+      "question": "Study what a material does as an assembly, including openings, contact surfaces, weathering and maintenance.",
+      "test": "Draw one representative detail. Check how it is made, cleaned and repaired, and what evidence supports its claimed performance."
+    },
+    {
+      "id": "daylight-and-lighting",
+      "title": "Daylight and electric lighting",
+      "question": "Follow light from its source through the opening, screen or fixture to the surfaces and people it serves.",
+      "test": "Compare daylight and electric light at the task and at eye level. Check orientation, time of day, glare, controls and the light needed after dark."
+    },
+    {
+      "id": "acoustics-and-comfort",
+      "title": "Acoustics and environmental comfort",
+      "question": "Compare how sound, shade, air and temperature vary between places a person can choose to occupy.",
+      "test": "Listen at comparable positions. If performance matters, measure under documented conditions and check speech, noise, comfort and maintenance needs."
+    },
+    {
+      "id": "access-and-public-life",
+      "title": "Accessibility and public life",
+      "question": "Study who can reach, use and share a space, including differing mobility, sensory and social needs.",
+      "test": "Trace an accessible arrival and a choice of seating from the public route. Check turning, approach, clearances, conditions of use and governing local requirements."
+    }
+  ],
+  "practice": [
+    {
+      "title": "Architectural Programming",
+      "publisher": "Whole Building Design Guide",
+      "link": "https://wbdg-stg.ohtplayground.com/article/design-disciplines/architectural-programming",
+      "application": "Translate occupant activities and operational relationships into a brief before arranging rooms. Use adjacency diagrams to test relationships."
+    },
+    {
+      "title": "Design for Integration",
+      "publisher": "American Institute of Architects",
+      "link": "https://www.aia.org/design-excellence/aia-framework-for-design-excellence/integration",
+      "application": "Study atmosphere, materials and performance together. Include the client, people who use the space and the people who operate it."
+    },
+    {
+      "title": "Design for Equitable Communities",
+      "publisher": "American Institute of Architects",
+      "link": "https://www.aia.org/design-excellence/aia-framework-for-design-excellence/equitable-communities",
+      "application": "Evaluate how the public edge and social use work for different people. Treat observation as a start for asking who may be excluded."
+    },
+    {
+      "title": "Chapter 4 · Accessible Routes",
+      "publisher": "U.S. Access Board",
+      "link": "https://www.access-board.gov/ada/guides/chapter-4-accessible-routes/",
+      "application": "U.S. example for studying the continuity of accessible routes and their connection to dining areas. Apply the rules of the jurisdiction for a real project."
+    }
+  ],
+  "cases": [
+    {
+      "slug": "cafe-aalto",
+      "episode": "001",
+      "date": "2026-12-07",
+      "title": "A table above the books",
+      "place": "Café Aalto, Helsinki, Finland",
+      "credits": "Alvar Aalto designed the Academic Bookstore. Roy Mänttäri designed Café Aalto, which opened in 1986.",
+      "question": "How can a café table feel sheltered and still look out into a tall public room?",
+      "daily": {
+        "status": "documented",
+        "creator": "Studio CognitivePulse",
+        "title": "The Canal Residence · slide 4",
+        "url": "https://www.instagram.com/p/DgYYZY1DG-0/?img_index=4",
+        "date_note": "Reviewed on 7 December 2026. Posting date unverified.",
+        "lesson": "The conceptual render places a small plan and section above the larger façade image. Dotted leaders tell the reader which piece of the building the drawing describes.",
+        "used": "Panel 3 moves from the photographed roof prism to a small explanatory sketch. Panel 4 uses a section to join the view, ceiling and floor levels."
+      },
+      "precedent": {
+        "title": "Nordic Pavilion, Venice · early roof sections",
+        "credits": "Sverre Fehn · 1997 Pritzker laureate · pavilion completed in 1962",
+        "reference": "Early roof and daylight studies reproduced by Drawing Matter",
+        "url": "https://drawingmatter.org/review-excerpt-68%C2%BD-degrees-sverre-fehn-and-the-nordic-pavilion/",
+        "award": "https://www.pritzkerprize.com/laureates/1997",
+        "lesson": "Trace daylight in section from roof geometry to the room and its occupants. The pavilion supplied an analytical method for panels 3–4."
+      },
+      "site": [
+        [
+          "Academic Bookstore, Alvar Aalto Route",
+          "https://visit.alvaraalto.fi/en/destinations/academic-bookstore/"
+        ],
+        [
+          "Café Aalto’s history",
+          "https://www.cafeaalto.fi/story-eng"
+        ],
+        [
+          "Photographer and museum records",
+          "../stories/cafe-aalto/photo-credits.md"
+        ]
+      ],
+      "examples": [
+        2,
+        3,
+        4
+      ],
+      "applications": [
+        {
+          "panel": 1,
+          "principles": [
+            "section-and-volume",
+            "site-and-thresholds"
+          ],
+          "evidence_type": "Documentary photograph",
+          "observed": "A higher view across the bookstore establishes the open hall and its surrounding galleries.",
+          "application": "The cover shows the tall interior before asking how a table can occupy a protected corner.",
+          "takeaway": "Start the study with the volume that sets the scale of the smaller room.",
+          "check": "Photograph or sketch the whole interior from a public arrival point.",
+          "limit": "One photograph establishes spatial relationships from its viewpoint.",
+          "title": "A table above the books",
+          "panel_path": "stories/cafe-aalto/panels/01_A_table_above_the_books.png",
+          "alt": "Cover of Room for Coffee, a Helsinki case study. A documentary photograph introduces the Academic Bookstore and its gallery. The headline asks how a café can make a place to sit inside the bookshop."
+        },
+        {
+          "panel": 2,
+          "principles": [
+            "section-and-volume",
+            "furniture-and-clearances"
+          ],
+          "evidence_type": "Documentary photographs",
+          "observed": "Café tables sit below a lower ceiling beside an open gallery edge.",
+          "application": "Two photographs put the sheltered seat and the outward view in the same frame.",
+          "takeaway": "Overhead enclosure and an open side can coexist at a useful seat.",
+          "check": "Draw the seated eye, nearby ceiling and gallery edge in one section. Check both the view and the path behind the chair.",
+          "limit": "The photographs do not give sightline angles or clearances.",
+          "title": "A seat at the edge",
+          "panel_path": "stories/cafe-aalto/panels/02_A_seat_at_the_edge.png",
+          "alt": "A 2014 photograph shows Café Aalto’s occupied tables, dark chairs and low ceiling beside a brass handrail. In a second photograph, the marble gallery edge gives way to the tall bookstore hall. The café occupies the lower gallery."
+        },
+        {
+          "panel": 3,
+          "principles": [
+            "daylight-and-lighting",
+            "materials-and-assembly"
+          ],
+          "evidence_type": "Photograph and schematic",
+          "observed": "The bookstore’s prism-shaped skylights bring daylight into the hall.",
+          "application": "A leader connects a photographed prism to an original outline of its form.",
+          "takeaway": "Follow the opening that admits light before deciding where a seat will benefit.",
+          "check": "Trace roof opening to work surface. Compare direct sun, diffuse light, glare and the effect of surrounding finishes.",
+          "limit": "The diagram is geometric. Lighting levels, glare and the electric lighting scheme were not measured.",
+          "title": "Where the light enters",
+          "panel_path": "stories/cafe-aalto/panels/03_Where_the_light_enters.png",
+          "alt": "A photograph looks into the tall bookstore hall, with angular skylights overhead and pale gallery edges below. A drawn prism directs attention to the shape that admits daylight."
+        },
+        {
+          "panel": 4,
+          "principles": [
+            "section-and-volume",
+            "daylight-and-lighting"
+          ],
+          "evidence_type": "Interpretive section",
+          "observed": "The café floor, low ceiling and open edge occupy different positions around the hall.",
+          "application": "The section uses one seated figure, a daylight path and a view arrow to make the relationships legible.",
+          "takeaway": "Draw one inhabited cut to judge enclosure, outlook and light together.",
+          "check": "Make a section from a surveyed cut line for a real project and compare two seat positions.",
+          "limit": "The published drawing gives relative positions and is schematic.",
+          "title": "See it in section",
+          "panel_path": "stories/cafe-aalto/panels/04_See_it_in_section.png",
+          "alt": "An original schematic section, labelled not to scale, places a café table beside the open hall, above the browsing floor. Arrows mark a view across the hall and daylight entering from a roof prism. A seated figure establishes scale."
+        },
+        {
+          "panel": 5,
+          "principles": [
+            "furniture-and-clearances",
+            "materials-and-assembly"
+          ],
+          "evidence_type": "Photograph and documented timeline",
+          "observed": "Some café furniture was carried over from the earlier Rautatalo café.",
+          "application": "The timeline distinguishes the bookstore’s opening and the later café alongside a view of the actual seating.",
+          "takeaway": "Study reuse and furniture separately from the date or authorship of the building.",
+          "check": "Inventory any furniture under consideration and document condition, comfort and maintenance needs.",
+          "limit": "The provenance of each chair in the photograph is unverified.",
+          "title": "The furniture had a past",
+          "panel_path": "stories/cafe-aalto/panels/05_The_furniture_had_a_past.png",
+          "alt": "A photographic detail of the café interior accompanies two dates. Alvar Aalto’s bookstore opened in 1969. The Roy Mänttäri café opened in 1986 and reused furniture from the nearby Rautatalo café. The photograph documents the interior as a whole."
+        },
+        {
+          "panel": 6,
+          "principles": [
+            "furniture-and-clearances",
+            "program-and-circulation"
+          ],
+          "evidence_type": "Original field exercise",
+          "observed": "Moving one seat changes the view and its relationship to people passing by.",
+          "application": "Two plan sketches compare a chair in the room and a chair at its edge.",
+          "takeaway": "A small change to a seat can improve the outlook and free a walking path.",
+          "check": "Place a chair in two positions. Compare the seated view and a passerby’s route with the chair pulled out.",
+          "limit": "The exercise is a comparison method. Measure actual clearances for a project.",
+          "title": "Try it with one chair",
+          "panel_path": "stories/cafe-aalto/panels/06_Try_it_with_one_chair.png",
+          "alt": "Two original plan sketches show the same chair and table in different positions. In one, the route passes close to the seat. In the other, the chair sits at an edge looking into the room, with the route passing beside it. This is a small-space exercise."
+        }
+      ],
+      "story_path": "stories/cafe-aalto/README.md",
+      "study_path": "design-library/cases/cafe-aalto.md"
+    },
+    {
+      "slug": "paley-park",
+      "episode": "002",
+      "date": "2026-12-09",
+      "title": "A waterfall on 53rd Street",
+      "place": "Paley Park, Midtown Manhattan, New York City",
+      "credits": "Zion & Breen Associates designed Paley Park, opened in 1967.",
+      "question": "What can you hear from a coffee table a few steps off a busy Midtown street?",
+      "daily": {
+        "status": "no separate daily reference documented",
+        "date_note": "The 9 December production notes identify La Lira as the design study. A separate daily link has not been established for this episode."
+      },
+      "precedent": {
+        "title": "La Lira Theatre Public Open Space, Ripoll · project section",
+        "credits": "RCR Arquitectes and Joan Puigcorbé · Aranda, Pigem and Vilalta received the 2017 Pritzker Prize · project completed in 2011",
+        "reference": "2017 Pritzker image book, pp. 9–10. P2017-03 identifies the separate Hisao Suzuki photograph.",
+        "url": "https://www.pritzkerprize.com/sites/default/files/file_fields/field_files_inline/2017PritzkerPrize_ImageBook.pdf#page=10",
+        "award": "https://www.pritzkerprize.com/laureates/rafael-aranda-carme-pigem-ramon-vilalta",
+        "lesson": "Use a section to read the edges and overhead elements that let a space outdoors feel like a room. This informed panel 5."
+      },
+      "site": [
+        [
+          "Paley Park operator",
+          "https://www.paleypark.org/about"
+        ],
+        [
+          "Park height and visitor information",
+          "https://www.paleypark.org/faqs"
+        ],
+        [
+          "La Lira project record",
+          "https://www.publicspace.org/works/-/project/h310-la-lira-theatre"
+        ],
+        [
+          "Sound recording by shuraifa",
+          "https://freesound.org/people/shuraifa/sounds/412760/"
+        ],
+        [
+          "Photo records",
+          "../stories/paley-park/photo-credits.md"
+        ]
+      ],
+      "examples": [
+        2,
+        4,
+        5
+      ],
+      "applications": [
+        {
+          "panel": 1,
+          "principles": [
+            "site-and-thresholds",
+            "acoustics-and-comfort"
+          ],
+          "evidence_type": "Photograph and documented history",
+          "observed": "An occupied court, honey locust canopy and waterfall appear several steps from the street.",
+          "application": "The opening asks where to take a coffee break and directs attention to the water beyond seated visitors.",
+          "takeaway": "Give an approaching visitor a recognizable cue to a place worth entering.",
+          "check": "Record which cues a person notices from either street direction.",
+          "limit": "A still image and historical report cannot establish present-day sound levels.",
+          "title": "A waterfall on 53rd Street",
+          "panel_path": "stories/paley-park/panels/01_A_waterfall_on_53rd_Street.png",
+          "alt": "A summer photograph shows people seated under honey locust trees at Paley Park in Midtown Manhattan, with the waterfall behind them. The cover asks where to take a coffee break on 53rd Street."
+        },
+        {
+          "panel": 2,
+          "principles": [
+            "site-and-thresholds",
+            "access-and-public-life"
+          ],
+          "evidence_type": "Documentary photograph",
+          "observed": "The entrance steps mark a small rise. The rear wall remains visible from the street.",
+          "application": "The approach photograph shows the transition from sidewalk into the park.",
+          "takeaway": "Test how a change of level creates a threshold while maintaining a usable arrival route.",
+          "check": "Survey all public entries and trace how users with different mobility needs reach the seating.",
+          "limit": "A photograph of the steps does not establish accessible access or route compliance.",
+          "title": "Leave the sidewalk",
+          "panel_path": "stories/paley-park/panels/02_Leave_the_sidewalk.png",
+          "alt": "A March 2008 photograph looks between open iron gates. Three shallow steps, trees and a path lead to the bright wall of water. Text identifies the entrance refreshment stand and credits the landscape to Zion & Breen Associates in 1967."
+        },
+        {
+          "panel": 3,
+          "principles": [
+            "furniture-and-clearances",
+            "access-and-public-life"
+          ],
+          "evidence_type": "Documentary photograph",
+          "observed": "Moveable chairs give visitors some choice about facing the water or gathering around a table.",
+          "application": "The chair photograph turns attention from the landmark to where people can position themselves.",
+          "takeaway": "Moveable chairs can support choice when stable surfaces, clear routes and several seating options are available.",
+          "check": "Arrange seats for one person and a group. Test whether occupied furniture still leaves space for a user passing through.",
+          "limit": "The photographed arrangement is one observation.",
+          "title": "Pick your distance",
+          "panel_path": "stories/paley-park/panels/03_Pick_your_distance.png",
+          "alt": "A line of white wire chairs and round tables runs beside an ivy-covered brick wall. The waterfall appears at the far left. Two small drawings identify the loose chair and café table."
+        },
+        {
+          "panel": 4,
+          "principles": [
+            "acoustics-and-comfort",
+            "section-and-volume"
+          ],
+          "evidence_type": "Photograph and operator dimension",
+          "observed": "The park operator documents a 20-foot waterwall. The water is a recognizable sound source within the court.",
+          "application": "The photograph pairs the documented wall height with a link to a field recording.",
+          "takeaway": "Evaluate a sound at the listening position and ask how it affects conversation as well as what it masks.",
+          "check": "Listen and measure at the entrance and at a table, with recorded conditions and the water system state.",
+          "limit": "The 2017 recording and the photographs are separate observations. Noise reduction and speech intelligibility were not measured.",
+          "title": "The wall you hear",
+          "panel_path": "stories/paley-park/panels/04_The_wall_you_hear.png",
+          "alt": "Close view of Paley Park’s curtain of water splashing into a narrow trough. The text gives the height of the complete waterwall as 20 feet or around 6.1 metres. The caption includes a link to an on-site recording."
+        },
+        {
+          "panel": 5,
+          "principles": [
+            "section-and-volume",
+            "program-and-circulation"
+          ],
+          "evidence_type": "Interpretive section",
+          "observed": "Steps, canopy, seats and the rear wall describe a sequence along a short walk.",
+          "application": "The original section follows the route from gate to chair to waterwall.",
+          "takeaway": "Use a section to read outdoor enclosure through floor, overhead cover and terminal edge.",
+          "check": "Cut the section where a person actually walks. Add occupied furniture, seasonal canopy and alternative arrival routes as needed.",
+          "limit": "The illustrated section is schematic. The built dimension is the operator’s wall height.",
+          "title": "Cut through the park",
+          "panel_path": "stories/paley-park/panels/05_Cut_through_the_park.png",
+          "alt": "An original longitudinal section reads from left to right. A sidewalk rises into the park, a seated person rests under a tree canopy, and the water falls down the rear wall. The interpretive diagram is not to scale."
+        },
+        {
+          "panel": 6,
+          "principles": [
+            "acoustics-and-comfort",
+            "furniture-and-clearances"
+          ],
+          "evidence_type": "Original field exercise",
+          "observed": "The most prominent sound can change between an entrance and a seat.",
+          "application": "The closing panel asks readers to compare two listening spots and pick where to finish a coffee.",
+          "takeaway": "Treat sensory comfort as something to check at several places people can choose.",
+          "check": "Repeat the observation at quiet and busy times, then compare it with a seated conversation.",
+          "limit": "A brief listening exercise is qualitative.",
+          "title": "Try two listening spots",
+          "panel_path": "stories/paley-park/panels/06_Try_two_listening_spots.png",
+          "alt": "A field exercise marks two listening positions, one at an entrance and one farther inside. It asks the reader to listen for ten seconds at each and name the sound that comes forward."
+        }
+      ],
+      "story_path": "stories/paley-park/README.md",
+      "study_path": "design-library/cases/paley-park.md"
+    },
+    {
+      "slug": "indian-coffee-house",
+      "episode": "003",
+      "date": "2026-12-10",
+      "title": "The next table is uphill",
+      "place": "Indian Coffee House, Thampanoor, Thiruvananthapuram, Kerala, India",
+      "credits": "Laurie Baker designed this coffee house for a workers’ cooperative.",
+      "question": "How can a diner stop at a level table while the aisle beside it continues uphill?",
+      "daily": {
+        "status": "no separate daily reference documented",
+        "date_note": "The 10 December production notes trace the applied design example to the Seattle library diagram."
+      },
+      "precedent": {
+        "title": "Seattle Central Library · Books Spiral diagram",
+        "credits": "OMA and LMN · Rem Koolhaas, 2000 Pritzker laureate · library opened in 2004",
+        "reference": "P2000-09 · Book Spiral diagram; REX project archive, image 08",
+        "url": "https://rex-ny.com/project/seattle-library/",
+        "award": "https://www.pritzkerprize.com/laureates/2000",
+        "lesson": "Use two views to keep a continuous route legible. Panel 3 relates a turn in plan to a rising line with the same numbered stops."
+      },
+      "site": [
+        [
+          "Indian Coffee House heritage nomination",
+          "https://culturalheritage.coop/sites-and-elements/tangible-cooperatives/indian-coffee-house"
+        ],
+        [
+          "Library operator’s Books Spiral description",
+          "https://www.spl.org/hours-and-locations/central-library/central-library-highlights"
+        ],
+        [
+          "Book Spiral diagram",
+          "https://www.archdaily.com/11651/seattle-central-library-oma-lmn/5721879ae58ece229200000e-seattle-central-library-oma-lmn-diagram-book-spiral"
+        ],
+        [
+          "Picture credits",
+          "../stories/indian-coffee-house/photo-credits.md"
+        ]
+      ],
+      "examples": [
+        3,
+        4,
+        5
+      ],
+      "applications": [
+        {
+          "panel": 1,
+          "principles": [
+            "program-and-circulation",
+            "furniture-and-clearances"
+          ],
+          "evidence_type": "Documentary photograph",
+          "observed": "A person moves along the rising route beside rows of occupied booths.",
+          "application": "The cover opens from inside at human height, with walking and sitting in the same photograph.",
+          "takeaway": "Start planning with two simultaneous activities and where they meet.",
+          "check": "Map the passing person and the occupied booth separately before arranging a new dining room.",
+          "limit": "This interior view does not document traffic counts, route widths or accessibility.",
+          "title": "The next table is uphill",
+          "panel_path": "stories/indian-coffee-house/panels/01_The_next_table_is_uphill.png",
+          "alt": "A photograph taken inside Indian Coffee House shows a curving aisle on the left, occupied dark booths stepping up along the wall at right, and daylight entering through stepped brick openings. The headline reads The next table is uphill."
+        },
+        {
+          "panel": 2,
+          "principles": [
+            "site-and-thresholds",
+            "materials-and-assembly"
+          ],
+          "evidence_type": "Photograph and project description",
+          "observed": "The brick tower stands across from the railway station in Thampanoor.",
+          "application": "A street photograph locates the curved form in its larger approach.",
+          "takeaway": "Orient the visitor from a recognizable public arrival point.",
+          "check": "Walk the route from the transit stop to the door and record what an arriving visitor can see.",
+          "limit": "The archived picture is one point in time. Published construction dates differ.",
+          "title": "Across from the station",
+          "panel_path": "stories/indian-coffee-house/panels/02_Across_from_the_station.png",
+          "alt": "Street photograph of the Indian Coffee House. Its curved red-brick façade rises in bands of triangular openings above shop signs and pedestrians. Text places it across from the central railway station in Thampanoor."
+        },
+        {
+          "panel": 3,
+          "principles": [
+            "program-and-circulation",
+            "section-and-volume"
+          ],
+          "evidence_type": "Interpretive plan and unrolled route",
+          "observed": "A curved aisle climbs around a service core while tables sit along the perimeter.",
+          "application": "A plan and an unrolled route use the same three numbered example tables.",
+          "takeaway": "Show continuous movement and fixed stops in linked views when the plan alone hides a change in level.",
+          "check": "Draw the turning route in plan, then graph actual level changes against walking distance for a surveyed project.",
+          "limit": "Numbers are illustrative table positions. The drawing does not quantify slope or turn geometry.",
+          "title": "Follow the curve",
+          "panel_path": "stories/indian-coffee-house/panels/03_Follow_the_curve.png",
+          "alt": "A plan of one turn shows a central core, a dashed route around it and three example booths along the outer wall. The numbers repeat below on an unrolled rising line, showing that the next table is higher. The drawings are schematic."
+        },
+        {
+          "panel": 4,
+          "principles": [
+            "furniture-and-clearances",
+            "program-and-circulation"
+          ],
+          "evidence_type": "Photograph and original seating sketch",
+          "observed": "A level dining platform meets the rising aisle next to a brick screen.",
+          "application": "The photograph and schematic identify the boundary between stopping and passing.",
+          "takeaway": "Design the interface of stationary dining and moving circulation deliberately.",
+          "check": "Check thresholds, approach, table access and furniture clearances across a full service scenario.",
+          "limit": "The illustrated adjacency does not establish an accessible route in the historic building.",
+          "title": "Pull in for coffee",
+          "panel_path": "stories/indian-coffee-house/panels/04_Pull_in_for_coffee.png",
+          "alt": "A server wearing a white uniform turns toward customers in a fixed booth. Beyond him the wall curves away. An original plan sketch places two benches facing a table and an aisle along their open ends."
+        },
+        {
+          "panel": 5,
+          "principles": [
+            "materials-and-assembly",
+            "daylight-and-lighting",
+            "acoustics-and-comfort"
+          ],
+          "evidence_type": "Photograph and original detail sketch",
+          "observed": "The stepped openings in the brick jaali admit light and air beside dining seats.",
+          "application": "A façade detail and pattern sketch show that the visible openings belong to a working screen.",
+          "takeaway": "Study a material detail by what it does at the occupant’s position.",
+          "check": "Check the screen’s sun angles, views, ventilation path, rain protection and construction as relevant to the project.",
+          "limit": "The panel identifies a passive mechanism. Airflow, illuminance and the wall assembly were not measured.",
+          "title": "Light through brick",
+          "panel_path": "stories/indian-coffee-house/panels/05_Light_through_brick.png",
+          "alt": "A close crop of the curved red façade shows rows of stepped triangular openings in the brick. An enlarged schematic repeats the openings. Text identifies the screen as a jaali and explains that it admits daylight and air."
+        },
+        {
+          "panel": 6,
+          "principles": [
+            "program-and-circulation",
+            "access-and-public-life"
+          ],
+          "evidence_type": "Original field exercise",
+          "observed": "Visitors can stop for a seat while a distinct route continues past.",
+          "application": "The last drawing lets a reader trace a turn toward a table and a route that keeps going.",
+          "takeaway": "Identify points of conflict where stopping, waiting and walking meet.",
+          "check": "Observe several arrival and service cycles. Compare how comfortably different users stop or pass.",
+          "limit": "This is an exercise in observing routes. Compliance and capacity require project data.",
+          "title": "Try it at your table",
+          "panel_path": "stories/indian-coffee-house/panels/06_Try_it_at_your_table.png",
+          "alt": "A short observation exercise pairs a simple plan of a café table with an invitation to trace a walking route and a place to pause. The plan illustrates the exercise."
+        }
+      ],
+      "story_path": "stories/indian-coffee-house/README.md",
+      "study_path": "design-library/cases/indian-coffee-house.md"
+    },
+    {
+      "slug": "a-brasileira",
+      "episode": "004",
+      "date": "2026-12-11",
+      "title": "A poet saves you a seat",
+      "place": "A Brasileira do Chiado, Lisbon, Portugal",
+      "credits": "Lagoa Henriques designed the bronze Fernando Pessoa seating group, unveiled in 1988.",
+      "question": "What makes an empty chair at a street-side table feel available to a passerby?",
+      "daily": {
+        "status": "no separate daily reference documented",
+        "date_note": "The 11 December production notes pair the café with the Centre Pompidou piazza as the applied precedent."
+      },
+      "precedent": {
+        "title": "Centre Pompidou · public piazza and site drawings",
+        "credits": "Renzo Piano and Richard Rogers with the project team · Pritzker prizes in 1998 and 2007 respectively · opened in 1977",
+        "reference": "P1998-02 and P2007-01 · Centre Pompidou in both laureates’ portfolios",
+        "url": "https://www.rpbw.com/project/centre-georges-pompidou",
+        "award": "https://www.pritzkerprize.com/laureates/1998",
+        "secondary_award": "https://www.pritzkerprize.com/laureates/2007",
+        "lesson": "The piazza reserves part of the site for people to occupy. Panels 3–4 study a comparable choice at the scale of one seat."
+      },
+      "site": [
+        [
+          "A Brasileira municipal history",
+          "https://www.lisboa.pt/fileadmin/informacao/publicacoes/revista_lisboa/Revista_Lisboa_23.pdf#page=31"
+        ],
+        [
+          "Pessoa’s letter of 10 July 1913",
+          "https://docs.revistasdeideias.net/extras/0000000304.pdf#page=13"
+        ],
+        [
+          "Municipal sculpture record",
+          "https://arquivomunicipal3.cm-lisboa.pt/X-arqWeb/Result.aspx?id=3980571&type=PCD"
+        ],
+        [
+          "Centre Pompidou’s piazza account",
+          "https://www.centrepompidou.fr/en/pompidou-plus/magazine/article/architectural-secrets-the-piazza-of-the-centre-pompidou"
+        ],
+        [
+          "Pictures and sculpture credits",
+          "../stories/a-brasileira/photo-credits.md"
+        ]
+      ],
+      "examples": [
+        1,
+        3,
+        4
+      ],
+      "applications": [
+        {
+          "panel": 1,
+          "principles": [
+            "access-and-public-life",
+            "furniture-and-clearances"
+          ],
+          "evidence_type": "Documentary photograph",
+          "observed": "The bronze composition occupies a café terrace beside the public path. One chair is empty in the photograph.",
+          "application": "The frame shows the whole group and names the empty chair as the subject.",
+          "takeaway": "The position, orientation and apparent availability of a seat can communicate an invitation.",
+          "check": "From the sidewalk, check which seats are visible, reachable and understood as available.",
+          "limit": "A photograph indicates one unoccupied moment.",
+          "title": "A poet saves you a seat",
+          "panel_path": "stories/a-brasileira/panels/01_A_poet_saves_you_a_seat.png",
+          "alt": "On patterned pavement outside a Lisbon café, a bronze man in a brimmed hat sits on the left of a small table. The matching chair on the right is empty. The man is the Portuguese poet Fernando Pessoa. The headline reads “A poet saves you a seat.”"
+        },
+        {
+          "panel": 2,
+          "principles": [
+            "site-and-thresholds",
+            "access-and-public-life"
+          ],
+          "evidence_type": "Historical photograph and sourced timeline",
+          "observed": "The café began as a shop. A later coffee room supported a different kind of visit.",
+          "application": "A documented street scene and the two opening dates relate changes in use to the enduring street address.",
+          "takeaway": "Space planning can make room for a change from purchase to dwell time.",
+          "check": "Use dated records and plans to learn how entry and seating changed between uses.",
+          "limit": "The card does not reconstruct either historic floor plan.",
+          "title": "Coffee came first",
+          "panel_path": "stories/a-brasileira/panels/02_Coffee_came_first.png",
+          "alt": "An October 1992 street photograph shows white umbrellas across the frontage of A Brasileira do Chiado. A timeline below the photograph dates the Brazilian coffee shop to 1905 and the coffee room to 1908. Portuguese poet Fernando Pessoa met other writers here."
+        },
+        {
+          "panel": 3,
+          "principles": [
+            "furniture-and-clearances",
+            "access-and-public-life"
+          ],
+          "evidence_type": "Interpretive seating diagram",
+          "observed": "A bronze figure and an open chair sit at the same table.",
+          "application": "The diagram retains the two chair outlines and marks one chair with the figure to isolate occupancy.",
+          "takeaway": "Treat unoccupied space as a usable part of the layout, then check how a person approaches it.",
+          "check": "Sketch a chair empty, occupied and approached from the sidewalk with more than one mobility scenario.",
+          "limit": "The seats are schematic. The piazza is an editorial comparison across scales.",
+          "title": "Count the chairs",
+          "panel_path": "stories/a-brasileira/panels/03_Count_the_chairs.png",
+          "alt": "An original schematic seating diagram labels the table, the poet's chair and the open chair. Solid ink marks the poet, and an outlined seat marks a place a visitor can take. The drawing illustrates their relationship and has no measured scale."
+        },
+        {
+          "panel": 4,
+          "principles": [
+            "access-and-public-life",
+            "furniture-and-clearances"
+          ],
+          "evidence_type": "Comparison of dated photographs",
+          "observed": "The 2011 and 2003 photographs show the empty chair and a visitor seated beside the figure.",
+          "application": "The edit puts the two separate moments side by side so the occupation of one place is easy to see.",
+          "takeaway": "Compare actual occupied and vacant conditions when evaluating hospitality.",
+          "check": "Look for more than one type of user and for barriers, reservation cues or times when the space is effectively unavailable.",
+          "limit": "Two dated photographs do not show a single sequence or represent all visitors.",
+          "title": "Take the other seat",
+          "panel_path": "stories/a-brasileira/panels/04_Take_the_other_seat.png",
+          "alt": "Two photographs taken years apart show the same place. In the 2011 view on the left, an empty bronze chair stands in front of the table and Pessoa. In the 2003 view on the right, a visitor in a white hat and shirt sits beside the bronze poet."
+        },
+        {
+          "panel": 5,
+          "principles": [
+            "site-and-thresholds",
+            "furniture-and-clearances",
+            "access-and-public-life"
+          ],
+          "evidence_type": "Original field exercise",
+          "observed": "The direction of an empty chair and the line from the sidewalk affect how inviting it appears.",
+          "application": "The graphical exercise links seat orientation to an approaching visitor.",
+          "takeaway": "Test the last few steps of the arrival at one destination, including the turn to use the seat.",
+          "check": "On a local site, trace the approach and test an occupied layout with actual clearances and surfaces.",
+          "limit": "The study does not assess seating access, rights or terrace rules at the case site.",
+          "title": "Read an empty chair",
+          "panel_path": "stories/a-brasileira/panels/05_Read_an_empty_chair.png",
+          "alt": "Two original field sketches illustrate a café observation exercise. An arrow marks the direction a chair faces. A line traces a way to reach it from the pavement. The closing question asks what made the chair look available."
+        }
+      ],
+      "story_path": "stories/a-brasileira/README.md",
+      "study_path": "design-library/cases/a-brasileira.md"
+    }
+  ]
+}

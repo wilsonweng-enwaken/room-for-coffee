@@ -1,0 +1,41 @@
+{
+  "series": "Room for Coffee",
+  "episode": "004",
+  "location": "A Brasileira do Chiado, Rua Garrett, Lisbon, Portugal",
+  "format": "Stationary photo essay with direct cuts",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "cards": [
+    {
+      "position": 1,
+      "hold": 7,
+      "headline": "A poet saves you a seat",
+      "source_png": "instagram/01_A_poet_saves_you_a_seat.png"
+    },
+    {
+      "position": 2,
+      "hold": 8,
+      "headline": "Coffee came first",
+      "source_png": "instagram/02_Coffee_came_first.png"
+    },
+    {
+      "position": 3,
+      "hold": 8.5,
+      "headline": "Count the chairs",
+      "source_png": "instagram/03_Count_the_chairs.png"
+    },
+    {
+      "position": 4,
+      "hold": 7.5,
+      "headline": "Take the other seat",
+      "source_png": "instagram/04_Take_the_other_seat.png"
+    },
+    {
+      "position": 5,
+      "hold": 9,
+      "headline": "Read an empty chair",
+      "source_png": "instagram/05_Read_an_empty_chair.png"
+    }
+  ]
+}

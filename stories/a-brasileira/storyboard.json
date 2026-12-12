@@ -1,0 +1,51 @@
+{
+  "series": "Room for Coffee",
+  "episode": "004",
+  "date": "2026-12-11",
+  "title": "A poet saves you a seat",
+  "place": "A Brasileira do Chiado, Lisbon, Portugal",
+  "panels": [
+    {
+      "slug": "01_A_poet_saves_you_a_seat",
+      "headline": "A poet saves you a seat",
+      "body": "Outside A Brasileira do Chiado, a Lisbon café, the Portuguese poet Fernando Pessoa sits in bronze. The chair beside him is for a passerby.",
+      "alt": "On patterned pavement outside a Lisbon café, a bronze man in a brimmed hat sits on the left of a small table. The matching chair on the right is empty. The man is the Portuguese poet Fernando Pessoa. The headline reads “A poet saves you a seat.”",
+      "photos": [
+        "chair"
+      ]
+    },
+    {
+      "slug": "02_Coffee_came_first",
+      "headline": "Coffee came first",
+      "body": "A Brasileira opened in 1905 as a shop selling Brazilian coffee. A coffee room followed in 1908. Fernando Pessoa later met fellow writers here.",
+      "alt": "An October 1992 street photograph shows white umbrellas across the frontage of A Brasileira do Chiado. A timeline below the photograph dates the Brazilian coffee shop to 1905 and the coffee room to 1908. Portuguese poet Fernando Pessoa met other writers here.",
+      "photos": [
+        "street"
+      ]
+    },
+    {
+      "slug": "03_Count_the_chairs",
+      "headline": "Count the chairs",
+      "body": "In 1988 the sculptor Lagoa Henriques placed Pessoa at a café table. One chair holds the bronze poet. The other has room for a visitor.",
+      "alt": "An original schematic seating diagram labels the table, the poet's chair and the open chair. Solid ink marks the poet, and an outlined seat marks a place a visitor can take. The drawing illustrates their relationship and has no measured scale.",
+      "photos": []
+    },
+    {
+      "slug": "04_Take_the_other_seat",
+      "headline": "Take the other seat",
+      "body": "Visitors sit beside Pessoa to have their picture taken. For a moment, someone walking through Chiado becomes the poet’s companion at a café table.",
+      "alt": "Two photographs taken years apart show the same place. In the 2011 view on the left, an empty bronze chair stands in front of the table and Pessoa. In the 2003 view on the right, a visitor in a white hat and shirt sits beside the bronze poet.",
+      "photos": [
+        "approach",
+        "visitor"
+      ]
+    },
+    {
+      "slug": "05_Read_an_empty_chair",
+      "headline": "Read an empty chair",
+      "body": "Outside your next café, choose an empty seat. Which way does it face? With your finger, trace how you would reach it from the pavement. What made that chair look available?",
+      "alt": "Two original field sketches illustrate a café observation exercise. An arrow marks the direction a chair faces. A line traces a way to reach it from the pavement. The closing question asks what made the chair look available.",
+      "photos": []
+    }
+  ]
+}

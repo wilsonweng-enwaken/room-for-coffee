@@ -1,0 +1,26 @@
+ROOM FOR COFFEE  /  002
+A waterfall on 53rd Street
+Paley Park · Midtown Manhattan, New York City · 9 December 2026
+
+THE COFFEE BREAK
+In September 1967, four months after Paley Park opened, reporter Maurice Carroll described two passersby turning toward the sound of a waterfall on East 53rd Street. Howard Boyers of the William Paley Foundation stopped for coffee and a Danish in the morning. More than half a century later, photographs show people pulling chairs around small tables under a canopy of honey locusts. The episode follows that short journey from sidewalk to seat. Photographic capture dates are listed for each frame in Photo_credits.md.
+https://nycinfilm.com/wp-content/uploads/2022/12/womans-stork-83137969.pdf
+https://www.paleypark.org/about
+https://www.tclf.org/paley-park
+
+THE SECTION
+What gives an open space the feeling of a room? In Ripoll, RCR Arquitectes and Joan Puigcorbé designed La Lira, a sheltered public space occupying the gap left by a demolished theatre. The section reproduced in the 2017 Pritzker Prize image book makes the boundaries legible in one view. The local award archive records Hisao Suzuki’s photograph under P2017-03. Both sources informed how we read the space in section.
+https://www.pritzkerprize.com/sites/default/files/file_fields/field_files_inline/2017PritzkerPrize_ImageBook.pdf#page=10
+https://www.publicspace.org/works/-/project/h310-la-lira-theatre
+
+For Paley Park, Zion & Breen Associates designed the actual landscape. Our original, unmeasured section passes through the entrance steps, a chair beneath a tree and the rear waterwall. Read it from left to right, following the coffee drinker. The only built dimension given in the carousel is the operator’s documented 20-foot waterfall height. The closing listening exercise asks readers to make their own observation of the relative prominence of sounds.
+https://www.paleypark.org/faqs
+
+THE EDIT
+Four documentary photographs made in 2008, 2021 and 2022 show the occupied court, approach, chairs and falling water. The different seasons show both the bare entrance and the canopy in leaf. Each photograph receives its own small exposure and saturation adjustment. Dark teal, condensed headlines and pale mint give this edition an identity drawn from a city sign and a sheet of water. A diagram only follows once the reader has seen the actual steps, furniture and waterfall.
+
+A silent photo essay accompanies the six stills in the same 1080 × 1350 canvas. An on-site field recording made on 2 May 2017 by shuraifa can be heard at its original publication. Its licence and attribution are listed there. The pictures and recording were made on different dates.
+https://freesound.org/people/shuraifa/sounds/412760/
+
+USING THE FILES
+Post the numbered PNGs in order with Caption.txt and Alt_text.txt. The MP4 has a separate Reel_caption.txt. Retain the photo credits and adaptation notices with either post. Open Gallery.html for an offline preview. The six SVGs in editable/ contain live type, embedded photo crops and vector diagrams. The individual photographs and editable design sources are included in the full pack. Run node render.mjs in a Node.js environment with sharp and the named fonts available to rebuild the frames. See motion_src/Rebuild.md for the film. The workbook contains the frame study, design lessons, photograph records and source links.

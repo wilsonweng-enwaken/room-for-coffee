@@ -1,0 +1,99 @@
+{
+  "episode": "003",
+  "source_date": "2026-12-10",
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "printed_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "printed_total": 6,
+  "files": [
+    {
+      "path": "caption.txt",
+      "bytes": 1538,
+      "sha256": "5be9b6f9eb6e2bdad41c01dfc8fd74b80d157e6ad3a2a2a22ba39adab069d360"
+    },
+    {
+      "path": "reel-caption.txt",
+      "bytes": 1549,
+      "sha256": "a717f3c6ec60870f0b891db68202c4ad015a92b2fd9949d6ae3f680ed1638a86"
+    },
+    {
+      "path": "alt-text.txt",
+      "bytes": 1434,
+      "sha256": "fe99e61259489c701fab53eb8d3bd9f096504ed861699809e2fa29be063573f3"
+    },
+    {
+      "path": "photo-credits.md",
+      "bytes": 1335,
+      "sha256": "725db8b7983ed9485aacf27d4caa3d17bb3f774c2c8495296d800891e0ecc8bc"
+    },
+    {
+      "path": "photo-credits.json",
+      "bytes": 5600,
+      "sha256": "d177cf5e83c4664513f84e264dca43e1756e43de0ed864b1a349d3ec154c4fac"
+    },
+    {
+      "path": "research-sources.json",
+      "bytes": 4553,
+      "sha256": "465f364722cb3f9112ef9f4e4e87653e8a55cb1f0bcf28f33cc61ecf281bb240"
+    },
+    {
+      "path": "design-notes.txt",
+      "bytes": 3805,
+      "sha256": "881a8306a915a2ac4bc293de22b9f1c78ec9fd90c9017fd07473bb6f5e846dc9"
+    },
+    {
+      "path": "storyboard.json",
+      "bytes": 3302,
+      "sha256": "7b59e962fb6e491ea6eda4de2fc1abcbe728779ea004fa89cd24658b8f394a3e"
+    },
+    {
+      "path": "motion-storyboard.json",
+      "bytes": 1200,
+      "sha256": "bbe537c6fefd26c4252407e0a8c62da6b17349cab087f41ccfbc09d77f0ed77d"
+    },
+    {
+      "path": "photo-essay.mp4",
+      "bytes": 1610753,
+      "sha256": "708ef4b00fe16d21c71017ca5657932fdeec3fe9324042b30275430c4869a0f6"
+    },
+    {
+      "path": "panels/01_The_next_table_is_uphill.png",
+      "bytes": 1137768,
+      "sha256": "03ad8b3a8c9f47e976ebec0273c1b03dfc568450c3085ccd4e1ac88dc122ba49"
+    },
+    {
+      "path": "panels/02_Across_from_the_station.png",
+      "bytes": 1629129,
+      "sha256": "e5c2939a56cf6ab01b5463aaec151657a24b8334ed3200d4cbbe710c297faf2e"
+    },
+    {
+      "path": "panels/03_Follow_the_curve.png",
+      "bytes": 155265,
+      "sha256": "760f295db7b69b375cffc2b86d7254fd711836fa4a68703849537aa930985aef"
+    },
+    {
+      "path": "panels/04_Pull_in_for_coffee.png",
+      "bytes": 1116528,
+      "sha256": "25d308a836502c39b7cf426407cba38580ba34d780f78a89faf9afcaaffdb2bc"
+    },
+    {
+      "path": "panels/05_Light_through_brick.png",
+      "bytes": 1455000,
+      "sha256": "f2ed7b34840491e412854169820542597c58e6d98156d2b9e014d0157d2d652e"
+    },
+    {
+      "path": "panels/06_Try_it_at_your_table.png",
+      "bytes": 118542,
+      "sha256": "e12693bd06d7d3fdf09b3aee75231c31adc4d9960912ed80c36df78371fc8fd8"
+    }
+  ]
+}

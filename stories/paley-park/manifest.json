@@ -1,0 +1,99 @@
+{
+  "episode": "002",
+  "source_date": "2026-12-09",
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "printed_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "printed_total": 6,
+  "files": [
+    {
+      "path": "caption.txt",
+      "bytes": 1651,
+      "sha256": "b0f13b3f276c645acbdb3ae87c610300d05805ba91c92a3ee0f468f46317ba97"
+    },
+    {
+      "path": "reel-caption.txt",
+      "bytes": 1671,
+      "sha256": "d4ee1d2cbe260e75d2a0c9ea14a882c17a0926ff05bb764f875840826eda6072"
+    },
+    {
+      "path": "alt-text.txt",
+      "bytes": 1385,
+      "sha256": "b26205d3cf0ea6a5583dbe15c9a4ef239deda56504c83f5dc2469608b156a591"
+    },
+    {
+      "path": "photo-credits.md",
+      "bytes": 1671,
+      "sha256": "249fd6d134282f9a82477570c742934befcecb84c6d87fab713a4c2d8027c844"
+    },
+    {
+      "path": "photo-credits.json",
+      "bytes": 4315,
+      "sha256": "503b26588bb81927d53d2d73bbacae8cf8a84f7560f308378569715fee250947"
+    },
+    {
+      "path": "research-sources.json",
+      "bytes": 4329,
+      "sha256": "d820875edfd42c136a12b5a3b1334b98cbea5e4359adb6f1de7663d2e54a416d"
+    },
+    {
+      "path": "design-notes.txt",
+      "bytes": 3379,
+      "sha256": "ebdc39005f84205f5ba51cc1a599df559e2366716a4888fb69f7343dd866fdc5"
+    },
+    {
+      "path": "storyboard.json",
+      "bytes": 3235,
+      "sha256": "250a3feb0be62244fa21d9ce92663c8e0ceae9846e9b164ad61fcf1620775a5c"
+    },
+    {
+      "path": "motion-storyboard.json",
+      "bytes": 1187,
+      "sha256": "16c1403a735d1f19cc6c10fc8a8d304647c68fa4119dfaf66acbe69716212e94"
+    },
+    {
+      "path": "photo-essay.mp4",
+      "bytes": 2127055,
+      "sha256": "83a36ea63612171f3cb9ee25500243c473f7720de05ecff1bdb1ddd5969d7938"
+    },
+    {
+      "path": "panels/01_A_waterfall_on_53rd_Street.png",
+      "bytes": 2025241,
+      "sha256": "7b6518ef688202d3d799b424137d17af51649d82761e18ba2a9323f3a12606a3"
+    },
+    {
+      "path": "panels/02_Leave_the_sidewalk.png",
+      "bytes": 1712697,
+      "sha256": "d9dd5ab0254213d2e2ab8c0fb8aa93cf83cc54a95ea2a96c177260bd0f50845a"
+    },
+    {
+      "path": "panels/03_Pick_your_distance.png",
+      "bytes": 1767933,
+      "sha256": "3b6df37812bc361edba46eee4b3787dfc1caf84271a47cd19882aca3b81c7dbc"
+    },
+    {
+      "path": "panels/04_The_wall_you_hear.png",
+      "bytes": 1286922,
+      "sha256": "a4f70738bf65ce387bd427e0c2bed1e28d0bb070a9f0d0a067990908d0b4f48d"
+    },
+    {
+      "path": "panels/05_Cut_through_the_park.png",
+      "bytes": 130277,
+      "sha256": "c7b88b20ce698f242ba65e2f9ff7c1dd77edf68d73a621a7cf1150757b4b3c2d"
+    },
+    {
+      "path": "panels/06_Try_two_listening_spots.png",
+      "bytes": 142231,
+      "sha256": "ba6b33345b9dd3cc361f7cc1f3906de35be57ea807f4da7414967168b1040cb7"
+    }
+  ]
+}
