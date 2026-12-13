@@ -1,0 +1,47 @@
+{
+  "series": "Room for Coffee",
+  "episode": "005",
+  "location": "Confeitaria Colombo, Rua Gonçalves Dias, Centro, Rio de Janeiro, Brazil",
+  "format": "Silent photo essay with direct cuts",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "cards": [
+    {
+      "position": 1,
+      "hold": 6.5,
+      "headline": "Where does the café end?",
+      "source_png": "instagram/01_Where_does_the_cafe_end.png"
+    },
+    {
+      "position": 2,
+      "hold": 8.5,
+      "headline": "Coffee on Gonçalves Dias",
+      "source_png": "instagram/02_Coffee_on_Goncalves_Dias.png"
+    },
+    {
+      "position": 3,
+      "hold": 7.5,
+      "headline": "Find the frame",
+      "source_png": "instagram/03_Find_the_frame.png"
+    },
+    {
+      "position": 4,
+      "hold": 9,
+      "headline": "One table, seen twice",
+      "source_png": "instagram/04_One_table_seen_twice.png"
+    },
+    {
+      "position": 5,
+      "hold": 7.5,
+      "headline": "Watch a waiter pass",
+      "source_png": "instagram/05_Watch_a_waiter_pass.png"
+    },
+    {
+      "position": 6,
+      "hold": 8,
+      "headline": "Try it from your seat",
+      "source_png": "instagram/06_Try_it_from_your_seat.png"
+    }
+  ]
+}

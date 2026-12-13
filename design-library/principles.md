@@ -26,6 +26,7 @@ Draw the street edge, first visible or audible cue, entrance condition and first
 - **Give an approaching visitor a recognizable cue to a place worth entering.** [A waterfall on 53rd Street · panel 01](cases/paley-park.md#panel-01)
 - **Orient the visitor from a recognizable public arrival point.** [The next table is uphill · panel 02](cases/indian-coffee-house.md#panel-02)
 - **Space planning can make room for a change from purchase to dwell time.** [A poet saves you a seat · panel 02](cases/a-brasileira.md#panel-02)
+- **Compare what a passerby sees at the threshold with where a customer first pauses inside.** [Where does the café end? · panel 02](cases/confeitaria-colombo.md#panel-02)
 
 <a name="program-and-circulation"></a>
 ## Space planning, circulation and adjacencies
@@ -37,6 +38,7 @@ Draw the diner and staff paths separately. Sketch the queue, seats and service p
 - **A small change to a seat can improve the outlook and free a walking path.** [A table above the books · panel 06](cases/cafe-aalto.md#panel-06)
 - **Use a section to read outdoor enclosure through floor, overhead cover and terminal edge.** [A waterfall on 53rd Street · panel 05](cases/paley-park.md#panel-05)
 - **Start planning with two simultaneous activities and where they meet.** [The next table is uphill · panel 01](cases/indian-coffee-house.md#panel-01)
+- **Plan the service route and the reflected scene together where mirrors face occupied seating.** [Where does the café end? · panel 05](cases/confeitaria-colombo.md#panel-05)
 
 <a name="section-and-volume"></a>
 ## Section, enclosure and volume
@@ -48,6 +50,7 @@ Cut a section through one important route or seat. Mark what can be seen, what p
 - **Start the study with the volume that sets the scale of the smaller room.** [A table above the books · panel 01](cases/cafe-aalto.md#panel-01)
 - **Use a section to read outdoor enclosure through floor, overhead cover and terminal edge.** [A waterfall on 53rd Street · panel 05](cases/paley-park.md#panel-05)
 - **Show continuous movement and fixed stops in linked views when the plan alone hides a change in level.** [The next table is uphill · panel 03](cases/indian-coffee-house.md#panel-03)
+- **A reflective surface can extend a seated view beyond the perceived boundary.** [Where does the café end? · panel 01](cases/confeitaria-colombo.md#panel-01)
 
 <a name="furniture-and-clearances"></a>
 ## Human scale, furniture and clearances
@@ -60,6 +63,7 @@ Draw occupied and unoccupied layouts, including a pulled-out chair and a passing
 - **Moveable chairs can support choice when stable surfaces, clear routes and several seating options are available.** [A waterfall on 53rd Street · panel 03](cases/paley-park.md#panel-03)
 - **Design the interface of stationary dining and moving circulation deliberately.** [The next table is uphill · panel 04](cases/indian-coffee-house.md#panel-04)
 - **Treat unoccupied space as a usable part of the layout, then check how a person approaches it.** [A poet saves you a seat · panel 03](cases/a-brasileira.md#panel-03)
+- **Check both scene and reflected fixtures from more than one occupied seat.** [Where does the café end? · panel 06](cases/confeitaria-colombo.md#panel-06)
 
 <a name="materials-and-assembly"></a>
 ## Materials, assemblies and detailing
@@ -70,6 +74,7 @@ Draw one representative detail. Check how it is made, cleaned and repaired, and 
 
 - **Follow the opening that admits light before deciding where a seat will benefit.** [A table above the books · panel 03](cases/cafe-aalto.md#panel-03)
 - **Study a material detail by what it does at the occupant’s position.** [The next table is uphill · panel 05](cases/indian-coffee-house.md#panel-05)
+- **A visible frame helps a visitor read the position of a reflective surface.** [Where does the café end? · panel 03](cases/confeitaria-colombo.md#panel-03)
 
 <a name="daylight-and-lighting"></a>
 ## Daylight and electric lighting
@@ -80,6 +85,7 @@ Compare daylight and electric light at the task and at eye level. Check orientat
 
 - **Follow the opening that admits light before deciding where a seat will benefit.** [A table above the books · panel 03](cases/cafe-aalto.md#panel-03)
 - **Study a material detail by what it does at the occupant’s position.** [The next table is uphill · panel 05](cases/indian-coffee-house.md#panel-05)
+- **A sightline sketch can predict which objects a flat mirror will pick up from one viewer position.** [Where does the café end? · panel 04](cases/confeitaria-colombo.md#panel-04)
 
 The source cases mainly document daylight. Electric lighting remains open for a future case with fixture, task, control and night-use evidence.
 

@@ -1,0 +1,55 @@
+ROOM FOR COFFEE 005
+Where does the café end?
+Confeitaria Colombo, Rua Gonçalves Dias 32, Centro, Rio de Janeiro
+Prepared 12 December 2026
+
+The story
+
+Suppose you have just taken a table. Across the room you can see another row of people drinking coffee. Follow the edge of the nearest carved wooden frame, and the row turns out to be a reflection. The six frames follow that small discovery, from the pastry counter to the view from a chair.
+
+The site
+
+Confeitaria Colombo opened on Rua Gonçalves Dias on 17 September 1894. The number 32 identifies its present Centro address. The 1914 illustrated report describes an expansion into these neighbouring premises. In 1900 new display cases attracted press attention, with savoury pastries laid out on crystal trays. On 1 October 1914, A Illustração Brazileira counted eight bevelled mirrors in wooden frames. A separate period account, discussed by the National Library, identifies Antwerp as their origin. The state heritage inventory places the Belgian mirrors along the side walls and credits the period furnishings and interior decoration to Antônio Borsoi. Rio’s municipal guide gives the mirrors a subject that an architectural drawing alone would miss. They catch the waiters going to and fro across the salon.
+
+Period feature, digital page 25
+https://hemeroteca-pdf.bn.gov.br/107468/per107468_1914_00129.pdf#page=25
+National Library of Brazil, historical account
+https://bndigital.bn.gov.br/artigos/memoria-a-tradicional-confeitaria-colombo/
+Rio municipal guide, p. 18
+https://www.rio.rj.gov.br/dlstatic/10112/6001255/4156912/GuiadeCompras.pdf#page=18
+
+What we learned from the design archive
+
+Kazuyo Sejima and Ryue Nishizawa of SANAA received the Pritzker Prize in 2010. The archive photograph P2010-04, by Hisao Suzuki, locates their Glass Pavilion at the Toledo Museum of Art. The project team’s account describes views layered through curved glass. To transfer that idea to a photograph of Colombo, frame 3 gives a viewer one physical edge to find. The carved upright separates what is on the wall from what appears beyond it.
+
+In SANAA’s 2009 Serpentine Pavilion, a polished overhead surface reflected the park and the people underneath. Colombo’s upright mirrors pick up the activity across a dining room. That change of orientation guided the choice of diagram. Frame 4 cuts horizontally through a table, the mirror and the viewer. The ray diagram shows which part of the café a seated person can see. It is an original illustration of a flat mirror, with the table’s image as far behind the surface as the table is in front.
+
+The historical sources date Colombo’s mirrors almost a century before the Serpentine Pavilion. SANAA supplies the lens for this study. The case photographs document a different material assembly and authorship in Rio.
+
+Pritzker Prize laureate record and Toledo archive photograph
+https://www.pritzkerprize.com/laureates/2010
+Toledo Glass Pavilion, associate architect's project account
+https://www.kendall-heaton.com/projects/toledo-museum-of-art-glass-pavilion/
+Serpentine Pavilion, commissioner’s project account and photographs
+https://www.serpentinegalleries.org/whats-on/serpentine-gallery-pavilion-2009-kazuyo-sejima-ryue-nishizawa-sanaa-0/
+Optical construction, OpenStax University Physics vol. 3, section 2.1
+https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors
+
+How to read the six frames
+
+01  Where does the café end?  A crowded photograph introduces the puzzle before revealing the boundary. The warm light stays in the image, and the dark blue title field carries the place name.
+02  Coffee on Gonçalves Dias.  A street entrance and a glass pastry counter lead from the sidewalk to the café. The photographs were taken in 2017 and 2012. The dates in the short history refer to the earlier events.
+03  Find the frame.  One pointer lands on the carved right upright of a mirror. The balcony, cabinets and people inside the wood border make the apparent depth visible. The eight-mirror count is the magazine’s observation in 1914.
+04  One table, seen twice.  A plan isolates a single flat mirror. Warm solid lines run from the table to the glass and back to the eye. A cool dashed line carries the viewer’s sightline to the image. The furniture symbol and cup reverse across the surface. The drawing demonstrates an optical relationship, using illustrative distances.
+05  Watch a waiter pass.  A balcony photograph shows the occupied tables and the path through them. Rio’s city guide describes the reflected movement. The still image records one moment and gives the reader the actual aisle to look for.
+06  Try it from your seat.  Two schematic views hold the mirror frame fixed while a lamp shifts across it. An upright mirror in another café will show a different scene depending on its position and the viewer’s seated eye level. Try the question from two available seats before choosing what to reflect.
+
+Typography and photographs
+
+Condensed headings give a name to each observation. A quieter serif sets the counter history, reflection and seating prompts. Pale blue identifies reflected space on the drawing. Warm paper, a solid line and explicit labels identify physical space. Image grades were adjusted per photograph to preserve warm lamps, pale marble, carved wood and the differences between the cameras. Five documentary photographs provide the evidence. The two drawings explain spatial effects that a single view from a camera cannot.
+
+Using the files
+
+Open Gallery.html for a local gallery. The six 1080 × 1350 PNGs appear in posting order in instagram. Use Caption.txt and Alt_text.txt for the carousel. The silent H.264 photo essay uses the same dimensions and has its own Reel_caption.txt. Photo_credits.md and Photo_credits.json record creators, capture dates, source links and licences. Keep the attribution and licence text with the images when posting.
+
+Each SVG in editable contains live text, original vector graphics and its embedded cropped photograph where applicable. The type families are Avenir Next Condensed, Avenir Next and Georgia, with system fallbacks. To change a layout, edit render.mjs. Storyboard.json contains the narrative and image descriptions, while Image_selection.json records the source choices, individual grades and pointer position. With Node.js and Sharp installed, run node render.mjs in this folder to rebuild the SVGs, PNGs and graded photographs. Motion rebuild instructions are in motion_src/Rebuild.md. The workbook carries the frame study, twelve research sources, documentary photograph register and design lessons.

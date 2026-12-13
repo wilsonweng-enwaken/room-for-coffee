@@ -1,0 +1,60 @@
+{
+  "series": "Room for Coffee",
+  "episode": "005",
+  "date": "2026-12-12",
+  "title": "Where does the café end?",
+  "place": "Confeitaria Colombo, Rua Gonçalves Dias 32, Centro, Rio de Janeiro, Brazil",
+  "panels": [
+    {
+      "slug": "01_Where_does_the_cafe_end",
+      "headline": "Where does the café end?",
+      "body": "At Confeitaria Colombo in Rio de Janeiro, you can look up from your coffee and find the room continuing in a mirror.",
+      "alt": "A crowded salon has marble-topped tables, tall framed mirrors, columns and an oval opening overhead. The reflections make the rows of tables hard to count. The cover asks Where does the café end?",
+      "photos": [
+        "salon"
+      ]
+    },
+    {
+      "slug": "02_Coffee_on_Goncalves_Dias",
+      "headline": "Coffee on Gonçalves Dias",
+      "body": "Colombo opened on Rua Gonçalves Dias in 1894. A confeitaria is a pastry shop. In 1900, its new displays made the news. Savoury pastries were laid out on crystal trays.",
+      "alt": "The street entrance of Confeitaria Colombo is paired with a curved glass pastry counter seen from inside. Colombo opened on Rua Gonçalves Dias in 1894. Text recalls that in 1900 the shop put savoury pastries on crystal trays.",
+      "photos": [
+        "street",
+        "counter"
+      ]
+    },
+    {
+      "slug": "03_Find_the_frame",
+      "headline": "Find the frame",
+      "body": "In 1914, a magazine counted eight mirrors in carved jacarandá frames. The glass came from Antwerp. Follow the wood with your eye. That is where the wall is.",
+      "alt": "A side-wall photograph shows lamps, tables and an upper gallery reflected inside a tall rectangle of dark carved wood. A small numbered pointer picks out the wooden frame. Text notes a 1914 magazine counted eight mirrors.",
+      "photos": [
+        "mirror"
+      ]
+    },
+    {
+      "slug": "04_One_table_seen_twice",
+      "headline": "One table, seen twice",
+      "body": "Light from the table bounces off the mirror and reaches your eye. Follow that last line backward and the table appears the same distance behind the glass as the real table is in front.",
+      "alt": "Original plan diagram. A solid line goes from a real table to an upright mirror and back to a seated viewer. A dashed extension runs behind the mirror to the table’s apparent position. The real and reflected tables are equally far from the mirror.",
+      "photos": []
+    },
+    {
+      "slug": "05_Watch_a_waiter_pass",
+      "headline": "Watch a waiter pass",
+      "body": "Rio’s city guide describes the mirrors catching the waiters as they cross the salon. From a table, you can follow the work of the café even while looking toward a wall.",
+      "alt": "Looking down from the balcony, people sit among pale tabletops on each side of a patterned central aisle. The photograph shows the actual floor layout. Text recounts the city guide’s description of waiters crossing the reflective salon.",
+      "photos": [
+        "balcony"
+      ]
+    },
+    {
+      "slug": "06_Try_it_from_your_seat",
+      "headline": "Try it from your seat",
+      "body": "At a café with a mirror, pick a lamp near the edge of the reflection. Shift one seat sideways if it is free. What leaves the frame? What comes into view?",
+      "alt": "Two original sketches hold the mirror frame still. The same pendant lamp appears near the right edge in the first view and nearer the middle in the second. A café exercise invites readers to try changing their own viewpoint.",
+      "photos": []
+    }
+  ]
+}

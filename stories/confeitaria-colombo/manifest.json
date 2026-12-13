@@ -1,0 +1,99 @@
+{
+  "episode": "005",
+  "source_date": "2026-12-12",
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "printed_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "printed_total": 6,
+  "files": [
+    {
+      "path": "caption.txt",
+      "bytes": 1911,
+      "sha256": "08495564cc9ead03566bd3a7132f580d8a167020f183694e3554e172120d2478"
+    },
+    {
+      "path": "reel-caption.txt",
+      "bytes": 1938,
+      "sha256": "32d44b1c46a4e2ecf450ba953ceb6298413d3fd944dcb9a694d26480f98b2d69"
+    },
+    {
+      "path": "alt-text.txt",
+      "bytes": 1521,
+      "sha256": "e2756b0f1351a148cd5b633aee819a626bc728a2eccf2a93bd52512164410c8e"
+    },
+    {
+      "path": "photo-credits.md",
+      "bytes": 3264,
+      "sha256": "6dbab61e559755acc9fd77d5688cf59752ef9b24088f50119ff0e35fd3013438"
+    },
+    {
+      "path": "photo-credits.json",
+      "bytes": 8852,
+      "sha256": "956bff2619bfad91d5897c97af793b29c593e20d3bb095a33ba24a62d85ca5c5"
+    },
+    {
+      "path": "research-sources.json",
+      "bytes": 5785,
+      "sha256": "0886c0ba4e0d650d0f04b5431f4be9be814c6425b5f33775fda370966ad53a88"
+    },
+    {
+      "path": "design-notes.txt",
+      "bytes": 6657,
+      "sha256": "d7c1f014c2335b8a7fec83c2a027acee02c1895515616556e253312076089c27"
+    },
+    {
+      "path": "storyboard.json",
+      "bytes": 3552,
+      "sha256": "54969c3df61ac65662b21c66d1f1d93b9b79b4dc562a5cc0d2ce258ca1636b23"
+    },
+    {
+      "path": "motion-storyboard.json",
+      "bytes": 1199,
+      "sha256": "d5aec49a73f9edc6737cadae99ed210b7f1c9a81dfb2902fba5b0e666118b3c6"
+    },
+    {
+      "path": "photo-essay.mp4",
+      "bytes": 2077254,
+      "sha256": "d85006c570f199291c040da34db2a3afe33c06dfee606a8f44baa9a4f477bee8"
+    },
+    {
+      "path": "panels/01_Where_does_the_cafe_end.png",
+      "bytes": 1886738,
+      "sha256": "38a3ffa8bd406ec98b8ed0f1da972d7df8c248425fc59b6c0ca0129fa2a23a1d"
+    },
+    {
+      "path": "panels/02_Coffee_on_Goncalves_Dias.png",
+      "bytes": 1407264,
+      "sha256": "bca3a258e044398aaac151b433abe44ddaf677adbe1d54102dcbab0c2dbfeea8"
+    },
+    {
+      "path": "panels/03_Find_the_frame.png",
+      "bytes": 1773633,
+      "sha256": "fff3bee8444b5dabc7a95c138f00ed27aa38a5ff85cb2e537e12acc7ec23f8bc"
+    },
+    {
+      "path": "panels/04_One_table_seen_twice.png",
+      "bytes": 127262,
+      "sha256": "92a0e8395a3f5aa57815e31f92b917cf24051c5f50cb57b8f020db48e1ab098e"
+    },
+    {
+      "path": "panels/05_Watch_a_waiter_pass.png",
+      "bytes": 1843818,
+      "sha256": "0816c4d3afc024563607cb71f0ad5739ea613e632123924ef537666513755ad7"
+    },
+    {
+      "path": "panels/06_Try_it_from_your_seat.png",
+      "bytes": 119041,
+      "sha256": "cca1a05ca7fe39b19f78f7976d0494c963a12f6a5082c3fe0d8bd9751f388fc4"
+    }
+  ]
+}

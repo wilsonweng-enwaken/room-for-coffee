@@ -66,5 +66,22 @@
     "summary": "An empty bronze chair beside Fernando Pessoa lets a passerby join a café table in Chiado.",
     "gallery": "stories/a-brasileira/README.md",
     "frame_count": 5
+  },
+  {
+    "id": "confeitaria-colombo",
+    "episode": "005",
+    "title": "Where does the café end?",
+    "place": "Confeitaria Colombo, Rua Gonçalves Dias 32, Centro, Rio de Janeiro, Brazil",
+    "label": "Confeitaria Colombo · Rio",
+    "date": "2026-12-12",
+    "coordinates": [
+      -43.17874,
+      -22.90517
+    ],
+    "location_source": "https://mapcarta.com/N338511051",
+    "place_source": "https://www.confeitariacolombo.com.br/contato/",
+    "summary": "A carved mirror frame helps a diner find where the salon ends and its reflection begins.",
+    "gallery": "stories/confeitaria-colombo/README.md",
+    "frame_count": 6
   }
 ]

@@ -19,4 +19,5 @@ Illustrated stories about the rooms, corners and public spaces where people stop
 - **Paley Park, Midtown Manhattan, New York City** · [002 · A waterfall on 53rd Street](stories/paley-park/README.md)
 - **Indian Coffee House, Thampanoor, Thiruvananthapuram, Kerala, India** · [003 · The next table is uphill](stories/indian-coffee-house/README.md)
 - **A Brasileira do Chiado, Lisbon, Portugal** · [004 · A poet saves you a seat](stories/a-brasileira/README.md)
+- **Confeitaria Colombo, Rua Gonçalves Dias 32, Centro, Rio de Janeiro, Brazil** · [005 · Where does the café end?](stories/confeitaria-colombo/README.md)
 <!-- room-story-index:end -->
