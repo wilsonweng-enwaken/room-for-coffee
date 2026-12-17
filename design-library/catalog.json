@@ -2,6 +2,13 @@
   "version": 1,
   "checked": "2026-12-17",
   "series": "Room for Coffee",
+  "visual_design": {
+    "brief": "design-library/visual-brief.md",
+    "examples": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/websites/examples/catalog.json",
+    "reviews": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/websites/reviews/catalog.json",
+    "framework": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/websites/catalog.json",
+    "room_case_prefix": "room-for-coffee-"
+  },
   "scope": "Architectural precedent and panel studies for spaces people inhabit over coffee.",
   "categories": [
     {

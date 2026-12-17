@@ -2,6 +2,10 @@
 
 Use these records to study the design of real spaces and learn how to explain a spatial decision with a photograph, sketch or diagram. The archive carries the evidence and reasoning between projects and agents.
 
+## Before storyboarding
+
+Follow the [design brief](visual-brief.md) and inspect the [inspiration examples](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites/examples) before choosing a visual treatment. Pair the architectural question with an explicit graphic decision. Check the actual panels against the seven visual categories and save the results with the existing spatial study.
+
 ## Read a case for the problem you have
 
 1. Open the [principles index](principles.md) and name the spatial decision you are trying to make.

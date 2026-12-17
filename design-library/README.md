@@ -2,7 +2,7 @@
 
 Architectural precedents, finished examples and field exercises for the spaces people inhabit over coffee.
 
-[Start here](START_HERE.md) · [Principles by topic](principles.md) · [Agent-readable catalog](catalog.json) · [Room for Coffee stories](../README.md)
+[Start here](START_HERE.md) · [Design brief](visual-brief.md) · [Inspiration links](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites/examples) · [Principles by topic](principles.md) · [Agent-readable catalog](catalog.json) · [Room for Coffee stories](../README.md)
 
 ## Cases
 
