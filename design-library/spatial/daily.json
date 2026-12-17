@@ -1,0 +1,446 @@
+{
+  "reviewed": "2026-12-17",
+  "cases": [
+    {
+      "episode": "001",
+      "slug": "cafe-aalto",
+      "title": "A table above the books",
+      "date": "2026-12-07",
+      "city": "Helsinki",
+      "question": "How can a café table feel sheltered and still look out into a tall public room?",
+      "deck": "A bookshop gallery puts a ceiling within reach and a tall hall in sight.",
+      "key": 4,
+      "related": "P1997-18",
+      "visual": {
+        "C": {
+          "panel": 4,
+          "detail": "The dark green page sets the pale section apart from the photographs. Rust arrows pick out light and sight.",
+          "test": "Turn the section gray. Can you still separate the two kinds of arrow?"
+        },
+        "L": {
+          "panel": 3,
+          "detail": "A dotted line runs from the photographed skylight to a sketch in the margin, linking a distant detail to its shape.",
+          "test": "Hide the line and ask which prism the drawing describes."
+        },
+        "T": {
+          "panel": 5,
+          "detail": "Large dates in matching type separate the bookstore opening from the arrival of the café.",
+          "test": "Cover the photograph. Ask which year belongs to the café."
+        },
+        "R": {
+          "panel": 6,
+          "detail": "Two plans repeat the same corner. The shifted chair makes the change in walking space easy to compare.",
+          "test": "Overlay the plans and check that the corner stays fixed."
+        },
+        "P": {
+          "panel": 2,
+          "detail": "The upper photograph keeps diners and the low ceiling together. The smaller view shows the drop beyond the rail.",
+          "test": "Hide the lower photograph. Can a reader still tell what lies beyond the rail?"
+        },
+        "D": {
+          "panel": 4,
+          "detail": "A dashed line begins at a seated figure’s eye and crosses the hall, showing why a low ceiling still allows a long view.",
+          "test": "Cover the word ‘view’ and trace the line back to its source."
+        },
+        "S": {
+          "panel": 6,
+          "detail": "The last page brings the bookstore question home by asking readers to move one chair and watch someone pass.",
+          "test": "Try the two positions in the same room. When do you pull your feet in?"
+        }
+      },
+      "review_type": "Retrospective reading",
+      "intro": "A low ceiling, a long view",
+      "reviewed": "2026-12-17"
+    },
+    {
+      "episode": "002",
+      "slug": "paley-park",
+      "title": "A waterfall on 53rd Street",
+      "date": "2026-12-09",
+      "city": "New York",
+      "question": "What can you hear from a coffee table a few steps off a busy Midtown street?",
+      "deck": "Move a chair toward a waterfall and listen for the traffic behind it.",
+      "key": 5,
+      "related": "P2017-03",
+      "visual": {
+        "C": {
+          "panel": 4,
+          "detail": "A mint height label stands beside the falling water on a dark field, keeping the number clear of the spray.",
+          "test": "Shrink the page to phone width. Are both the number and unit legible?"
+        },
+        "L": {
+          "panel": 2,
+          "detail": "The entrance steps span the foreground beneath a distant wall of water. One view connects arrival and destination.",
+          "test": "Crop out the steps. What disappears from the account of entering the park?"
+        },
+        "T": {
+          "panel": 1,
+          "detail": "The street name occupies a full line as large as the waterfall headline, giving the surprise a precise address.",
+          "test": "Read the cover for two seconds. Can you recall the street?"
+        },
+        "R": {
+          "panel": 6,
+          "detail": "Two numbered prompts repeat the same layout, making a comparison between standing and sitting easy to follow.",
+          "test": "Hide the place labels. Can a reader still tell where to begin?"
+        },
+        "P": {
+          "panel": 3,
+          "detail": "Loose chairs face several directions in one photograph, showing how a visitor could choose a different outlook.",
+          "test": "Find two chairs facing different ways before reading the caption."
+        },
+        "D": {
+          "panel": 5,
+          "detail": "The section places the entrance steps, a seated figure and the water wall on one ground line. The small rise becomes visible.",
+          "test": "Trace the floor from street to chair and mark the change in level."
+        },
+        "S": {
+          "panel": 4,
+          "detail": "After a choice of chairs, a close view of the waterfall gives the reader a sound source to listen for.",
+          "test": "Compare the sequence with the waterfall shown before the chairs. Which prompts a seat choice?"
+        }
+      },
+      "review_type": "Retrospective reading",
+      "intro": "A table within earshot",
+      "reviewed": "2026-12-17"
+    },
+    {
+      "episode": "003",
+      "slug": "indian-coffee-house",
+      "title": "The next table is uphill",
+      "date": "2026-12-10",
+      "city": "Thiruvananthapuram",
+      "question": "How can a diner stop at a level table while the aisle beside it continues uphill?",
+      "deck": "A spiral ramp and a place to sit share a single continuous room.",
+      "key": 4,
+      "related": "P2000-09",
+      "visual": {
+        "C": {
+          "panel": 6,
+          "detail": "A rust dotted turn branches from a dark blue line. The two paths separate stopping for coffee from walking on.",
+          "test": "Remove color and trace each route using the line styles alone."
+        },
+        "L": {
+          "panel": 4,
+          "detail": "A booth sketch sits below a photograph of a server beside diners. The smaller view isolates where the aisle passes.",
+          "test": "Cover the sketch. Can a reader locate the edge of the booth?"
+        },
+        "T": {
+          "panel": 1,
+          "detail": "The words ‘is uphill’ drop to a second line in rust italics, putting the climb at the center of the invitation.",
+          "test": "Compare a single-line title at phone size. Which words stay with the reader?"
+        },
+        "R": {
+          "panel": 5,
+          "detail": "A small grid repeats the triangular openings in the curved brick wall, making one unit of the screen easy to spot.",
+          "test": "Find the same cluster in the façade photograph without counting the full wall."
+        },
+        "P": {
+          "panel": 2,
+          "detail": "The tower shares the frame with street signs and neighboring buildings, giving the round façade a street-level scale.",
+          "test": "Tighten the crop to the tower alone. Which arrival cues disappear?"
+        },
+        "D": {
+          "panel": 3,
+          "detail": "Matching numbers pair three tables on a curved plan with the same stops on an unrolled incline.",
+          "test": "Ask a reader to find the highest of the three tables in both views."
+        },
+        "S": {
+          "panel": 4,
+          "detail": "After the rising route, a pause beside one booth explains how a diner can set a cup on a level table.",
+          "test": "Show the route alone. Can someone explain why the table stays level?"
+        }
+      },
+      "review_type": "Retrospective reading",
+      "intro": "The aisle climbs, the table stays level",
+      "reviewed": "2026-12-17"
+    },
+    {
+      "episode": "004",
+      "slug": "a-brasileira",
+      "title": "A poet saves you a seat",
+      "date": "2026-12-11",
+      "city": "Lisbon",
+      "question": "What makes an empty chair at a street-side table feel available to a passerby?",
+      "deck": "A bronze poet and a free seat let a passerby complete a scene.",
+      "key": 3,
+      "related": "P1998-02",
+      "visual": {
+        "C": {
+          "panel": 3,
+          "detail": "A pale figure fills one chair against dark green. The empty outline across the gold table makes the other place visible.",
+          "test": "Hide the labels. Which chair could you take?"
+        },
+        "L": {
+          "panel": 2,
+          "detail": "Two aligned dates sit beside short descriptions below the storefront, separating the opening of the shop from the coffee room.",
+          "test": "Ask which change in use happened in 1908 without referring to the photograph."
+        },
+        "T": {
+          "panel": 1,
+          "detail": "The italic second line addresses ‘you’, inviting the reader into the empty seat pictured above.",
+          "test": "Read the title without the second line. Who can the reader picture sitting down?"
+        },
+        "R": {
+          "panel": 5,
+          "detail": "The same chair and round table appear twice. Changing the arrow separates the direction of a view from a route to the seat.",
+          "test": "Hide the prompts and ask what each arrow describes."
+        },
+        "P": {
+          "panel": 4,
+          "detail": "Paired photographs show a vacant chair and a visitor beside Pessoa. Different viewpoints signal separate encounters.",
+          "test": "Check that each crop retains enough of the bronze figure to identify the setting."
+        },
+        "D": {
+          "panel": 3,
+          "detail": "A hat seen from above identifies Pessoa in plan, making the occupied chair legible at a glance.",
+          "test": "Remove the hat. Can the reader still match the chair to the cover?"
+        },
+        "S": {
+          "panel": 4,
+          "detail": "A visitor takes the place left open in the previous drawing, answering who might join the bronze poet.",
+          "test": "Pause after the plan and ask who could complete the group. Then reveal the photographs."
+        }
+      },
+      "review_type": "Retrospective reading",
+      "intro": "The invitation in an empty chair",
+      "reviewed": "2026-12-17"
+    },
+    {
+      "episode": "005",
+      "slug": "confeitaria-colombo",
+      "title": "Where does the café end?",
+      "date": "2026-12-12",
+      "city": "Rio de Janeiro",
+      "question": "From a café table, how can you tell where the room ends and its reflection begins?",
+      "deck": "A wooden frame tells you which way the room really continues.",
+      "key": 4,
+      "related": "P2010-04",
+      "visual": {
+        "C": {
+          "panel": 4,
+          "detail": "Cream marks the café floor and blue marks the reflected view. Solid and dashed lines reinforce the distinction.",
+          "test": "Switch to grayscale. Can a reader still identify the physical table?"
+        },
+        "L": {
+          "panel": 2,
+          "detail": "A doorway at left and a pastry counter at right lead the eye from the street to the first stop inside.",
+          "test": "Hide the two captions. Which image reads as the starting point?"
+        },
+        "T": {
+          "panel": 6,
+          "detail": "Two large rust questions close the page, drawing attention to what enters and leaves the mirror.",
+          "test": "Scan the page at phone size. Can you name both changes to watch for?"
+        },
+        "R": {
+          "panel": 6,
+          "detail": "The same frame appears twice while the lamp shifts sideways, isolating what a change of seat does to the view.",
+          "test": "Align the two frames and compare the lamp’s distance from the right edge."
+        },
+        "P": {
+          "panel": 5,
+          "detail": "The elevated view keeps the central aisle between rows of tables, showing where a waiter can cross a diner’s field of view.",
+          "test": "Crop to one table. Can you still trace a path through the room?"
+        },
+        "D": {
+          "panel": 4,
+          "detail": "A dashed extension continues behind the mirror to a second table outline, showing where the image appears to sit.",
+          "test": "Hide the labels and ask how many real tables are drawn."
+        },
+        "S": {
+          "panel": 3,
+          "detail": "The instruction to find the carved edge gives the reader a boundary to look for before the optical diagram.",
+          "test": "Pause here and ask where the real room stops. Check the answer against the next panel."
+        }
+      },
+      "review_type": "Retrospective reading",
+      "intro": "The room inside the mirror",
+      "reviewed": "2026-12-17"
+    },
+    {
+      "episode": "006",
+      "slug": "salon-de-the-rond",
+      "title": "How do you get up there?",
+      "date": "2026-12-16",
+      "city": "Tokyo",
+      "question": "From the lobby, how do you reach the café on top of the lower cone?",
+      "deck": "From the lobby a concrete cone looks out of reach. From the gallery, the crossing is level.",
+      "key": 4,
+      "related": "P2006-07",
+      "visual": {
+        "C": {
+          "panel": 2,
+          "panels": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "detail": "Vermilion singles out 2F, the connections in plan and the crossing in section. Readers can follow the route across changes in viewpoint.",
+          "test": "Remove the color and check whether the labels still distinguish the two levels."
+        },
+        "L": {
+          "panel": 4,
+          "panels": [
+            4
+          ],
+          "detail": "A photograph looking down the bridge sits above a horizontal section. The same crossing can be recognized from eye level and from the side.",
+          "test": "Ask a reader to identify the starting and ending points in both views."
+        },
+        "T": {
+          "panel": 2,
+          "panels": [
+            2,
+            3,
+            6
+          ],
+          "detail": "Bold level numbers distinguish 2F from 3F. Gallery 2E reappears in the directions. A reader has two landmarks to recall when meeting a friend.",
+          "test": "At phone size, ask which text gives a floor and which identifies a gallery."
+        },
+        "R": {
+          "panel": 1,
+          "panels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "detail": "The masthead and page number persist as the ground turns dark on the fifth panel. A break in the repeating layout marks the moment the reader reaches the destination.",
+          "test": "Lay all six panels side by side. Is the arrival easy to find?"
+        },
+        "P": {
+          "panel": 1,
+          "panels": [
+            1,
+            4,
+            5
+          ],
+          "detail": "The atrium overview gives way to the view down the railings and then a look back toward the lobby. The three camera positions allow the reader to imagine moving through the space.",
+          "test": "Check whether each crop preserves the edges needed to orient the viewer."
+        },
+        "D": {
+          "panel": 3,
+          "panels": [
+            3,
+            4
+          ],
+          "detail": "The plan shows two links. The section isolates one crossing and shows people at different heights. A reader can distinguish the connections in plan from the height relationship in section.",
+          "test": "Show only the drawings. Ask how many links appear and whether crossing the bridge involves a step."
+        },
+        "S": {
+          "panel": 1,
+          "panels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "detail": "The opening question leads to a choice of cone, a gallery landmark, a crossing, a look back and a message to a friend. The final instruction lets the reader use the answer.",
+          "test": "Hide panel 6 and ask for the level and landmark before revealing the message."
+        }
+      },
+      "review_type": "Retrospective reading",
+      "intro": "A café in the air",
+      "reviewed": "2026-12-17"
+    },
+    {
+      "episode": "007",
+      "slug": "caffe-florian",
+      "title": "One coffee, three ceilings.",
+      "date": "2026-12-17",
+      "city": "Venice",
+      "question": "At Caffè Florian, can you sit outside and still have a ceiling?",
+      "deck": "The first step outside takes you under an arcade. Only the second edge takes you under the sky.",
+      "key": 5,
+      "related": "P2022-07",
+      "visual": {
+        "C": {
+          "panel": 1,
+          "panels": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "detail": "Red velvet and gold mirror frames set the palette. A dark red seat and a diamond beneath it move together across the three miniature sections. The diamond gives the selected position a second cue in grayscale.",
+          "test": "Show the three miniatures without color or titles. Ask which seat is under the arcade."
+        },
+        "L": {
+          "panel": 2,
+          "panels": [
+            2,
+            3,
+            4
+          ],
+          "detail": "The salon and arcade photographs sit inside equal margins. The piazza reaches the edges of the page. Three vertical leaders identify the basilica, tables and covered walk. The change in width makes the moment of stepping into the square visible.",
+          "test": "Hide the location labels. Ask a reader to match the arcade in panel 3 to the building edge in panel 4."
+        },
+        "T": {
+          "panel": 2,
+          "panels": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "detail": "Roman numerals mark the three seating choices. They reappear beside the place names under the large section. Small Arabic figures count the pages. A reader can move between the photograph and the correct table without mistaking the page number for the seat.",
+          "test": "Ask which space II identifies on page 03. Check the names at a width of 360 pixels."
+        },
+        "R": {
+          "panel": 2,
+          "panels": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "detail": "Each small drawing holds the door and column still while the highlighted seat moves. The fifth panel enlarges that sequence into a single oblique section. The repeated profile makes a change in overhead cover easy to compare.",
+          "test": "Shuffle the three photographs. Ask a reader to restore the sequence from the small drawings alone."
+        },
+        "P": {
+          "panel": 1,
+          "panels": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "detail": "The cover keeps the entire doorway and tray. The salon keeps the ceiling and tables. The arcade keeps both walkers and diners. The painted cup gets a separate circular enlargement. A reader can trace the human activity without losing its setting.",
+          "test": "Compare the source files with the final crops. Check the cup, doorway, passing walkers and last row of chairs at phone size."
+        },
+        "D": {
+          "panel": 2,
+          "panels": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "detail": "The section separates the line of enclosure from the end of the roof. Three seated people give each space a comparable scale. Dotted leaders name the two edges. A reader can locate a sheltered outdoor table without relying on quantities or a floor plan.",
+          "test": "Ask a reader to point to the first seat outside and the first seat under the sky. Confirm the diagram communicates no measured distance."
+        },
+        "S": {
+          "panel": 1,
+          "panels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "detail": "A waiter carries a tray out of a doorway. Three seats lead to a drawing and then to a painted man with a cup, standing under the same arcade. The ending gives readers an unfamiliar view in which to use the idea they have just learned.",
+          "test": "Hide the final question and ask which ceiling is above the painted cup and how the reader knows."
+        }
+      },
+      "review_type": "Documented design decisions",
+      "intro": "One coffee, three ceilings",
+      "reviewed": "2026-12-17"
+    }
+  ]
+}

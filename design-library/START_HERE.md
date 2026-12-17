@@ -33,3 +33,15 @@ Keep missing creator, date or daily-link attribution explicit. Link to original 
 ## Posting format from episode 007
 
 Prepare the carousel, caption, hashtags and per-panel alt text. Produce a photo essay on explicit request. The previous episodes retain their published photo essays.
+
+
+## The spatial index
+
+Use the [framework](spatial/framework.md) to compare two cases. [Daily studies](spatial/daily.md) carry a visual observation, panel and untested exercise for each category. Search the [source list](spatial/precedents.md) by reference ID or project. Portfolio studies are separate from documented influences.
+
+### Adding a daily example
+
+1. Record the date, venue, evidence and use rights in the story. Add the study and ordered panel paths to [the main catalog](catalog.json). Keep existing IDs stable.
+2. Add a record in [daily.json](spatial/daily.json) using the Venice example. Note the key panel, related portfolio ID, the date and basis of the review and seven visual checks. Preserve earlier versions in Git history. Label later comparisons.
+3. Check [framework.json](spatial/framework.json) for a relevant second case. Confirm the links in the story, the image credits and the evidence limits. Update editorial dates, featured drawing and overview counts as necessary.
+4. From the repository root run `python3 design-library/spatial/refresh.py` and then repeat with `--check`. The build validates topic, panel, year and reference links and regenerates the daily pages and public reader from the JSON. Review a small screen and desktop before publishing. The public build uses the credited story panels and links to third-party sources. Keep any private study images outside the repository.

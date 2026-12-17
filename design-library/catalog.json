@@ -1160,5 +1160,13 @@
         }
       ]
     }
-  ]
+  ],
+  "spatial_index": {
+    "version": 1,
+    "reader": "design-library/index.html",
+    "framework": "design-library/spatial/framework.json",
+    "studies": "design-library/spatial/daily.json",
+    "portfolio_sources": "design-library/spatial/precedents.json",
+    "scope": "Eight spatial topics, seven graphic decisions, and a dated observation with a panel and test for each."
+  }
 }

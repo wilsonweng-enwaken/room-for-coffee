@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "reviewed": "2026-12-17",
+  "process": [
+    [
+      "Ask from a seat",
+      "Pick a small decision someone actually makes. Where can I wait for a friend? Can I sit outside in the rain? Write the question before choosing a building.",
+      "A guest wants an outdoor table with a ceiling."
+    ],
+    [
+      "Walk the route",
+      "Identify the first view, the moment of choice and the place where the person stops. Check the account against an operator, site record or drawing.",
+      "Florian lists service in three settings. The photographs connect them through the arcade."
+    ],
+    [
+      "Choose the drawing",
+      "Use a plan for neighbours and routes, a section for heights and shelter, an axonometric for overlapping spaces, or a detail for the way two materials meet.",
+      "A plan alone would hide the part that matters here. A cut through the doorway shows the ceiling continuing."
+    ],
+    [
+      "Read a precedent",
+      "Name the author, project, view and source. Write down one move you can borrow and one difference that prevents a literal transfer.",
+      "Iwan Baan’s dusk view of Kéré’s 2017 pavilion separates canopy and wall. The Venetian arcade has a different history and construction."
+    ],
+    [
+      "Make the comparison",
+      "Change one thing at a time. Keep a person, chair or eye level fixed. Label observations, interpretations and anything still unknown.",
+      "Keep the same seated posture and move it twice. Let the overhead condition change. The diagram gives no surveyed dimensions."
+    ],
+    [
+      "Try it elsewhere",
+      "Test the principle in a second place. Record a counterexample. Save the date, photograph credits, evidence, limits and the next question beside the finished panel.",
+      "Walk out of a café. Look up as you cross the door. Where does its shelter stop?"
+    ]
+  ],
+  "topics": [
+    {
+      "id": "site-and-thresholds",
+      "title": "Site, context and thresholds",
+      "question": "Study where a visitor first notices the destination, how the street connects to it and what changes on entry.",
+      "test": "Draw the street edge, first visible or audible cue, entrance condition and first stopping point. Check more than one approach.",
+      "short": "Thresholds",
+      "ask": "Where does the room begin?",
+      "principle": "A doorway, a change in sound and the end of a canopy can mark different boundaries.",
+      "exercise": "Mark the first cue and the physical crossing on the same route.",
+      "pair": [
+        "007:5",
+        "002:2"
+      ],
+      "refs": [
+        "P2022-07",
+        "P2017-03"
+      ],
+      "tags": "entrance door arcade outside boundary approach edge arrival street shelter"
+    },
+    {
+      "id": "program-and-circulation",
+      "title": "Space planning, circulation and adjacencies",
+      "question": "Map activities and who needs to move between them, including diners, staff and people passing through.",
+      "test": "Draw the diner and staff paths separately. Sketch the queue, seats and service points together, then test the overlap at busy times.",
+      "short": "Circulation",
+      "ask": "Can I pass while you sit?",
+      "principle": "Draw the person who stops beside the person still moving.",
+      "exercise": "Trace both paths. Circle the places where someone has to give way.",
+      "pair": [
+        "003:4",
+        "006:3"
+      ],
+      "refs": [
+        "P2000-09",
+        "P2006-07"
+      ],
+      "tags": "plan flow queue waiter service access ramp movement crossing bridge aisle adjacency"
+    },
+    {
+      "id": "section-and-volume",
+      "title": "Section, enclosure and volume",
+      "question": "Compare floor and ceiling levels, overhead enclosure and views between spaces at an occupant’s eye level.",
+      "test": "Cut a section through one important route or seat. Mark what can be seen, what provides cover and where volume opens up.",
+      "short": "Section",
+      "ask": "What is overhead?",
+      "principle": "Hold the seat still in the drawing while floor, roof and view change around it.",
+      "exercise": "Cut the seat and the neighbouring space in one drawing.",
+      "pair": [
+        "001:4",
+        "007:5"
+      ],
+      "refs": [
+        "P1997-18",
+        "P2008-15"
+      ],
+      "tags": "height enclosure void space volume canopy overhead shelter cover ceiling section roof cutaway"
+    },
+    {
+      "id": "furniture-and-clearances",
+      "title": "Human scale, furniture and clearances",
+      "question": "Lay out furniture with the body, the direction a chair faces and the space people need when the chair is occupied.",
+      "test": "Draw occupied and unoccupied layouts, including a pulled-out chair and a passing person. Check service access and the applicable clearances.",
+      "short": "Furniture",
+      "ask": "How much room does a chair take?",
+      "principle": "An empty chair is only its starting position. Test it with a body, a bag and a person passing.",
+      "exercise": "Sketch the chair tucked in and pulled out. Check clear space in person.",
+      "pair": [
+        "004:3",
+        "003:4"
+      ],
+      "refs": [
+        "P2006-02",
+        "P2024-16"
+      ],
+      "tags": "anthropometric body chair scale table posture reach occupied clearance sitting seat"
+    },
+    {
+      "id": "materials-and-assembly",
+      "title": "Materials, assemblies and detailing",
+      "question": "Study what a material does as an assembly, including openings, contact surfaces, weathering and maintenance.",
+      "test": "Draw one representative detail. Check how it is made, cleaned and repaired, and what evidence supports its claimed performance.",
+      "short": "Materials",
+      "ask": "What is the surface doing?",
+      "principle": "A joint or an edge can reveal how a surface filters light, carries weight or doubles a view.",
+      "exercise": "Draw the edge of one material and name the effect you can actually see.",
+      "pair": [
+        "005:3",
+        "003:5"
+      ],
+      "refs": [
+        "P2010-04",
+        "P2012-08"
+      ],
+      "tags": "brick masonry texture reflection mirror glass facade finish joint screen detail material construction"
+    },
+    {
+      "id": "daylight-and-lighting",
+      "title": "Daylight and electric lighting",
+      "question": "Follow light from its source through the opening, screen or fixture to the surfaces and people it serves.",
+      "test": "Compare daylight and electric light at the task and at eye level. Check orientation, time of day, glare, controls and the light needed after dark.",
+      "short": "Light",
+      "ask": "Where did that light come from?",
+      "principle": "Find the source, the opening and the surface that catches the light. A photograph only fixes one moment.",
+      "exercise": "Trace one patch of light backwards. Return at another hour.",
+      "pair": [
+        "001:3",
+        "003:5"
+      ],
+      "refs": [
+        "P1997-18",
+        "P2003-20"
+      ],
+      "tags": "sun daylight electric glare skylight lighting brightness shade reflection lamp"
+    },
+    {
+      "id": "acoustics-and-comfort",
+      "title": "Acoustics and environmental comfort",
+      "question": "Compare how sound, shade, air and temperature vary between places a person can choose to occupy.",
+      "test": "Listen at comparable positions. If performance matters, measure under documented conditions and check speech, noise, comfort and maintenance needs.",
+      "short": "Comfort",
+      "ask": "What changes when I move?",
+      "principle": "A room has more than one listening position. A square has more than one exposure.",
+      "exercise": "Try two seats at the same hour. Separate what you heard or felt from any measured result.",
+      "pair": [
+        "002:6",
+        "007:4"
+      ],
+      "refs": [
+        "P1998-10",
+        "P2022-13"
+      ],
+      "tags": "noise temperature quiet acoustic wind rain shade sound climate environment comfort weather"
+    },
+    {
+      "id": "access-and-public-life",
+      "title": "Accessibility and public life",
+      "question": "Study who can reach, use and share a space, including differing mobility, sensory and social needs.",
+      "test": "Trace an accessible arrival and a choice of seating from the public route. Check turning, approach, clearances, conditions of use and governing local requirements.",
+      "short": "Public life",
+      "ask": "Who gets to stop here?",
+      "principle": "An invitation to sit and an accessible path to the chair are different design questions.",
+      "exercise": "Identify who can approach, turn and sit. Check conditions of use and local requirements separately.",
+      "pair": [
+        "004:4",
+        "007:3"
+      ],
+      "refs": [
+        "P1998-02",
+        "P2025-08"
+      ],
+      "tags": "inclusion accessible disability wheelchair shared public life purchase seat social access civic"
+    }
+  ],
+  "visual_checks": [
+    {
+      "code": "C",
+      "name": "Color and contrast",
+      "question": "What needs to stand out, and what can recede?",
+      "test": "Reduce the design to phone size and grayscale. Check whether every cue still has a second signal.",
+      "aliases": [
+        "colour",
+        "palette",
+        "value",
+        "contrast",
+        "tonal range",
+        "semantic color",
+        "light and dark"
+      ]
+    },
+    {
+      "code": "L",
+      "name": "Layout and space",
+      "question": "Where does the eye land and how does it find the next detail?",
+      "test": "Hide decoration and mark the first three stops. Check the smallest screen and one large spread.",
+      "aliases": [
+        "composition",
+        "grid",
+        "white space",
+        "negative space",
+        "alignment",
+        "hierarchy",
+        "spatial relationships"
+      ]
+    },
+    {
+      "code": "T",
+      "name": "Typography",
+      "question": "What does a change in the lettering help a reader understand?",
+      "test": "Read a real title, caption and location name at their final size. Keep the accent marks and local script.",
+      "aliases": [
+        "type",
+        "font",
+        "lettering",
+        "type pairing",
+        "script",
+        "language",
+        "legibility"
+      ]
+    },
+    {
+      "code": "R",
+      "name": "Pattern and rhythm",
+      "question": "What repeats and what does one break in that pattern mean?",
+      "test": "Place adjacent views together. Find the constant and the one change a reader should notice.",
+      "aliases": [
+        "pattern",
+        "rhythm",
+        "repetition",
+        "motif",
+        "variation",
+        "cadence",
+        "loop"
+      ]
+    },
+    {
+      "code": "P",
+      "name": "Photography and image treatment",
+      "question": "What does the image establish, and what has the treatment changed?",
+      "test": "Compare source and final crops. Preserve the facts, credit, place, date, rights and any reconstruction label.",
+      "aliases": [
+        "photography",
+        "photo",
+        "image treatment",
+        "art direction",
+        "cropping",
+        "texture",
+        "material",
+        "lighting",
+        "illustration",
+        "color grading"
+      ]
+    },
+    {
+      "code": "D",
+      "name": "Diagrams and notation",
+      "question": "What relationship would be hard to see in a photograph alone?",
+      "test": "Decode each mark without the caption. Add units or a schematic label wherever the drawing could imply measurement.",
+      "aliases": [
+        "icons",
+        "annotation",
+        "diagram",
+        "notation",
+        "infographic",
+        "legend",
+        "mapping",
+        "measurement",
+        "cutaway"
+      ]
+    },
+    {
+      "code": "S",
+      "name": "Sequence and pacing",
+      "question": "What does the reader discover next, and why at this moment?",
+      "test": "Describe each step in one verb. Remove one and check whether the story or task still makes sense.",
+      "aliases": [
+        "sequence",
+        "pacing",
+        "storytelling",
+        "flow",
+        "interaction",
+        "motion",
+        "reveal",
+        "timeline"
+      ]
+    }
+  ]
+}

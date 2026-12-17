@@ -1,6 +1,24 @@
-# Room for Coffee · Design library
+# Room for Coffee · The spatial index
 
-Architectural precedents, finished examples and field exercises for the spaces people inhabit over coffee.
+[**Download the interactive reader**](https://github.com/wilsonweng-enwaken/room-for-coffee/raw/refs/heads/main/design-library/index.html) · [Framework](spatial/framework.md) · [Principles](principles.md) · [Daily studies](spatial/daily.md) · [Pritzker portfolios](spatial/precedents.md)
+
+Open the downloaded HTML in a browser. The interactive cutaway, search and comparison tools work locally. The public reader loads finished panels from this repository and links to the original portfolios. The pages below can also be read directly on GitHub.
+
+## Where does outside begin?
+
+[<img src="spatial/cutaway.svg" width="700" alt="A cutaway of three tables. The glazed café front ends before the covered arcade does. Tables continue into the open square.">](cases/caffe-florian.md)
+
+*Venice · Caffè Florian · 007* &nbsp; Schematic cutaway. The seats and proportions illustrate an idea. [Compare the three views](../stories/caffe-florian/README.md) · [Check the section](cases/caffe-florian.md#panel-05) · [Visual review](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/websites/reviews/2026-12-17-room-for-coffee-caffe-florian-v1.md)
+
+## Explore a design question
+
+| Start with | What you can do |
+| --- | --- |
+| [Framework](spatial/framework.md) | Follow one question from a person’s seat through a plan, section or cutaway to a test in a second place. |
+| [Eight spatial principles](principles.md) | Compare arrival, circulation, enclosure, furniture, materials, light, comfort and public life. |
+| [Daily studies](spatial/daily.md) | Look up 41 finished panels across seven places. Compare 49 graphic decisions with their limits and next tests. |
+| [Pritzker portfolios](spatial/precedents.md) | Find 600 source views across 30 award years. Identify the medium and original context of a reference. |
+| [Visual design library](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites) | Use the same seven checks for images, diagrams, text and storytelling across both archives. |
 
 [Start here](START_HERE.md) · [Design brief](visual-brief.md) · [Inspiration links](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites/examples) · [Principles by topic](principles.md) · [Agent-readable catalog](catalog.json) · [Room for Coffee stories](../README.md)
 

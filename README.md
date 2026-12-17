@@ -4,7 +4,9 @@
 
 Illustrated stories about the rooms, corners and public spaces where people stop for coffee.
 
-[Architectural design library](design-library/README.md) · [Start here for future agents](design-library/START_HERE.md)
+[**The spatial index**](design-library/README.md) · [Framework](design-library/spatial/framework.md) · [Principles](design-library/principles.md) · [Daily studies](design-library/spatial/daily.md) · [600 reference views](design-library/spatial/precedents.md)
+
+[Interactive spatial index · Download HTML](https://github.com/wilsonweng-enwaken/room-for-coffee/raw/refs/heads/main/design-library/index.html) · Open the downloaded file in a browser to compare seats, filter examples and search the archive.
 
 ## Explore the map
 
