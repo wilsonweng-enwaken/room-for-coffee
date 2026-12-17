@@ -25,3 +25,7 @@ Keep missing creator, date or daily-link attribution explicit. Link to original 
 ## Read the structured catalog
 
 [catalog.json](catalog.json) supplies stable category IDs, practice references and one record per episode. Each episode has daily, precedent and applications records. An application identifies the exact panel path, category IDs, evidence type, illustrated observation and its limits. Paths in the catalog are relative to the repository root. The galleries contain original captions and image credits.
+
+## Posting format from episode 007
+
+Prepare the carousel, caption, hashtags and per-panel alt text. Produce a photo essay on explicit request. The previous episodes retain their published photo essays.

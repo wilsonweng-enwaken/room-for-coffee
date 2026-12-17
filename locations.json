@@ -83,5 +83,22 @@
     "summary": "A carved mirror frame helps a diner find where the salon ends and its reflection begins.",
     "gallery": "stories/confeitaria-colombo/README.md",
     "frame_count": 6
+  },
+  {
+    "id": "salon-de-the-rond",
+    "episode": "006",
+    "title": "How do you get up there?",
+    "place": "Salon de Thé ROND, The National Art Center, Tokyo, Japan",
+    "label": "ROND · Tokyo",
+    "date": "2026-12-16",
+    "coordinates": [
+      139.7265,
+      35.66502
+    ],
+    "location_source": "https://mapcarta.com/W103425086",
+    "place_source": "https://www.nact.jp/en/info.html",
+    "summary": "A café is visible above the lobby. Two bridges from the gallery level explain how a visitor reaches it.",
+    "gallery": "stories/salon-de-the-rond/README.md",
+    "frame_count": 6
   }
 ]

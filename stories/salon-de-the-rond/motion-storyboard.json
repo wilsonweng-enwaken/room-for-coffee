@@ -1,0 +1,47 @@
+{
+  "series": "Room for Coffee",
+  "episode": "006",
+  "location": "Salon de Thé ROND, The National Art Center, Tokyo, Roppongi, Japan",
+  "format": "Silent photo essay with direct cuts",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "cards": [
+    {
+      "position": 1,
+      "hold": 6.5,
+      "headline": "How do you get up there?",
+      "source_png": "instagram/01_How_do_you_get_up_there.png"
+    },
+    {
+      "position": 2,
+      "hold": 7.5,
+      "headline": "Pick the lower cone",
+      "source_png": "instagram/02_Pick_the_lower_cone.png"
+    },
+    {
+      "position": 3,
+      "hold": 8.5,
+      "headline": "Across from Gallery 2E",
+      "source_png": "instagram/03_Across_from_Gallery_2E.png"
+    },
+    {
+      "position": 4,
+      "hold": 8,
+      "headline": "The last steps are level",
+      "source_png": "instagram/04_The_last_steps_are_level.png"
+    },
+    {
+      "position": 5,
+      "hold": 7.5,
+      "headline": "Coffee after the show",
+      "source_png": "instagram/05_Coffee_after_the_show.png"
+    },
+    {
+      "position": 6,
+      "hold": 8,
+      "headline": "Could a friend find you?",
+      "source_png": "instagram/06_Try_the_meeting_test.png"
+    }
+  ]
+}

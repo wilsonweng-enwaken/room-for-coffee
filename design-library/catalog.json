@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-12-13",
+  "checked": "2026-12-17",
   "series": "Room for Coffee",
   "scope": "Architectural precedent and panel studies for spaces people inhabit over coffee.",
   "categories": [
@@ -807,6 +807,185 @@
       ],
       "story_path": "stories/confeitaria-colombo/README.md",
       "study_path": "design-library/cases/confeitaria-colombo.md"
+    },
+    {
+      "slug": "salon-de-the-rond",
+      "episode": "006",
+      "date": "2026-12-16",
+      "title": "How do you get up there?",
+      "place": "Salon de Thé ROND, The National Art Center, Tokyo, Japan",
+      "credits": "Kisho Kurokawa architect & associates and Nihon Sekkei designed The National Art Center, Tokyo.",
+      "question": "From the lobby, how do you reach the café on top of the lower cone?",
+      "daily": {
+        "status": "no separate daily reference documented",
+        "date_note": "16 December 2026 studio notes identify the Pinacoteca precedent. A separate daily link is undocumented."
+      },
+      "precedent": {
+        "title": "Pinacoteca do Estado de São Paulo · Bridge photograph",
+        "credits": "Paulo Mendes da Rocha, Eduardo Colonelli and Weliton Ricoy Torres · Photograph by Nelson Kon. Mendes da Rocha received the 2006 Pritzker Prize.",
+        "reference": "P2006-07 · View along the courtyard bridge toward a brick doorway",
+        "url": "https://www.archdaily.com/894758/pinacoteca-do-estado-de-sao-paulo-paulo-mendes-da-rocha-plus-eduardo-colonelli-plus-weliton-ricoy-torres",
+        "award": "https://www.pritzkerprize.com/laureates/2006",
+        "lesson": "Keep railings and destination in the same frame. The approach photograph in panel 4 uses this view to explain where the bridge leads."
+      },
+      "site": [
+        [
+          "Floor map, 2F and 3F",
+          "https://www.nact.jp/english/media/FloorMap_En.pdf"
+        ],
+        [
+          "Restaurant / Cafés",
+          "https://www.nact.jp/english/shop/restaurant_cafe.html"
+        ],
+        [
+          "Three Cafés, Three Experiences",
+          "https://www.nact.jp/english/tips/2024/12/post_20241221.html"
+        ],
+        [
+          "Architecture",
+          "https://www.nact.jp/english/introduce/architecture.html"
+        ],
+        [
+          "Explore a master’s singular architecture",
+          "https://www.nact.jp/english/tips/2023/02/post_20230214_3.html"
+        ],
+        [
+          "About the National Art Center, Tokyo",
+          "https://www.nact.jp/english/introduce/about.html"
+        ],
+        [
+          "Salon de Thé ROND menu",
+          "https://www.hiramatsurestaurant.jp/eng/nacc-rond/menu/"
+        ],
+        [
+          "Salon de Thé ROND, venue profile",
+          "https://www.hiramatsurestaurant.jp/nacc-rond/"
+        ],
+        [
+          "Paulo Mendes da Rocha, 2006 laureate",
+          "https://www.pritzkerprize.com/laureates/2006"
+        ],
+        [
+          "Pinacoteca do Estado de São Paulo",
+          "https://www.archdaily.com/894758/pinacoteca-do-estado-de-sao-paulo-paulo-mendes-da-rocha-plus-eduardo-colonelli-plus-weliton-ricoy-torres"
+        ],
+        [
+          "Floor map by level",
+          "https://www.nact.jp/english/information/floormap/"
+        ],
+        [
+          "The National Art Center, Tokyo Profile, floor maps",
+          "https://www.nact.jp/english/art-library/publications/media/NACT_Profile20260901.pdf#page=11"
+        ]
+      ],
+      "examples": [
+        2,
+        3,
+        4
+      ],
+      "applications": [
+        {
+          "panel": 1,
+          "principles": [
+            "section-and-volume",
+            "site-and-thresholds",
+            "daylight-and-lighting"
+          ],
+          "evidence_type": "Documentary photograph",
+          "observed": "The counter, lobby and façade shadows show the height of the café.",
+          "application": "The cover gives the visitor the destination and leaves the route to be discovered.",
+          "takeaway": "Find where a destination first becomes visible.",
+          "check": "Photograph the first view from the entrance and mark the destination and first decision point.",
+          "limit": "One photograph records one position and lighting condition.",
+          "title": "How do you get up there?",
+          "panel_path": "stories/salon-de-the-rond/panels/01_How_do_you_get_up_there.png",
+          "alt": "Looking down into the sunlit atrium of The National Art Center, Tokyo. People sit around a circular counter on top of a concrete cone, with a narrow bridge at left and strips of window light across the floor. The cover asks how to get up there."
+        },
+        {
+          "panel": 2,
+          "principles": [
+            "section-and-volume",
+            "program-and-circulation"
+          ],
+          "evidence_type": "Documentary photograph with floor labels",
+          "observed": "Two café platforms appear above the atrium. The museum identifies ROND on level 2 and the brasserie on level 3.",
+          "application": "Level labels and a red pointer distinguish the two circles.",
+          "takeaway": "Destinations with similar silhouettes need another reliable cue.",
+          "check": "Ask a first-time visitor to identify both levels from the lobby.",
+          "limit": "The labels follow the museum guide. No height measurements were taken.",
+          "title": "Pick the lower cone",
+          "panel_path": "stories/salon-de-the-rond/panels/02_Pick_the_lower_cone.png",
+          "alt": "Two round dining platforms stand at different heights against the glass façade. A label identifies the third-floor brasserie farther back and the second-floor Salon de Thé ROND in front."
+        },
+        {
+          "panel": 3,
+          "principles": [
+            "program-and-circulation",
+            "site-and-thresholds",
+            "section-and-volume"
+          ],
+          "evidence_type": "Original schematic drawing from the museum map",
+          "observed": "The floor map shows two connections between the second-floor concourse and the café.",
+          "application": "Highlight both bridges and keep Gallery 2E as an orientation point.",
+          "takeaway": "Use a nearby room name to explain where a crossing begins.",
+          "check": "Trace both crossings on the current plan and check signage at the concourse.",
+          "limit": "The drawing gives no traffic direction, dimensions, capacities or access clearances.",
+          "title": "Across from Gallery 2E",
+          "panel_path": "stories/salon-de-the-rond/panels/03_Across_from_Gallery_2E.png",
+          "alt": "An original detail plan based on the museum’s second-floor map. Two narrow red bridges leave the concourse by Gallery 2E and converge on the rim of the round café. The open lobby separates the circle from the gallery side. The drawing is schematic."
+        },
+        {
+          "panel": 4,
+          "principles": [
+            "program-and-circulation",
+            "section-and-volume",
+            "materials-and-assembly"
+          ],
+          "evidence_type": "Documentary photograph and original schematic section",
+          "observed": "The bridge railings converge toward the café in the approach photograph.",
+          "application": "Repeat the bridge in red in a section so the reader can compare the lobby and gallery viewpoints.",
+          "takeaway": "Plan and eye-level view answer different route questions.",
+          "check": "Pair a photograph along a crossing with a section through the same position.",
+          "limit": "The 2013 photo shows a cord. Current circulation, slope and structure require site verification.",
+          "title": "The last steps are level",
+          "panel_path": "stories/salon-de-the-rond/panels/04_The_last_steps_are_level.png",
+          "alt": "A photograph from the second-floor concourse looks along the approach to the round café. An original side view below it shows a person on the lobby floor, a person crossing a short bridge on level two and tables at the same height as the gallery."
+        },
+        {
+          "panel": 5,
+          "principles": [
+            "furniture-and-clearances",
+            "section-and-volume",
+            "daylight-and-lighting"
+          ],
+          "evidence_type": "Documentary photograph and menu",
+          "observed": "Tables sit inside a rail with the atrium visible beyond.",
+          "application": "Keep the edge of the cone and the people in the same vertical crop.",
+          "takeaway": "A seated view can keep a connection to circulation below.",
+          "check": "Compare what a visitor sees seated and standing beside a guard.",
+          "limit": "The photograph gives no furniture or guard dimensions and the menu may change.",
+          "title": "Coffee after the show",
+          "panel_path": "stories/salon-de-the-rond/panels/05_Coffee_after_the_show.png",
+          "alt": "A close side view shows café visitors sitting behind a clear rail high above the lobby. The concrete wall curves inward under the tables, and a tall grid of windows frames the scene. The text asks which work from the exhibition you would go back to see."
+        },
+        {
+          "panel": 6,
+          "principles": [
+            "site-and-thresholds",
+            "access-and-public-life",
+            "program-and-circulation"
+          ],
+          "evidence_type": "Documentary photograph and editorial wayfinding exercise",
+          "observed": "The gallery number and level give a concrete instruction a friend can use.",
+          "application": "Put the landmark and the approach together in the closing message.",
+          "takeaway": "Give a recognizable landmark and the next route decision.",
+          "check": "Have a visitor follow the message from the entrance and record where they hesitate.",
+          "limit": "The depicted visitors are unidentified. Accessibility requires an independent route check.",
+          "title": "Could a friend find you?",
+          "panel_path": "stories/salon-de-the-rond/panels/06_Try_the_meeting_test.png",
+          "alt": "Two silhouetted visitors pass a sunlit wall in the museum. A short meeting message identifies the café on the cone and adds the route from Gallery 2E. The reader is asked to choose a visible landmark and the turn that gets a friend to it."
+        }
+      ]
     }
   ]
 }

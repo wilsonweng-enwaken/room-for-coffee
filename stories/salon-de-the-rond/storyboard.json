@@ -1,0 +1,61 @@
+{
+  "series": "Room for Coffee",
+  "episode": "006",
+  "date": "2026-12-16",
+  "title": "How do you get up there?",
+  "place": "Salon de Thé ROND, The National Art Center, Tokyo, Roppongi, Japan",
+  "panels": [
+    {
+      "slug": "01_How_do_you_get_up_there",
+      "headline": "How do you get up there?",
+      "body": "Your friend picked a spot for coffee. It’s on top of a concrete cone at The National Art Center, Tokyo.",
+      "alt": "Looking down into the sunlit atrium of The National Art Center, Tokyo. People sit around a circular counter on top of a concrete cone, with a narrow bridge at left and strips of window light across the floor. The cover asks how to get up there.",
+      "photos": [
+        "hero"
+      ]
+    },
+    {
+      "slug": "02_Pick_the_lower_cone",
+      "headline": "Pick the lower cone",
+      "body": "3F · A brasserie sits on top of the taller cone, farther back in the lobby. 2F · Your table is on the lower cone, at a café called Salon de Thé ROND.",
+      "alt": "Two round dining platforms stand at different heights against the glass façade. A label identifies the third-floor brasserie farther back and the second-floor Salon de Thé ROND in front.",
+      "photos": [
+        "cones"
+      ]
+    },
+    {
+      "slug": "03_Across_from_Gallery_2E",
+      "headline": "Across from Gallery 2E",
+      "body": "Find Gallery 2E on the second floor. Two short bridges span the gap between the concourse and the round café.",
+      "alt": "An original detail plan based on the museum’s second-floor map. Two narrow red bridges leave the concourse by Gallery 2E and converge on the rim of the round café. The open lobby separates the circle from the gallery side. The drawing is schematic.",
+      "photos": []
+    },
+    {
+      "slug": "04_The_last_steps_are_level",
+      "headline": "The last steps are level",
+      "body": "From the lobby, you look up at the tables. From the gallery, you walk straight across to them.",
+      "alt": "A photograph from the second-floor concourse looks along the approach to the round café. An original side view below it shows a person on the lobby floor, a person crossing a short bridge on level two and tables at the same height as the gallery.",
+      "photos": [
+        "approach"
+      ]
+    },
+    {
+      "slug": "05_Coffee_after_the_show",
+      "headline": "Coffee after the show",
+      "body": "At ROND, you can order coffee with two macarons. Look down from the rail. There’s the lobby where you started. Which work would you go back to see?",
+      "alt": "A close side view shows café visitors sitting behind a clear rail high above the lobby. The concrete wall curves inward under the tables, and a tall grid of windows frames the scene. The text asks which work from the exhibition you would go back to see.",
+      "photos": [
+        "tables"
+      ]
+    },
+    {
+      "slug": "06_Try_the_meeting_test",
+      "headline": "Could a friend find you?",
+      "body": "“Meet me at the café on the cone.” “Second floor, across from 2E.” Imagine texting a friend at your next café. What would they see first? Where would they need to turn to reach you?",
+      "alt": "Two silhouetted visitors pass a sunlit wall in the museum. A short meeting message identifies the café on the cone and adds the route from Gallery 2E. The reader is asked to choose a visible landmark and the turn that gets a friend to it.",
+      "photos": [
+        "friends"
+      ]
+    }
+  ]
+}

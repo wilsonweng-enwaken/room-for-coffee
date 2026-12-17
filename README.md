@@ -20,4 +20,5 @@ Illustrated stories about the rooms, corners and public spaces where people stop
 - **Indian Coffee House, Thampanoor, Thiruvananthapuram, Kerala, India** · [003 · The next table is uphill](stories/indian-coffee-house/README.md)
 - **A Brasileira do Chiado, Lisbon, Portugal** · [004 · A poet saves you a seat](stories/a-brasileira/README.md)
 - **Confeitaria Colombo, Rua Gonçalves Dias 32, Centro, Rio de Janeiro, Brazil** · [005 · Where does the café end?](stories/confeitaria-colombo/README.md)
+- **Salon de Thé ROND, The National Art Center, Tokyo, Japan** · [006 · How do you get up there?](stories/salon-de-the-rond/README.md)
 <!-- room-story-index:end -->

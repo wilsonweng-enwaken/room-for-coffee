@@ -1,0 +1,91 @@
+{
+  "episode": "006",
+  "date": "2026-12-16",
+  "printed_total": 6,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "panels": [
+    {
+      "path": "stories/salon-de-the-rond/panels/01_How_do_you_get_up_there.png",
+      "bytes": 2047509,
+      "sha256": "7afa9a592566cfd28086482dcb8761c219c4ad2164cec0b506c4600f3553e8ce",
+      "blob": "65f61ceb0a9f09f14bcbd4634124d318e04982ad",
+      "printed_index": 1,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/salon-de-the-rond/panels/02_Pick_the_lower_cone.png",
+      "bytes": 1465157,
+      "sha256": "965ebc11415b8b91296aaf60461dbb0455061a6efbf2765dd815215348f40a5a",
+      "blob": "b7a7217188989af2a49ad25cda555d956f1409ee",
+      "printed_index": 2,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/salon-de-the-rond/panels/03_Across_from_Gallery_2E.png",
+      "bytes": 148381,
+      "sha256": "66466765698d07dca0adbdf6e321db96e4f662642837580b506a91ffe7fc1cb4",
+      "blob": "b53e5802edefe551cce00634d7e6c0567de801d8",
+      "printed_index": 3,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/salon-de-the-rond/panels/04_The_last_steps_are_level.png",
+      "bytes": 1444521,
+      "sha256": "d46c3f0a2b9dac43de732ca08f82663ab092b0f4f4f3e23d1335d04973085d1d",
+      "blob": "a14955aa9f3954a6da94b357ba19742e0e0bb3da",
+      "printed_index": 4,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/salon-de-the-rond/panels/05_Coffee_after_the_show.png",
+      "bytes": 1367071,
+      "sha256": "bca41f182fb2672fdd65f79e6c2ce1e82faec4b385b6888ef522648825b66aed",
+      "blob": "96e559304a83f347d94a08c9ccaaf06189053385",
+      "printed_index": 5,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/salon-de-the-rond/panels/06_Try_the_meeting_test.png",
+      "bytes": 1289889,
+      "sha256": "37263ab8808865aed00a8c101699812e77cc818e230fd72aa9089d9bee2fe7a7",
+      "blob": "18a296983d1a2ca9a6e3a5bae40af40cd96e1787",
+      "printed_index": 6,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    }
+  ],
+  "photo_essay": {
+    "path": "stories/salon-de-the-rond/motion.mp4",
+    "bytes": 2292661,
+    "sha256": "cb8a4ed1a34cc71a415dea837ca66b08b1898ce90d8199be9c063eb00ef6af4e",
+    "blob": "78127dd29172ea2f7c8bf550871408824fd3b049"
+  },
+  "caption": "caption.txt",
+  "credits": "photo-credits.md"
+}
