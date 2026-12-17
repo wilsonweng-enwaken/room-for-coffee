@@ -1,0 +1,110 @@
+[
+  {
+    "id": "R1",
+    "title": "Staff & Service",
+    "publisher": "Caffè Florian",
+    "date": "Undated",
+    "url": "https://caffeflorian.com/en/florian-people/staff/",
+    "scope": "The operator describes serving guests in its rooms, under the arches and out in the square. It gives no seating plan or daily guarantee.",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "R2",
+    "title": "Plan your event",
+    "publisher": "Caffè Florian",
+    "date": "Undated",
+    "url": "https://caffeflorian.com/en/servizi/plan-your-event/",
+    "scope": "The venue also lists these three settings for events. They offer a choice of surroundings within one café.",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "R3",
+    "title": "Visit us in Saint Mark’s Square",
+    "publisher": "Caffè Florian",
+    "date": "Undated",
+    "url": "https://caffeflorian.com/en/contacts/",
+    "scope": "The café is at Piazza San Marco 57, Venice, beneath the Procuratie Nuove.",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "R4",
+    "title": "St Mark’s Square Venice",
+    "publisher": "Caffè Florian",
+    "date": "16 October 2025",
+    "url": "https://caffeflorian.com/en/st-marks-square-venice-history-architecture-and-timeless-cafes/",
+    "scope": "The Procuratie Nuove occupy the south side of the square. Their arcade predates the coffeehouse.",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "R5",
+    "title": "The origins of Caffè Florian",
+    "publisher": "Caffè Florian",
+    "date": "8 September 2026",
+    "url": "https://caffeflorian.com/en/floriano-francesconi-and-the-origins-of-the-worlds-oldest-cafe/",
+    "scope": "Floriano Francesconi opened the coffeehouse on 29 December 1720 in two rooms beneath the Procuratie Nuove.",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "R6",
+    "title": "Caffè Florian Halls",
+    "publisher": "Caffè Florian",
+    "date": "Undated",
+    "url": "https://caffeflorian.com/en/florian-venezia/florian-halls-2/",
+    "scope": "In 1858 the owners commissioned architect Lodovico Cadorin to restore and redecorate the café. Its current interiors reflect later work.",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "R7",
+    "title": "The ritual of coffee in Venice",
+    "publisher": "Caffè Florian",
+    "date": "24 February 2026",
+    "url": "https://caffeflorian.com/en/why-coffee-becomes-a-timeless-cultural-ritual-at-caffe-florian-in-venice/",
+    "scope": "The operator describes gilded mirrors, red velvet sofas and light from the square. The photograph establishes the specific arrangement shown.",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "R8",
+    "title": "Room of the Illustrious Men",
+    "publisher": "Caffè Florian",
+    "date": "Undated",
+    "url": "https://caffeflorian.com/en/florian-venezia/florian-halls/sala-degli-uomini-illustri/",
+    "scope": "This room once connected the arcade to an inner court. Its painted ceiling illustrates the variety of interiors. The room in frame 2 remains unnamed.",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "R9",
+    "title": "Serpentine Pavilion, London",
+    "publisher": "The Pritzker Architecture Prize, photo by Iwan Baan",
+    "date": "2017 project, 2022 laureate",
+    "url": "https://www.pritzkerprize.com/laureates/diebedo-francis-kere",
+    "scope": "In the dusk photograph P2022-07, the bright roof reaches past the blue wall at right. The prize went to Diébédo Francis Kéré for his body of work.",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "R10",
+    "title": "Serpentine Pavilion 2017 by Francis Kéré",
+    "publisher": "Serpentine Galleries",
+    "date": "23 Jun to 19 Nov 2017",
+    "url": "https://www.serpentinegalleries.org/whats-on/serpentine-pavilion-2017-designed-francis-kere/",
+    "scope": "The temporary London pavilion paired a broad canopy with an open courtyard and four entrances. Its design offers a way to read overhead cover.",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "R11",
+    "title": "See it in section, frame 4",
+    "publisher": "Room for Coffee 001, Café Aalto",
+    "date": "7 December 2026",
+    "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/cafe-aalto/panels/04_See_it_in_section.png",
+    "scope": "The Helsinki diagram starts a sightline at a seated reader. The Venice section adapts that human scale to compare three overhead conditions.",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "R12",
+    "title": "Venice: Piazza San Marco and the Colonnade of the Procuratie Nuove",
+    "publisher": "Canaletto, National Gallery, London, NG2516",
+    "date": "About 1756",
+    "url": "https://www.nationalgallery.org.uk/paintings/canaletto-venice-the-procuratie-nuove",
+    "scope": "The man in green holds a cup near Florian. The artist widened an arch and omitted a pier. The painting cannot establish exact dimensions or the contents of the cup.",
+    "checked": "2026-12-17"
+  }
+]

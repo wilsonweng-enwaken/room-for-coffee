@@ -100,5 +100,22 @@
     "summary": "A café is visible above the lobby. Two bridges from the gallery level explain how a visitor reaches it.",
     "gallery": "stories/salon-de-the-rond/README.md",
     "frame_count": 6
+  },
+  {
+    "id": "caffe-florian",
+    "episode": "007",
+    "title": "One coffee, three ceilings.",
+    "place": "Caffè Florian, Piazza San Marco, Venice, Italy",
+    "label": "Caffè Florian · Venice",
+    "date": "2026-12-17",
+    "coordinates": [
+      12.33828,
+      45.4336
+    ],
+    "location_source": "https://mapcarta.com/N12453807859",
+    "place_source": "https://caffeflorian.com/en/florian-people/staff/",
+    "summary": "At Caffè Florian a waiter can bring your coffee to three places. A step through the door takes you outside. It takes another crossing to reach the sky.",
+    "gallery": "stories/caffe-florian/README.md",
+    "frame_count": 6
   }
 ]

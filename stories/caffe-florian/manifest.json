@@ -1,0 +1,85 @@
+{
+  "episode": "007",
+  "date": "2026-12-17",
+  "printed_total": 6,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "panels": [
+    {
+      "path": "stories/caffe-florian/panels/01_One_coffee_three_ceilings.png",
+      "bytes": 1126630,
+      "sha256": "4d021088272bc252af07ac33d75da2d8c49498905e38c75eb66d4b096ba1782e",
+      "blob": "4ce25033993065a9989c3d7941d48309904dfa9b",
+      "printed_index": 1,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/caffe-florian/panels/02_The_salon.png",
+      "bytes": 2026196,
+      "sha256": "a03cae7f66c66309ae7fc56eb62510177e01f8c084246ad97885054bb016c711",
+      "blob": "03336bb23e49386bb7b1859995c1a8c44d9e8f6a",
+      "printed_index": 2,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/caffe-florian/panels/03_The_arcade.png",
+      "bytes": 1569314,
+      "sha256": "46d98109c523e9d3eb93b6820fc2213e563b809b8f75bdba65f34a857d723d30",
+      "blob": "76c5a1c0b7867f0a268ec3938b578cd321a8b7de",
+      "printed_index": 3,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/caffe-florian/panels/04_The_piazza.png",
+      "bytes": 1125417,
+      "sha256": "4752cb46c58cf1308b468de29452d11638e0f62f1bfa6664339e22c7b905dff8",
+      "blob": "ad49ff65551e9866bf6033d8dcf2c476446afee3",
+      "printed_index": 4,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/caffe-florian/panels/05_Where_does_outside_begin.png",
+      "bytes": 190557,
+      "sha256": "70142573acdf626df06ab01e8adb2f32943b948d7595890ba3c838141f3f504f",
+      "blob": "c56d956609119eebc219a7bd80eab8e185285ef2",
+      "printed_index": 5,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/caffe-florian/panels/06_The_man_in_green.png",
+      "bytes": 1464368,
+      "sha256": "240203afb56876952a8f6f6e98923576daf907f95c011c37d7a54f91244f09fb",
+      "blob": "cc23a9a4e56d56c9259f52a609725f2506a3e6a3",
+      "printed_index": 6,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    }
+  ],
+  "caption": "caption.txt",
+  "credits": "photo-credits.md"
+}

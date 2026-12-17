@@ -1,0 +1,80 @@
+{
+  "series": "Room for Coffee",
+  "episode": "007",
+  "date": "2026-12-17",
+  "title": "One coffee, three ceilings.",
+  "place": "Caffè Florian, Piazza San Marco, Venice, Italy",
+  "question": "At Caffè Florian, can you sit outside and still have a ceiling?",
+  "panels": [
+    {
+      "slug": "01_One_coffee_three_ceilings",
+      "headline": "One coffee, three ceilings.",
+      "body": "At Caffè Florian in Venice, where would you sit?",
+      "alt": "A waiter in a white jacket carries a tray through the doorway of Caffè Florian in Venice. The tile diamonds underfoot echo a gold pattern on the burgundy cover. One coffee, three ceilings. Where would you sit?",
+      "photos": [
+        "waiter"
+      ],
+      "readerPrompt": "How can a single café have three ceilings?",
+      "decision": "Keep the whole door and tray in view. Pick up the floor diamonds in the page border.",
+      "takeaway": "Look at the threshold a person crosses with a cup."
+    },
+    {
+      "slug": "02_The_salon",
+      "headline": "The salon",
+      "body": "Settle into the red velvet. Follow the gold around the mirrors, then look up. It runs across the ceiling too.",
+      "alt": "In a narrow salon, small white tables line two red benches. Gilded mirror frames and wall lamps lead the eye to gold panels overhead. The first of three small seats is highlighted inside the room.",
+      "photos": [
+        "salon"
+      ],
+      "readerPrompt": "Which detail connects the walls to the ceiling?",
+      "decision": "Hold the room on its centreline so the eye moves up from paired tables to the ceiling.",
+      "takeaway": "Walls and ceiling enclose the first seat."
+    },
+    {
+      "slug": "03_The_arcade",
+      "headline": "The arcade",
+      "body": "Step through the door. You can sit outside and still have a ceiling. People walk past your table on the way to the square.",
+      "alt": "A row of café doors and tables lines one side of a covered passage. People walk beside the tables and a white globe lamp glows overhead. The middle seat is outside the room but under cover.",
+      "photos": [
+        "arcade"
+      ],
+      "readerPrompt": "Can you be outside before the cover ends?",
+      "decision": "Keep the ceiling, door, passersby and tables in one view. Move the locator to the middle seat.",
+      "takeaway": "The arcade gives both walkers and diners cover."
+    },
+    {
+      "slug": "04_The_piazza",
+      "headline": "The piazza",
+      "body": "Beyond the arches, the tables spill into Piazza San Marco. From here, the sky is your ceiling.",
+      "alt": "Empty café chairs stand on stone paving in Piazza San Marco. St Mark’s Basilica is ahead and a long arcade runs down the right. The third seat is beyond the covered walk, under open sky.",
+      "photos": [
+        "piazza"
+      ],
+      "readerPrompt": "Where does the ceiling stop?",
+      "decision": "Let the wide view show the full spread of chairs against the edge of the arcade. Label St Mark’s, the café tables and the covered walk.",
+      "takeaway": "A seat beyond the arches is open to the sky."
+    },
+    {
+      "slug": "05_Where_does_outside_begin",
+      "headline": "Where does outside begin?",
+      "body": "The room ends at the door. The cover ends at the columns. The space between is wide enough for a walk and a coffee.",
+      "alt": "A schematic section shows three people at café tables. From left to right, one sits inside the salon, one in the covered arcade outside the door and one past the columns in the open square. Two lines mark where the room ends and where the cover ends.",
+      "photos": [],
+      "readerPrompt": "How can the second table be both outside and sheltered?",
+      "decision": "Separate the café front from the outer columns in a section with three diners. Show no dimensions.",
+      "takeaway": "The depth between those edges makes a third kind of seat possible."
+    },
+    {
+      "slug": "06_The_man_in_green",
+      "headline": "The man in green",
+      "body": "Around 1756, Canaletto painted a man holding a cup here. Find his green cloak. Which ceiling did he choose?",
+      "alt": "Detail of Canaletto’s painting of the Procuratie Nuove, about 1756. A man in a green cloak holds a cup and saucer on the right, under the arcade beside a pillar. A circular inset enlarges the cup. To the left, people cross the sunlit square.",
+      "photos": [
+        "canaletto"
+      ],
+      "readerPrompt": "Can you find the middle place again in a painting?",
+      "decision": "Enlarge a detail that keeps the cup, the pier, the covered passage and the open square in the same view. A linked detail makes the cup easier to spot.",
+      "takeaway": "The man stands beneath the arcade. His drink and its origin are unknown."
+    }
+  ]
+}

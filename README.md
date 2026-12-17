@@ -21,4 +21,5 @@ Illustrated stories about the rooms, corners and public spaces where people stop
 - **A Brasileira do Chiado, Lisbon, Portugal** · [004 · A poet saves you a seat](stories/a-brasileira/README.md)
 - **Confeitaria Colombo, Rua Gonçalves Dias 32, Centro, Rio de Janeiro, Brazil** · [005 · Where does the café end?](stories/confeitaria-colombo/README.md)
 - **Salon de Thé ROND, The National Art Center, Tokyo, Japan** · [006 · How do you get up there?](stories/salon-de-the-rond/README.md)
+- **Caffè Florian, Piazza San Marco, Venice, Italy** · [007 · One coffee, three ceilings.](stories/caffe-florian/README.md)
 <!-- room-story-index:end -->

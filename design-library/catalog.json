@@ -993,6 +993,172 @@
           "alt": "Two silhouetted visitors pass a sunlit wall in the museum. A short meeting message identifies the café on the cone and adds the route from Gallery 2E. The reader is asked to choose a visible landmark and the turn that gets a friend to it."
         }
       ]
+    },
+    {
+      "episode": "007",
+      "title": "One coffee, three ceilings.",
+      "date": "2026-12-17",
+      "place": "Caffè Florian, Piazza San Marco, Venice, Italy",
+      "question": "At Caffè Florian, can you sit outside and still have a ceiling?",
+      "slug": "caffe-florian",
+      "credits": "Caffè Florian occupies the Procuratie Nuove on Piazza San Marco. The study concerns its seating and the public arcade. It assigns no single designer to the whole ensemble.",
+      "daily": {
+        "status": "documented",
+        "creator": "Room for Coffee",
+        "title": "Café Aalto · panel 04, See it in section",
+        "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/cafe-aalto/panels/04_See_it_in_section.png",
+        "date_note": "7 December 2026. Editorial selection for 17 December, with no new external submission.",
+        "lesson": "Anchor the section with someone sitting down.",
+        "used": "The small seat marker moves across panels 2–4. Panel 5 brings all three diners together."
+      },
+      "precedent": {
+        "title": "Serpentine Pavilion, London · 2017",
+        "credits": "Diébédo Francis Kéré, 2022 Pritzker laureate. Dusk photograph by Iwan Baan.",
+        "reference": "P2022-07 · Official laureate portfolio, photographed from outside at dusk",
+        "url": "https://www.pritzkerprize.com/laureates/diebedo-francis-kere",
+        "award": "https://www.pritzkerprize.com/laureates/diebedo-francis-kere",
+        "lesson": "At the right of the photograph, a luminous canopy extends beyond the blue wall. Panel 5 uses two vertical marks to separate enclosure from cover. The comparison concerns how we read an edge. It implies no historical connection."
+      },
+      "site": [
+        [
+          "Staff & Service",
+          "https://caffeflorian.com/en/florian-people/staff/"
+        ],
+        [
+          "Plan your event",
+          "https://caffeflorian.com/en/servizi/plan-your-event/"
+        ],
+        [
+          "Visit us in Saint Mark’s Square",
+          "https://caffeflorian.com/en/contacts/"
+        ],
+        [
+          "Caffè Florian Halls",
+          "https://caffeflorian.com/en/florian-venezia/florian-halls-2/"
+        ],
+        [
+          "Serpentine Pavilion 2017 by Francis Kéré",
+          "https://www.serpentinegalleries.org/whats-on/serpentine-pavilion-2017-designed-francis-kere/"
+        ],
+        [
+          "Venice: Piazza San Marco and the Colonnade of the Procuratie Nuove",
+          "https://www.nationalgallery.org.uk/paintings/canaletto-venice-the-procuratie-nuove"
+        ],
+        [
+          "Image credits and reuse",
+          "../stories/caffe-florian/photo-credits.md"
+        ]
+      ],
+      "examples": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "applications": [
+        {
+          "panel": 1,
+          "principles": [
+            "site-and-thresholds",
+            "program-and-circulation"
+          ],
+          "evidence_type": "Site photograph",
+          "observed": "A server carrying a tray crosses the doorway. The floor pattern continues in front of him.",
+          "application": "Keep the whole door and tray in view. Pick up the floor diamonds in the page border.",
+          "takeaway": "Cross the threshold with a person before drawing the line.",
+          "check": "Follow a server and a guest on separate sketches. Mark where their paths cross.",
+          "limit": "The photograph records one crossing. It cannot establish a normal route or the clear width.",
+          "title": "One coffee, three ceilings.",
+          "panel_path": "stories/caffe-florian/panels/01_One_coffee_three_ceilings.png",
+          "alt": "A waiter in a white jacket carries a tray through the doorway of Caffè Florian in Venice. The tile diamonds underfoot echo a gold pattern on the burgundy cover. One coffee, three ceilings. Where would you sit?"
+        },
+        {
+          "panel": 2,
+          "principles": [
+            "section-and-volume",
+            "furniture-and-clearances",
+            "materials-and-assembly",
+            "daylight-and-lighting"
+          ],
+          "evidence_type": "Site photograph",
+          "observed": "The gilded frames turn overhead. Tables and banquettes line the sides of a narrow room.",
+          "application": "Hold the room on its centreline so the eye moves up from paired tables to the ceiling.",
+          "takeaway": "Follow one material from beside the body to overhead.",
+          "check": "Sit at the wall. Sketch the point where your gaze first leaves the table.",
+          "limit": "The finish and a visible lamp give no measurement of glare or light levels.",
+          "title": "The salon",
+          "panel_path": "stories/caffe-florian/panels/02_The_salon.png",
+          "alt": "In a narrow salon, small white tables line two red benches. Gilded mirror frames and wall lamps lead the eye to gold panels overhead. The first of three small seats is highlighted inside the room."
+        },
+        {
+          "panel": 3,
+          "principles": [
+            "site-and-thresholds",
+            "program-and-circulation",
+            "furniture-and-clearances",
+            "access-and-public-life"
+          ],
+          "evidence_type": "Site photograph and seat key",
+          "observed": "A row of café chairs and a route through the arcade share one strip of cover.",
+          "application": "Keep the ceiling, door, passersby and tables in one view. Move the locator to the middle seat.",
+          "takeaway": "Give the through route as much attention as the seats.",
+          "check": "Repeat the observation with chairs occupied and a tray passing. Mark the narrowest point.",
+          "limit": "The operator confirms service here. Neither clearances nor step-free access have been verified.",
+          "title": "The arcade",
+          "panel_path": "stories/caffe-florian/panels/03_The_arcade.png",
+          "alt": "A row of café doors and tables lines one side of a covered passage. People walk beside the tables and a white globe lamp glows overhead. The middle seat is outside the room but under cover."
+        },
+        {
+          "panel": 4,
+          "principles": [
+            "site-and-thresholds",
+            "section-and-volume",
+            "acoustics-and-comfort"
+          ],
+          "evidence_type": "Site photograph and seat key",
+          "observed": "Rows of chairs run past the columns into the open square.",
+          "application": "Let the wide view show the full spread of chairs against the edge of the arcade. Label St Mark’s, the café tables and the covered walk.",
+          "takeaway": "Check the edge of overhead shelter from the seat.",
+          "check": "Visit at two times. Mark the shadow edge separately from the roof edge.",
+          "limit": "A single photograph cannot establish year-round shade, rain exposure or comfort.",
+          "title": "The piazza",
+          "panel_path": "stories/caffe-florian/panels/04_The_piazza.png",
+          "alt": "Empty café chairs stand on stone paving in Piazza San Marco. St Mark’s Basilica is ahead and a long arcade runs down the right. The third seat is beyond the covered walk, under open sky."
+        },
+        {
+          "panel": 5,
+          "principles": [
+            "section-and-volume",
+            "site-and-thresholds",
+            "furniture-and-clearances"
+          ],
+          "evidence_type": "Original schematic section",
+          "observed": "The glazed café front and the outer line of columns fall at different points in the section.",
+          "application": "Separate the café front from the outer columns in a section with three diners. Show no dimensions.",
+          "takeaway": "Draw the room edge and the cover edge separately.",
+          "check": "Sketch the same two edges at a second café. Could a table and a passing person fit between them?",
+          "limit": "The drawing is interpretive. It specifies neither dimensions nor a number of bays or tables.",
+          "title": "Where does outside begin?",
+          "panel_path": "stories/caffe-florian/panels/05_Where_does_outside_begin.png",
+          "alt": "A schematic section shows three people at café tables. From left to right, one sits inside the salon, one in the covered arcade outside the door and one past the columns in the open square. Two lines mark where the room ends and where the cover ends."
+        },
+        {
+          "panel": 6,
+          "principles": [
+            "access-and-public-life",
+            "site-and-thresholds"
+          ],
+          "evidence_type": "Historical painting and enlarged detail",
+          "observed": "A man in green stands with a cup and saucer under the colonnade.",
+          "application": "Enlarge a detail that keeps the cup, the pier, the covered passage and the open square in the same view. A linked detail makes the cup easier to spot.",
+          "takeaway": "Find the same spatial relationship in another medium.",
+          "check": "Compare the view with the arcade photograph. Circle what the artist moved to improve the view.",
+          "limit": "Canaletto enlarged the arch and omitted a pillar. The drink and its source remain unknown.",
+          "title": "The man in green",
+          "panel_path": "stories/caffe-florian/panels/06_The_man_in_green.png",
+          "alt": "Detail of Canaletto’s painting of the Procuratie Nuove, about 1756. A man in a green cloak holds a cup and saucer on the right, under the arcade beside a pillar. A circular inset enlarges the cup. To the left, people cross the sunlit square."
+        }
+      ]
     }
   ]
 }
