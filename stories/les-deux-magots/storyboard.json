@@ -1,0 +1,80 @@
+{
+  "series": "Room for Coffee",
+  "episode": "008",
+  "date": "2026-12-19",
+  "title": "Where will she sit?",
+  "place": "Les Deux Magots, Saint-Germain-des-Prés, Paris, France",
+  "question": "What can two people see together when they sit on the same side of a café table?",
+  "panels": [
+    {
+      "slug": "01_Where_will_she_sit",
+      "headline": "Where will she sit?",
+      "body": "Les Deux Magots, Paris • 1965",
+      "alt": "A woman in a pale headscarf reaches down to shake hands with someone at a small round café table. Woven chairs and the café awning frame their greeting on a Paris pavement.",
+      "photos": [
+        "greeting"
+      ],
+      "readerPrompt": "What small decision follows a greeting?",
+      "decision": "Open with the handshake, a table and an unanswered question. Keep the scarf and the clasped hands legible.",
+      "takeaway": "Look for a choice a guest can make."
+    },
+    {
+      "slug": "02_Follow_the_scarf",
+      "headline": "Follow the scarf.",
+      "body": "She’s standing across from her companion. Where would you put the second chair?",
+      "alt": "In a wider 1965 photograph of Les Deux Magots, the person wearing the light scarf stands on the pavement across from the seated person in a light jacket. A waiter walks away past a line of empty chairs.",
+      "photos": [
+        "choice"
+      ],
+      "readerPrompt": "Which side looks like the obvious place to sit?",
+      "decision": "Move back far enough to include the full row of woven seats and the walking space in front of them.",
+      "takeaway": "The place where someone stands need not be the place where they sit."
+    },
+    {
+      "slug": "03_Side_by_side",
+      "headline": "Side by side.",
+      "body": "Their chairs face the pavement. They turn their heads to face each other.",
+      "alt": "In a close view of the same terrace, the scarf and light jacket are side by side behind a single round table. The pair look at each other. The edge of the table nearest the camera is free.",
+      "photos": [
+        "pair"
+      ],
+      "readerPrompt": "What stays open when two people sit on the same side?",
+      "decision": "Crop tightly around both faces, both chair backs and the clear front edge of the table.",
+      "takeaway": "The chairs can face out even while the conversation turns inward."
+    },
+    {
+      "slug": "04_Turn_the_chairs",
+      "headline": "Turn the chairs.",
+      "body": "Across the table, you face each other. Side by side, you both face the street.",
+      "alt": "Two schematic overhead plans hold the street and a round café table in place. At left two people face each other across it. At right they sit beside one another and both arrows point toward the street. A curved line joins the pair.",
+      "photos": [],
+      "readerPrompt": "How does the view change without moving the table?",
+      "decision": "Compare two overhead plans with a fixed street edge. Woven, curved chair backs and arrows show which way the guests face.",
+      "takeaway": "A shared view is possible with a change to the seating arrangement."
+    },
+    {
+      "slug": "05_Look_past_the_table",
+      "headline": "Look past the table.",
+      "body": "An open book. A passing van. From this side of the table, the street gives you something to talk about.",
+      "alt": "A view out from under an awning at Les Deux Magots in 1965. A reader sits at left with an open book, a tray rests on a table and a delivery van and pedestrians are visible beyond the terrace.",
+      "photos": [
+        "street"
+      ],
+      "readerPrompt": "What is there to see in that direction?",
+      "decision": "Reverse the viewpoint. Let the awning, book and van place a reader inside the café looking out.",
+      "takeaway": "An outward-facing seat can make street life part of the conversation."
+    },
+    {
+      "slug": "06_Save_me_a_seat",
+      "headline": "Save me a seat.",
+      "body": "Next time you meet for coffee, try sitting beside each other. What catches your eye first?",
+      "alt": "In a 1965 street photograph, the words Aux Deux Magots appear on a dark awning at left. Customers sit behind glass and pedestrians move between the café and a newspaper kiosk. The final question invites a seating experiment.",
+      "photos": [
+        "awning"
+      ],
+      "readerPrompt": "Can you try this at another table?",
+      "decision": "End outside the café with its name still visible on the awning. Return the choice of seat to the reader.",
+      "takeaway": "Look for a shared view in a familiar café."
+    }
+  ]
+}

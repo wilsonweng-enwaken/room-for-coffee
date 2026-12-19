@@ -52,6 +52,9 @@ def replace_data(s,key,value):
     prefix='<script id="'+key+'" type="application/json">'
     return s.split(prefix)[0]+prefix+pack(value)+'</script>'+s.split(prefix)[1].split('</script>',1)[1]
 html=replace_data(html,'data',data)
+import datetime
+updated=datetime.date.fromisoformat(diary['reviewed'])
+html=re.sub(r'Room for Coffee &nbsp; / &nbsp; [0-9]+ [A-Za-z]+ [0-9]{4}',f"Room for Coffee &nbsp; / &nbsp; {updated.day} {'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()[updated.month-1]} {updated.year}",html)
 html=re.sub('Daily studies <small>[0-9]+',f'Daily studies <small>{len(cases):02d}',html)
 assert 'data:image/' not in html and str(Path.home()) not in html
 save(index,html)
@@ -73,7 +76,7 @@ for t in topics:
         c=cases[n]
         pair.append(f"[{c['city']} · panel {int(i):02d}](../../{c['applications'][int(i)-1]['panel_path']})")
     steps.extend([f"### {t['ask']}",t['principle']+' '+t['exercise'],' · '.join(pair)+' · [Topic guide](../principles.md#'+t['id']+')'])
-steps.extend(['## Seven ways to check the graphic','Use the [visual brief](../visual-brief.md) before drawing. The controls in the reader let you compare the same decision across all seven places.'])
+steps.extend(['## Seven ways to check the graphic','Use the [visual brief](../visual-brief.md) before drawing. The controls in the reader let you compare the same decision across the places in the archive.'])
 for v in accents:steps.append(f"**{v['code']} · {v['name']}** &nbsp; {v['question']} {v['test']}")
 save(p/'framework.md','\n\n'.join(steps)+'\n')
 days=['# Daily studies','[Spatial index](../README.md) · [Framework](framework.md) · [Precedents](precedents.md)','Dates indicate episode production. Each example points to a finished panel. The visual readings for earlier episodes were written after production. Tests are proposals.']

@@ -1,0 +1,85 @@
+{
+  "episode": "008",
+  "date": "2026-12-19",
+  "printed_total": 6,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "panels": [
+    {
+      "path": "stories/les-deux-magots/panels/01_Where_will_she_sit.png",
+      "bytes": 1166418,
+      "sha256": "0bd9c5d2fa18f00e952ca65225a0d0c564ce890474ba893adf2f96fe1f3643e4",
+      "blob": "4be564350ad8d8c1b4da40d582e5737ad2e3c52e",
+      "printed_index": 1,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/les-deux-magots/panels/02_Follow_the_scarf.png",
+      "bytes": 1004486,
+      "sha256": "810deef86e6bfd70143c57a0899768ce4aeee3a071a00166cb3192b0f5a3b258",
+      "blob": "75d8875cee5d7f51cde643cea326bfa129367328",
+      "printed_index": 2,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/les-deux-magots/panels/03_Side_by_side.png",
+      "bytes": 1055821,
+      "sha256": "0c8fc872c250902b00f21fb3dbbdc4a878a85a552d98d20830c819a1592617b7",
+      "blob": "45e0ac44ce6807fc83cd3732c1b0fc80b2040be5",
+      "printed_index": 3,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/les-deux-magots/panels/04_Turn_the_chairs.png",
+      "bytes": 173400,
+      "sha256": "23d43bb8676d4a61e614e474f2ddfddb014f30c4ef326fa287939c1857a85d64",
+      "blob": "88740d2376d01d1021b8af536de13b20a7a9406b",
+      "printed_index": 4,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/les-deux-magots/panels/05_Look_past_the_table.png",
+      "bytes": 1142209,
+      "sha256": "a170827ee40622e4ea81a5174b812376f2b44348e7ebc65463c80f3578c19806",
+      "blob": "e58af39e4acd4ce42cdb86a0c53323452df0e527",
+      "printed_index": 5,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/les-deux-magots/panels/06_Save_me_a_seat.png",
+      "bytes": 1005476,
+      "sha256": "a555dd5f54e17f4902823888ce2794ff981198100d95dc83a233c489cad5592e",
+      "blob": "3b5380ca11db2cff9067755d4ff75fab999676d8",
+      "printed_index": 6,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    }
+  ],
+  "caption": "caption.txt",
+  "credits": "photo-credits.md"
+}

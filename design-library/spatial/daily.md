@@ -4,6 +4,32 @@
 
 Dates indicate episode production. Each example points to a finished panel. The visual readings for earlier episodes were written after production. Tests are proposals.
 
+## 008 · Paris
+
+**2026-12-19 · Les Deux Magots, Saint-Germain-des-Prés, Paris, France**
+
+What can two people see together when they sit on the same side of a café table?
+
+The chairs face the pavement. The people turn toward one another. A different seat changes what they can see together.
+
+[Case and sources](../cases/les-deux-magots.md) · [All panels and rights](../../stories/les-deux-magots/README.md) · [Related archive view](precedents.md#p2006-02)
+
+<img src="../../stories/les-deux-magots/panels/04_Turn_the_chairs.png" width="360" alt="Turn the chairs.">
+
+Keep a small table fixed. Sketch two arrangements with enough space for knees and passing feet. The first plan is hypothetical. The cups, dimensions and gestures are illustrative.
+
+**Documented design decisions · 2026-12-19**
+
+| Visual category | Panels | What to notice | Next test |
+|---|---|---|---|
+| Color and contrast | [01](../../stories/les-deux-magots/panels/01_Where_will_she_sit.png) · [03](../../stories/les-deux-magots/panels/03_Side_by_side.png) · [04](../../stories/les-deux-magots/panels/04_Turn_the_chairs.png) · [06](../../stories/les-deux-magots/panels/06_Save_me_a_seat.png) | Lemon yellow carries the question on the cover, picks out the answer against black on 03 and fills the diagram page. The original photographs remain monochrome. The change from photograph to plan can be felt even in a quick swipe. | Make the preview grayscale. Check that the white scarf and the arrows still lead the eye. |
+| Layout and space | [02](../../stories/les-deux-magots/panels/02_Follow_the_scarf.png) · [03](../../stories/les-deux-magots/panels/03_Side_by_side.png) | Keep a line of chairs and a walking route in the wide view, then crop to the people and the near edge of their round table. A reader can locate the table in its setting and then see that its near side is open. | Cover the headline on 03. Ask which side of the table is free. |
+| Typography | [01](../../stories/les-deux-magots/panels/01_Where_will_she_sit.png) · [02](../../stories/les-deux-magots/panels/02_Follow_the_scarf.png) · [03](../../stories/les-deux-magots/panels/03_Side_by_side.png) · [04](../../stories/les-deux-magots/panels/04_Turn_the_chairs.png) · [05](../../stories/les-deux-magots/panels/05_Look_past_the_table.png) · [06](../../stories/les-deux-magots/panels/06_Save_me_a_seat.png) | A short, heavy condensed headline carries the spoken story. Small monospaced lines separate the city and date from the negative number. The archive identifiers can be read without confusing them with the order of the slides. | Show the cover at 360 pixels wide. Can a reader identify Paris, 1965 and the question? |
+| Pattern and rhythm | [02](../../stories/les-deux-magots/panels/02_Follow_the_scarf.png) · [04](../../stories/les-deux-magots/panels/04_Turn_the_chairs.png) · [06](../../stories/les-deux-magots/panels/06_Save_me_a_seat.png) | A single empty woven chair appears on 02. Curved backs return in the plan, then two empty chairs appear together on 06. The chair becomes a way to read a person’s direction even when nobody occupies it. | Hide the figures. Can a reader still identify the front of each seat? |
+| Photography and image treatment | [01](../../stories/les-deux-magots/panels/01_Where_will_she_sit.png) · [02](../../stories/les-deux-magots/panels/02_Follow_the_scarf.png) · [03](../../stories/les-deux-magots/panels/03_Side_by_side.png) · [05](../../stories/les-deux-magots/panels/05_Look_past_the_table.png) · [06](../../stories/les-deux-magots/panels/06_Save_me_a_seat.png) | Five 1965 photographs by Willem van de Poll retain the handshake, the scarf, the open edge of the table, the street and the café lettering. Each frame identifies its negative. The reader can follow the pair and check the setting against a real street view. | Look at the original negatives beside the crops. Check that the neighbouring sign is never used to identify this café. |
+| Diagrams and notation | [04](../../stories/les-deux-magots/panels/04_Turn_the_chairs.png) | Hold the street and the round table fixed in two plans. Rotate and reposition the chairs. Straight arrows show seat direction and a broken curve suggests a sideways glance. A reader can separate the direction of a chair from the way its occupant turns to talk. | Hide both captions. Ask which pair can look out together without turning their chairs. |
+| Sequence and pacing | [01](../../stories/les-deux-magots/panels/01_Where_will_she_sit.png) · [02](../../stories/les-deux-magots/panels/02_Follow_the_scarf.png) · [03](../../stories/les-deux-magots/panels/03_Side_by_side.png) · [04](../../stories/les-deux-magots/panels/04_Turn_the_chairs.png) · [05](../../stories/les-deux-magots/panels/05_Look_past_the_table.png) · [06](../../stories/les-deux-magots/panels/06_Save_me_a_seat.png) | Ask where she will sit before revealing the pair. Follow the photograph with a plan, then reverse the viewpoint toward the street. The reader makes a prediction and can try the same choice over coffee. | Remove 04. If readers miss the difference between seat and gaze, keep the plan. |
+
 ## 007 · Venice
 
 **2026-12-17 · Caffè Florian, Piazza San Marco, Venice, Italy**

@@ -64,11 +64,11 @@ Hold the seat still in the drawing while floor, roof and view change around it. 
 
 [Helsinki · panel 04](../../stories/cafe-aalto/panels/04_See_it_in_section.png) · [Venice · panel 05](../../stories/caffe-florian/panels/05_Where_does_outside_begin.png) · [Topic guide](../principles.md#section-and-volume)
 
-### How much room does a chair take?
+### Which way does the chair face?
 
-An empty chair is only its starting position. Test it with a body, a bag and a person passing. Sketch the chair tucked in and pulled out. Check clear space in person.
+A chair offers a view as well as a place to sit. Compare where a person faces with where they might turn to speak. Draw the backs of two chairs. Try both arrangements at a real table and check space for people passing behind them.
 
-[Lisbon · panel 03](../../stories/a-brasileira/panels/03_Count_the_chairs.png) · [Thiruvananthapuram · panel 04](../../stories/indian-coffee-house/panels/04_Pull_in_for_coffee.png) · [Topic guide](../principles.md#furniture-and-clearances)
+[Lisbon · panel 03](../../stories/a-brasileira/panels/03_Count_the_chairs.png) · [Paris · panel 04](../../stories/les-deux-magots/panels/04_Turn_the_chairs.png) · [Topic guide](../principles.md#furniture-and-clearances)
 
 ### What is the surface doing?
 
@@ -96,7 +96,7 @@ An invitation to sit and an accessible path to the chair are different design qu
 
 ## Seven ways to check the graphic
 
-Use the [visual brief](../visual-brief.md) before drawing. The controls in the reader let you compare the same decision across all seven places.
+Use the [visual brief](../visual-brief.md) before drawing. The controls in the reader let you compare the same decision across the places in the archive.
 
 **C · Color and contrast** &nbsp; What needs to stand out, and what can recede? Reduce the design to phone size and grayscale. Check whether every cue still has a second signal.
 

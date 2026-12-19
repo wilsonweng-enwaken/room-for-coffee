@@ -1,0 +1,111 @@
+[
+  {
+    "id": "R1",
+    "title": "Willem van de Poll • Inventory 2.24.14.02",
+    "publisher": "Nationaal Archief, The Hague",
+    "date": "2022-11-15",
+    "url": "https://www.nationaalarchief.nl/onderzoeken/archief/2.24.14.02/download/pdf#page=1",
+    "scope": "Inventory of the photographer’s negatives. Individual records below identify the Paris photographs. The sequence is an editorial arrangement.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "R2",
+    "title": "254-0434 • A greeting",
+    "publisher": "Willem van de Poll, Nationaal Archief via Wikimedia Commons",
+    "date": "1965",
+    "url": "https://commons.wikimedia.org/wiki/File:Ontmoeting_op_het_terras_van_caf%C3%A9-restaurant_Deux_Magots_in_Saint-Germain-des-Pr,_Bestanddeelnr_254-0434.jpg",
+    "scope": "01 • A handshake by a round table. The catalogue identifies a meeting, without names or times. 6 × 6 negative, CC0.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "R3",
+    "title": "254-0435 • A pause on the pavement",
+    "publisher": "Willem van de Poll, Nationaal Archief via Wikimedia Commons",
+    "date": "1965",
+    "url": "https://commons.wikimedia.org/wiki/File:Ontmoeting_op_het_terras_van_caf%C3%A9-restaurant_Deux_Magots_in_Saint-Germain-des-Pr,_Bestanddeelnr_254-0435.jpg",
+    "scope": "02 • The scarf and light jacket recur. A standing guest and the row of woven chairs give the viewer a choice to consider. 6 × 6 negative, CC0.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "R4",
+    "title": "254-0436 • Two guests seated",
+    "publisher": "Willem van de Poll, Nationaal Archief via Wikimedia Commons",
+    "date": "1965",
+    "url": "https://commons.wikimedia.org/wiki/File:Terras_van_caf%C3%A9-restaurant_Deux_Magots_in_Saint-Germain-des-Pr%C3%A9s,_Bestanddeelnr_254-0436.jpg",
+    "scope": "03 • Two chairs share a side of the table. The guests turn toward each other. This supports the second drawing in panel 04. 6 × 6 negative, CC0.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "R5",
+    "title": "254-0438 • From under the awning",
+    "publisher": "Willem van de Poll, Nationaal Archief via Wikimedia Commons",
+    "date": "1965",
+    "url": "https://commons.wikimedia.org/wiki/File:Terras_van_caf%C3%A9-restaurant_Deux_Magots_in_Saint-Germain-des-Pr%C3%A9s,_Bestanddeelnr_254-0438.jpg",
+    "scope": "05 • A reader and a van give depth to a view out. This separate photograph shows a possible view from the terrace. 6 × 6 negative, CC0.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "R6",
+    "title": "254-0634 • At the kiosk",
+    "publisher": "Willem van de Poll, Nationaal Archief via Wikimedia Commons",
+    "date": "1965",
+    "url": "https://commons.wikimedia.org/wiki/File:Terras_van_caf%C3%A9-restaurant_Deux_Magots_in_Saint-Germain-des-Pr%C3%A9s,_Bestanddeelnr_254-0634.jpg",
+    "scope": "06 • An exterior view places the Aux Deux Magots awning beside the pavement and kiosk. 6 × 6 negative, CC0.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "R7",
+    "title": "254-0633 • Two cafés along the boulevard",
+    "publisher": "Willem van de Poll, Nationaal Archief via Wikimedia Commons",
+    "date": "1965",
+    "url": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9-restaurants_in_Saint-Germain-des-Pr%C3%A9s,_Bestanddeelnr_254-0633.jpg",
+    "scope": "Location check only. The foreground awning and a second café sign further down the pavement explain the distant lettering. 6 × 6 negative, CC0.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "R8",
+    "title": "140 ans • Architecture",
+    "publisher": "Les Deux Magots",
+    "date": "Undated",
+    "url": "https://lesdeuxmagots.fr/140ans-architecture/",
+    "scope": "The café describes how its terrace evolved, including verandas and woven furniture. The account cannot date or identify the photographed chairs.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "R9",
+    "title": "Les terrasses des bistrots parisiens, p. 1",
+    "publisher": "Jean-François Tribillon, Fonciers en débat",
+    "date": "2018-01-10",
+    "url": "https://fonciers-en-debat.com/wp-content/uploads/RF21_Tribillon.pdf#page=1",
+    "scope": "Terraces can take several forms, including a line of seats facing the street. The photographs establish this particular arrangement.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "R10",
+    "title": "Paulistano chaise longue, 1957 • P2006-02",
+    "publisher": "The Pritzker Architecture Prize",
+    "date": "2006",
+    "url": "https://www.pritzkerprize.com/laureates/2006",
+    "scope": "Paulo Mendes da Rocha’s portfolio image suggests posture through a raised headrest and a bent sling. Panel 04 uses the backs of drawn chairs to signal direction. The Paris chairs are unrelated.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "R11",
+    "title": "Count the chairs • 004, panel 03",
+    "publisher": "Room for Coffee, A Brasileira, Lisbon",
+    "date": "2026-12-11",
+    "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/a-brasileira/panels/03_Count_the_chairs.png",
+    "scope": "The Lisbon plan distinguishes a bronze figure from an empty chair. In Paris the table stays fixed across two drawings while the seat positions change.",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "R12",
+    "title": "Our house",
+    "publisher": "Les Deux Magots",
+    "date": "Undated",
+    "url": "https://lesdeuxmagots.fr/en/our-house/",
+    "scope": "The operator distinguishes a street-facing veranda and a garden toward the church. Contemporary context only. The photographs establish the view used here.",
+    "checked": "2026-12-19"
+  }
+]
+

@@ -29,6 +29,7 @@ Draw the street edge, first visible or audible cue, entrance condition and first
 - **Compare what a passerby sees at the threshold with where a customer first pauses inside.** [Where does the café end? · panel 02](cases/confeitaria-colombo.md#panel-02)
 - **Find where a destination first becomes visible.** [Salon de Thé ROND · panel 01](cases/salon-de-the-rond.md#panel-01)
 - **Cross the threshold with a person before drawing the line.** [Caffè Florian · panel 01](cases/caffe-florian.md#panel-01)
+- **Look for a choice a guest can make.** [Les Deux Magots · panel 01](cases/les-deux-magots.md#panel-01)
 
 <a name="program-and-circulation"></a>
 ## Space planning, circulation and adjacencies
@@ -43,6 +44,7 @@ Draw the diner and staff paths separately. Sketch the queue, seats and service p
 - **Plan the service route and the reflected scene together where mirrors face occupied seating.** [Where does the café end? · panel 05](cases/confeitaria-colombo.md#panel-05)
 - **Destinations with similar silhouettes need another reliable cue.** [Salon de Thé ROND · panel 02](cases/salon-de-the-rond.md#panel-02)
 - **Cross the threshold with a person before drawing the line.** [Caffè Florian · panel 01](cases/caffe-florian.md#panel-01)
+- **The place where someone stands need not be the place where they sit.** [Les Deux Magots · panel 02](cases/les-deux-magots.md#panel-02)
 
 <a name="section-and-volume"></a>
 ## Section, enclosure and volume
@@ -57,6 +59,7 @@ Cut a section through one important route or seat. Mark what can be seen, what p
 - **A reflective surface can extend a seated view beyond the perceived boundary.** [Where does the café end? · panel 01](cases/confeitaria-colombo.md#panel-01)
 - **Find where a destination first becomes visible.** [Salon de Thé ROND · panel 01](cases/salon-de-the-rond.md#panel-01)
 - **Follow one material from beside the body to overhead.** [Caffè Florian · panel 02](cases/caffe-florian.md#panel-02)
+- **An outward-facing seat can make street life part of the conversation.** [Les Deux Magots · panel 05](cases/les-deux-magots.md#panel-05)
 
 <a name="furniture-and-clearances"></a>
 ## Human scale, furniture and clearances
@@ -72,6 +75,7 @@ Draw occupied and unoccupied layouts, including a pulled-out chair and a passing
 - **Check both scene and reflected fixtures from more than one occupied seat.** [Where does the café end? · panel 06](cases/confeitaria-colombo.md#panel-06)
 - **A seated view can keep a connection to circulation below.** [Salon de Thé ROND · panel 05](cases/salon-de-the-rond.md#panel-05)
 - **Follow one material from beside the body to overhead.** [Caffè Florian · panel 02](cases/caffe-florian.md#panel-02)
+- **A shared view is possible with a change to the seating arrangement.** [Les Deux Magots · panel 04](cases/les-deux-magots.md#panel-04)
 
 <a name="materials-and-assembly"></a>
 ## Materials, assemblies and detailing
@@ -85,6 +89,7 @@ Draw one representative detail. Check how it is made, cleaned and repaired, and 
 - **A visible frame helps a visitor read the position of a reflective surface.** [Where does the café end? · panel 03](cases/confeitaria-colombo.md#panel-03)
 - **Plan and eye-level view answer different route questions.** [Salon de Thé ROND · panel 04](cases/salon-de-the-rond.md#panel-04)
 - **Follow one material from beside the body to overhead.** [Caffè Florian · panel 02](cases/caffe-florian.md#panel-02)
+- **Look for a shared view in a familiar café.** [Les Deux Magots · panel 06](cases/les-deux-magots.md#panel-06)
 
 <a name="daylight-and-lighting"></a>
 ## Daylight and electric lighting
@@ -100,6 +105,7 @@ Compare daylight and electric light at the task and at eye level. Check orientat
 The source cases mainly document daylight. Electric lighting remains open for a future case with fixture, task, control and night-use evidence.
 - **Find where a destination first becomes visible.** [Salon de Thé ROND · panel 01](cases/salon-de-the-rond.md#panel-01)
 - **Follow one material from beside the body to overhead.** [Caffè Florian · panel 02](cases/caffe-florian.md#panel-02)
+- **An outward-facing seat can make street life part of the conversation.** [Les Deux Magots · panel 05](cases/les-deux-magots.md#panel-05)
 
 <a name="acoustics-and-comfort"></a>
 ## Acoustics and environmental comfort
@@ -111,6 +117,7 @@ Listen at comparable positions. If performance matters, measure under documented
 - **Evaluate a sound at the listening position and ask how it affects conversation as well as what it masks.** [A waterfall on 53rd Street · panel 04](cases/paley-park.md#panel-04)
 - **Study a material detail by what it does at the occupant’s position.** [The next table is uphill · panel 05](cases/indian-coffee-house.md#panel-05)
 - **Check the edge of overhead shelter from the seat.** [Caffè Florian · panel 04](cases/caffe-florian.md#panel-04)
+- **An outward-facing seat can make street life part of the conversation.** [Les Deux Magots · panel 05](cases/les-deux-magots.md#panel-05)
 
 <a name="access-and-public-life"></a>
 ## Accessibility and public life
@@ -124,6 +131,7 @@ Trace an accessible arrival and a choice of seating from the public route. Check
 - **The position, orientation and apparent availability of a seat can communicate an invitation.** [A poet saves you a seat · panel 01](cases/a-brasileira.md#panel-01)
 - **Give a recognizable landmark and the next route decision.** [Salon de Thé ROND · panel 06](cases/salon-de-the-rond.md#panel-06)
 - **Give the through route as much attention as the seats.** [Caffè Florian · panel 03](cases/caffe-florian.md#panel-03)
+- **Look for a choice a guest can make.** [Les Deux Magots · panel 01](cases/les-deux-magots.md#panel-01)
 
 ## Professional practice references
 

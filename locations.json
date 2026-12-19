@@ -117,5 +117,22 @@
     "summary": "At Caffè Florian a waiter can bring your coffee to three places. A step through the door takes you outside. It takes another crossing to reach the sky.",
     "gallery": "stories/caffe-florian/README.md",
     "frame_count": 6
+  },
+  {
+    "id": "les-deux-magots",
+    "episode": "008",
+    "title": "Where will she sit?",
+    "place": "Les Deux Magots, Saint-Germain-des-Prés, Paris, France",
+    "label": "Les Deux Magots · Paris",
+    "date": "2026-12-19",
+    "coordinates": [
+      2.33306,
+      48.85407
+    ],
+    "location_source": "https://mapcarta.com/N251699775",
+    "place_source": "https://lesdeuxmagots.fr/en/our-house/",
+    "summary": "The chairs face the pavement. The people turn toward one another. A different seat changes what they can see together.",
+    "gallery": "stories/les-deux-magots/README.md",
+    "frame_count": 6
   }
 ]

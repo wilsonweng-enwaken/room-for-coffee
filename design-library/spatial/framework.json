@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewed": "2026-12-17",
+  "reviewed": "2026-12-19",
   "process": [
     [
       "Ask from a seat",
@@ -97,12 +97,12 @@
       "question": "Lay out furniture with the body, the direction a chair faces and the space people need when the chair is occupied.",
       "test": "Draw occupied and unoccupied layouts, including a pulled-out chair and a passing person. Check service access and the applicable clearances.",
       "short": "Furniture",
-      "ask": "How much room does a chair take?",
-      "principle": "An empty chair is only its starting position. Test it with a body, a bag and a person passing.",
-      "exercise": "Sketch the chair tucked in and pulled out. Check clear space in person.",
+      "ask": "Which way does the chair face?",
+      "principle": "A chair offers a view as well as a place to sit. Compare where a person faces with where they might turn to speak.",
+      "exercise": "Draw the backs of two chairs. Try both arrangements at a real table and check space for people passing behind them.",
       "pair": [
         "004:3",
-        "003:4"
+        "008:4"
       ],
       "refs": [
         "P2006-02",
