@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-28",
   "process": [
     [
       "Ask from a seat",
@@ -59,16 +59,17 @@
       "question": "Map activities and who needs to move between them, including diners, staff and people passing through.",
       "test": "Draw the diner and staff paths separately. Sketch the queue, seats and service points together, then test the overlap at busy times.",
       "short": "Circulation",
-      "ask": "Can I pass while you sit?",
-      "principle": "Draw the person who stops beside the person still moving.",
-      "exercise": "Trace both paths. Circle the places where someone has to give way.",
+      "ask": "Can you see how to get there?",
+      "principle": "Mark the point a visitor sees first, then trace the route they actually take.",
+      "exercise": "In Tokyo the café is up above. In Hong Kong the tables are hidden. Where is the first turn?",
       "pair": [
-        "003:4",
-        "006:3"
+        "006:3",
+        "009:5"
       ],
       "refs": [
-        "P2000-09",
-        "P2006-07"
+        "P2024-06",
+        "P2006-07",
+        "P2000-09"
       ],
       "tags": "plan flow queue waiter service access ramp movement crossing bridge aisle adjacency"
     },

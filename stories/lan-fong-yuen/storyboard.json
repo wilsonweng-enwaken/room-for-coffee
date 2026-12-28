@@ -1,0 +1,80 @@
+{
+  "series": "Room for Coffee",
+  "episode": "009",
+  "date": "2026-12-28",
+  "title": "Is this the whole café?",
+  "place": "Lan Fong Yuen 蘭芳園, 2 Gage Street, Central, Hong Kong",
+  "question": "How do you find a table when all you can see is a takeaway window?",
+  "panels": [
+    {
+      "slug": "01_The_whole_cafe",
+      "headline": "Is this the whole café?",
+      "body": "Lan Fong Yuen · Central, Hong Kong",
+      "alt": "Shoppers gather beside a fruit stall and a small metal café with a green bench. A silver sign bears the red characters 蘭芳園 above the name Lan Fong Yuen.",
+      "photos": [
+        "market"
+      ],
+      "readerPrompt": "How large does this café look?",
+      "decision": "Place the name and district beside a street photograph before asking the question. Leave the waiting people in the frame.",
+      "takeaway": "The counter looks small enough to be the entire café."
+    },
+    {
+      "slug": "02_The_coffee_stall",
+      "headline": "It started with coffee.",
+      "body": "In the 1950s, workers perched on low stools at this street stall for a quick coffee and a bite to eat before heading back to work.",
+      "alt": "A close view of the service window and low wooden stools. Beside the photograph, a line drawing shows a cup, saucer and small stool.",
+      "photos": [
+        "window"
+      ],
+      "readerPrompt": "Why is there furniture on the pavement?",
+      "decision": "Move from the street to a tight crop of the counter. Draw a stool and a cup at the scale of a person’s break.",
+      "takeaway": "A coffee break once fitted on the street. The stools in this 2018 photograph are not dated to the 1950s."
+    },
+    {
+      "slug": "03_Between_the_menus",
+      "headline": "Look between the menus.",
+      "body": "To the left of the window, a narrow passage leads past the stall.",
+      "alt": "In a 2008 street photograph, an arrow points into the narrow gap between two menu boards to the left of the metal counter.",
+      "photos": [
+        "doorway"
+      ],
+      "readerPrompt": "Where would you go to find a table?",
+      "decision": "Point to the actual floor gap in the 2008 photograph. Leave both menu boards visible.",
+      "takeaway": "The window and the way in are separate openings."
+    },
+    {
+      "slug": "04_The_dining_room",
+      "headline": "A room full of tables.",
+      "body": "The stall grew into a cha chaan teng, a Hong Kong diner. The counter stayed on the street.",
+      "alt": "Inside Lan Fong Yuen on the same date in 2008, diners sit close together around tables. A worker and shelves of cups are visible under a low ceiling.",
+      "photos": [
+        "diner"
+      ],
+      "readerPrompt": "What was hidden from the street?",
+      "decision": "Expand to the full width using WiNG’s interior photograph from the same date as panel 03.",
+      "takeaway": "A small street frontage can conceal a busy dining room."
+    },
+    {
+      "slug": "05_Two_ways_in",
+      "headline": "One stall, two stops.",
+      "body": "For takeaway, stop at the window. For a table, walk beside the stall into the room behind it.",
+      "alt": "An original cutaway shows a street counter and a dining room behind it. A short line stops at the window. A second route follows the left side of the stall to the tables. The drawing is schematic.",
+      "photos": [],
+      "readerPrompt": "Where does each route end?",
+      "decision": "Draw the two choices together with a cutaway, distinct line patterns and words. Show the tables symbolically.",
+      "takeaway": "Separate the stopping point for the cup from the path to a table. The diagram is interpretive."
+    },
+    {
+      "slug": "06_Coffee_and_tea",
+      "headline": "Coffee or tea? Both.",
+      "body": "A yuenyeung blends coffee with milk tea. Would you take yours to the street or find a table inside?",
+      "alt": "A wider street view from 2025 shows a customer beside the green stall, an opening next to the fruit shop and the café window. The characters 鴛鴦 name a blend of coffee and milk tea.",
+      "photos": [
+        "return"
+      ],
+      "readerPrompt": "Where would you have your yuenyeung?",
+      "decision": "Return to the street view with a local drink and a choice of where to have it. Keep both openings visible.",
+      "takeaway": "Try reading the front of another café by tracing where a drink and a person can go."
+    }
+  ]
+}

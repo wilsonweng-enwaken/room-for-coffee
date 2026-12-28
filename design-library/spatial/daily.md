@@ -4,6 +4,32 @@
 
 Dates indicate episode production. Each example points to a finished panel. The visual readings for earlier episodes were written after production. Tests are proposals.
 
+## 009 · Hong Kong
+
+**2026-12-28 · Lan Fong Yuen 蘭芳園, 2 Gage Street, Central, Hong Kong**
+
+How do you find a table when all you can see is a takeaway window?
+
+The window is easy to spot. Between two menu boards, a passage leads to a room full of tables.
+
+[Case and sources](../cases/lan-fong-yuen.md) · [All panels and rights](../../stories/lan-fong-yuen/README.md) · [Related archive view](precedents.md#p2024-06)
+
+<img src="../../stories/lan-fong-yuen/panels/05_Two_ways_in.png" width="360" alt="One stall, two stops.">
+
+Trace each path from the street and find the first stopping point. The cutaway has no surveyed dimensions. The tables and fittings are illustrative.
+
+**Documented design decisions · 2026-12-28**
+
+| Visual category | Panels | What to notice | Next test |
+|---|---|---|---|
+| Color and contrast | [01](../../stories/lan-fong-yuen/panels/01_The_whole_cafe.png) · [03](../../stories/lan-fong-yuen/panels/03_Between_the_menus.png) · [05](../../stories/lan-fong-yuen/panels/05_Two_ways_in.png) | Borrow the green paint of the bench and the red of the shop lettering. Use red again for the turn toward the dining room. The same colour helps connect the arrow at the door to the longer route in the drawing. | Check the routes without colour. A continuous line and a broken line should still separate them. |
+| Layout and space | [02](../../stories/lan-fong-yuen/panels/02_The_coffee_stall.png) · [03](../../stories/lan-fong-yuen/panels/03_Between_the_menus.png) · [05](../../stories/lan-fong-yuen/panels/05_Two_ways_in.png) | Put the counter beside an enlarged object study. Move back far enough in the next photograph to show the gap just to its left. Readers can place the window and the passage next to each other before they see a diagram. | Hide the arrow. Can a reader locate the gap in both the photograph and the drawing? |
+| Typography | [01](../../stories/lan-fong-yuen/panels/01_The_whole_cafe.png) · [05](../../stories/lan-fong-yuen/panels/05_Two_ways_in.png) · [06](../../stories/lan-fong-yuen/panels/06_Coffee_and_tea.png) | Pair local characters with English names. On the closing page the characters move from identifying the café to identifying a drink. Readers can match the lettering to a sign or menu while following the English story. | Check that 蘭芳園 and 鴛鴦 remain distinct at the width of a phone. |
+| Pattern and rhythm | [01](../../stories/lan-fong-yuen/panels/01_The_whole_cafe.png) · [02](../../stories/lan-fong-yuen/panels/02_The_coffee_stall.png) · [06](../../stories/lan-fong-yuen/panels/06_Coffee_and_tea.png) | Keep the green bench as the recurring landmark. A close view of a wooden stool interrupts the two views across the market. Changing scale helps the reader notice furniture that disappears among the signs in a wide view. | Ask which two objects frame the stall after a quick swipe. |
+| Photography and image treatment | [01](../../stories/lan-fong-yuen/panels/01_The_whole_cafe.png) · [02](../../stories/lan-fong-yuen/panels/02_The_coffee_stall.png) · [03](../../stories/lan-fong-yuen/panels/03_Between_the_menus.png) · [04](../../stories/lan-fong-yuen/panels/04_The_dining_room.png) · [06](../../stories/lan-fong-yuen/panels/06_Coffee_and_tea.png) | Keep separate dates with the photographs. Pair WiNG’s exterior and interior from 21 March 2008 without splicing the two views. A reader can cross the threshold while recognising that the wider story spans several years. | Check the two menu boards and the opening against the 2008 original before applying the arrow. |
+| Diagrams and notation | [03](../../stories/lan-fong-yuen/panels/03_Between_the_menus.png) · [05](../../stories/lan-fong-yuen/panels/05_Two_ways_in.png) | Show where the counter stands in front of the room. Draw one short approach to the window and one longer approach beside the stall. A reader can distinguish a sightline to service from a route into the café. | Cover the legend and ask where each person stops. Check that neither path goes through the metal counter. |
+| Sequence and pacing | [01](../../stories/lan-fong-yuen/panels/01_The_whole_cafe.png) · [02](../../stories/lan-fong-yuen/panels/02_The_coffee_stall.png) · [03](../../stories/lan-fong-yuen/panels/03_Between_the_menus.png) · [04](../../stories/lan-fong-yuen/panels/04_The_dining_room.png) · [05](../../stories/lan-fong-yuen/panels/05_Two_ways_in.png) · [06](../../stories/lan-fong-yuen/panels/06_Coffee_and_tea.png) | Start with the small façade, move in on the counter and find the gap. Reveal the room in a photograph before explaining it with a drawing. The answer changes how much of the street the reader notices on the last page. | Show only 01 and 06. Then add 03 and ask what changed in the reading of the street. |
+
 ## 008 · Paris
 
 **2026-12-19 · Les Deux Magots, Saint-Germain-des-Prés, Paris, France**

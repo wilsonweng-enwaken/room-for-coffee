@@ -1,0 +1,92 @@
+[
+  {
+    "id": "R1",
+    "title": "A family account of the original stall",
+    "publisher": "Hactl · interview with co-owner Lum Chun-yip",
+    "date": "2018-06",
+    "url": "https://www.hactl.com/en/stories/lan-fong-yuen-an-internationally-renowned-brand-sitting-on-the-street-corner",
+    "scope": "Early service of coffee and snacks, workers on low stools and the transition to a Hong Kong diner. No claim about who invented a drink.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "R2",
+    "title": "Gage Street · from counter to tables",
+    "publisher": "Jamie Lloyd · J3 Private Tours Hong Kong",
+    "date": "2026-03-29",
+    "url": "https://www.j3consultantshongkong.com/j3c-blog/lan-fong-yuen-milk-tea-stall-in-hong-kong-simply-iconic",
+    "scope": "Local account of takeaway service, the entrance by the grocer, tables behind the stall and the coffee and tea blend. Opening arrangements may change.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "R3",
+    "title": "Lan Fong Yuen · Central",
+    "publisher": "Hong Kong Tourism Board",
+    "date": "Undated",
+    "url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-lan-fong-yuen.html",
+    "scope": "Location and type of establishment. The spatial interpretation uses dated photographs.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "R4",
+    "title": "A little house in a box · 盒中小屋饮品店",
+    "publisher": "@bgcbuildingarc · Instagram",
+    "date": "Undated",
+    "url": "https://www.instagram.com/reel/DhYfj68S4GS/",
+    "scope": "Reviewed in Safari. A transparent frontage frames a small gable, then a timber hatch frames the person pouring a green drink. The location tag does not establish the architect or operator. Study only.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "R5",
+    "title": "P2024-06 · Hiroshima Nishi Fire Station, 2000",
+    "publisher": "The Pritzker Architecture Prize · Riken Yamamoto · photo Tomio Ohashi",
+    "date": "2024",
+    "url": "https://www.pritzkerprize.com/laureates/riken-yamamoto",
+    "scope": "A layered glass façade makes work visible to the street. Compare seeing inside with getting inside. A portfolio example of the 2024 laureate, with no attribution of the Hong Kong café to him.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "R6",
+    "title": "Photo 01 · Market street",
+    "publisher": "N509FZ · Wikimedia Commons",
+    "date": "2019-03-08",
+    "url": "https://commons.wikimedia.org/?curid=77186257",
+    "scope": "CC BY-SA 4.0 · Keep the shoppers, both red-letter signs, the green bench and the stall next door. The standing figures make the counter look small.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "R7",
+    "title": "Photo 02 · Stools at the counter",
+    "publisher": "N509FZ · Wikimedia Commons",
+    "date": "2018-10-12",
+    "url": "https://commons.wikimedia.org/?curid=73568820",
+    "scope": "CC BY-SA 4.0 · Enlarge the small opening, ledge and wooden stools. The red tea-room sign and green paint guide the eye back to panel 01.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "R8",
+    "title": "Photo 03 · The entrance",
+    "publisher": "WiNG · Wikimedia Commons",
+    "date": "2008-03-21",
+    "url": "https://commons.wikimedia.org/?curid=3760554",
+    "scope": "CC BY 3.0 · Keep the gap between the two freestanding menu boards, the corner of the counter and a strip of paving.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "R9",
+    "title": "Photo 04 · Inside the diner",
+    "publisher": "WiNG · Wikimedia Commons",
+    "date": "2008-03-21",
+    "url": "https://commons.wikimedia.org/?curid=3760605",
+    "scope": "CC BY 3.0 · Show the low ceiling, groups at the tables and the work area behind them. Keep the cups visible.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "R10",
+    "title": "Photo 06 · The market in 2025",
+    "publisher": "Safoule 2558 LausldM · Wikimedia Commons",
+    "date": "2025-02-10",
+    "url": "https://commons.wikimedia.org/?curid=159509454",
+    "scope": "CC0 · Return to the market. Keep the fruit stall, entrance, person at the counter and green bench in one view.",
+    "checked": "2026-12-28"
+  }
+]

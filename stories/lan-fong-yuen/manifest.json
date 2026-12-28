@@ -1,0 +1,85 @@
+{
+  "episode": "009",
+  "date": "2026-12-28",
+  "printed_total": 6,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "panels": [
+    {
+      "path": "stories/lan-fong-yuen/panels/01_The_whole_cafe.png",
+      "bytes": 2282786,
+      "sha256": "8d0e603c7be62d1bbf30a05223dc947b0e298017106e45f27e3d4aa70f488fb5",
+      "blob": "d4e0fb4140f740f7e8c4179a3edfa22c5afda567",
+      "printed_index": 1,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/lan-fong-yuen/panels/02_The_coffee_stall.png",
+      "bytes": 1052276,
+      "sha256": "d90d959bab1b4de21f4e9bbf4ae14c921110a3813fef83a5216599c37adf0913",
+      "blob": "7cf52c064b3367fbbcd7247e6587f6797d3b97e1",
+      "printed_index": 2,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/lan-fong-yuen/panels/03_Between_the_menus.png",
+      "bytes": 1881028,
+      "sha256": "74db084afd0ade7a85c1b154642205007d37758df3f1f6613a99614d778926c1",
+      "blob": "4620fc533663a303884c0aafab1fe8f6b5353e1b",
+      "printed_index": 3,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/lan-fong-yuen/panels/04_The_dining_room.png",
+      "bytes": 1911648,
+      "sha256": "4eca4fcd6695ddf123de4004a8f7996576b753dc9be1397a7e7eb8034c1e9c66",
+      "blob": "f682637c99924e3cb4b19382ebe724e380ad360f",
+      "printed_index": 4,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/lan-fong-yuen/panels/05_Two_ways_in.png",
+      "bytes": 248800,
+      "sha256": "fe1afb5b9aa192717259d69f9d59935266e640998c669c1ea69256b89b77efa3",
+      "blob": "a06c11f81f1019bf248081e5576bad084f4345b8",
+      "printed_index": 5,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "stories/lan-fong-yuen/panels/06_Coffee_and_tea.png",
+      "bytes": 1874178,
+      "sha256": "55dc91ff28b43e70fec36b2ed02b24b10701bd9eaea4b0a594b01c558119362f",
+      "blob": "830cf5671af114fc2fa484f78f87ee6843044879",
+      "printed_index": 6,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    }
+  ],
+  "caption": "caption.txt",
+  "credits": "photo-credits.md"
+}

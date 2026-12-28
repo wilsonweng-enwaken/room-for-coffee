@@ -25,4 +25,5 @@ Illustrated stories about the rooms, corners and public spaces where people stop
 - **Salon de Thé ROND, The National Art Center, Tokyo, Japan** · [006 · How do you get up there?](stories/salon-de-the-rond/README.md)
 - **Caffè Florian, Piazza San Marco, Venice, Italy** · [007 · One coffee, three ceilings.](stories/caffe-florian/README.md)
 - **Les Deux Magots, Saint-Germain-des-Prés, Paris, France** · [008 · Where will she sit?](stories/les-deux-magots/README.md)
+- **Lan Fong Yuen 蘭芳園, 2 Gage Street, Central, Hong Kong** · [009 · Is this the whole café?](stories/lan-fong-yuen/README.md)
 <!-- room-story-index:end -->

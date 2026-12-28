@@ -52,11 +52,11 @@ A doorway, a change in sound and the end of a canopy can mark different boundari
 
 [Venice · panel 05](../../stories/caffe-florian/panels/05_Where_does_outside_begin.png) · [New York · panel 02](../../stories/paley-park/panels/02_Leave_the_sidewalk.png) · [Topic guide](../principles.md#site-and-thresholds)
 
-### Can I pass while you sit?
+### Can you see how to get there?
 
-Draw the person who stops beside the person still moving. Trace both paths. Circle the places where someone has to give way.
+Mark the point a visitor sees first, then trace the route they actually take. In Tokyo the café is up above. In Hong Kong the tables are hidden. Where is the first turn?
 
-[Thiruvananthapuram · panel 04](../../stories/indian-coffee-house/panels/04_Pull_in_for_coffee.png) · [Tokyo · panel 03](../../stories/salon-de-the-rond/panels/03_Across_from_Gallery_2E.png) · [Topic guide](../principles.md#program-and-circulation)
+[Tokyo · panel 03](../../stories/salon-de-the-rond/panels/03_Across_from_Gallery_2E.png) · [Hong Kong · panel 05](../../stories/lan-fong-yuen/panels/05_Two_ways_in.png) · [Topic guide](../principles.md#program-and-circulation)
 
 ### What is overhead?
 

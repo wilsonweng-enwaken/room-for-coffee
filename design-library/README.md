@@ -4,6 +4,12 @@
 
 Open the downloaded HTML in a browser. The interactive cutaway, search and comparison tools work locally. The public reader loads finished panels from this repository and links to the original portfolios. The pages below can also be read directly on GitHub.
 
+## Hong Kong · Is this the whole café?
+
+[<img src="../stories/lan-fong-yuen/panels/05_Two_ways_in.png" width="310" alt="Two ways to approach the Gage Street stall.">](cases/lan-fong-yuen.md)
+
+[Lan Fong Yuen](../stories/lan-fong-yuen/README.md) · [Find the doorway](cases/lan-fong-yuen.md) · Compare the view from the street with the tables inside.
+
 ## Paris · Where will she sit?
 
 [<img src="../stories/les-deux-magots/panels/04_Turn_the_chairs.png" width="310" alt="Two drawings of chairs around a small table facing one another or the street.">](cases/les-deux-magots.md)
@@ -22,7 +28,7 @@ Open the downloaded HTML in a browser. The interactive cutaway, search and compa
 | --- | --- |
 | [Framework](spatial/framework.md) | Follow one question from a person’s seat through a plan, section or cutaway to a test in a second place. |
 | [Eight spatial principles](principles.md) | Compare arrival, circulation, enclosure, furniture, materials, light, comfort and public life. |
-| [Daily studies](spatial/daily.md) | Look up 47 finished panels across eight places. Compare 56 graphic decisions with their limits and next tests. |
+| [Daily studies](spatial/daily.md) | Look up 53 finished panels across nine places. Compare 63 graphic decisions with their limits and next tests. |
 | [Pritzker portfolios](spatial/precedents.md) | Find 600 source views across 30 award years. Identify the medium and original context of a reference. |
 | [Visual design library](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites) | Use the same seven checks for images, diagrams, text and storytelling across both archives. |
 
@@ -40,7 +46,8 @@ Open the downloaded HTML in a browser. The interactive cutaway, search and compa
 | [006 · How do you get up there?](cases/salon-de-the-rond.md) | Salon de Thé ROND, The National Art Center, Tokyo, Japan | [Pinacoteca · bridge photograph](https://www.archdaily.com/894758/pinacoteca-do-estado-de-sao-paulo-paulo-mendes-da-rocha-plus-eduardo-colonelli-plus-weliton-ricoy-torres) | Separate daily reference undocumented | Circulation, section and volume, wayfinding, daylight |
 | [007 · One coffee, three ceilings.](cases/caffe-florian.md) | Caffè Florian, Venice, Italy | [Kéré · Serpentine Pavilion 2017, P2022-07](https://www.pritzkerprize.com/laureates/diebedo-francis-kere) | [Café Aalto · panel 04](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/cafe-aalto/panels/04_See_it_in_section.png) · editorial selection | Enclosure, public life and the covered threshold |
 | [008 · Where will she sit?](cases/les-deux-magots.md) | Les Deux Magots, Paris, France | [Paulistano chaise, P2006-02](https://www.pritzkerprize.com/laureates/2006) | [Lisbon · panel 03](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/a-brasileira/panels/03_Count_the_chairs.png) · editorial selection | Furniture, sightlines, public life |
+| [009 · Is this the whole café?](cases/lan-fong-yuen.md) | Lan Fong Yuen, Central, Hong Kong | [Riken Yamamoto, P2024-06](https://www.pritzkerprize.com/laureates/riken-yamamoto) | [@bgcbuildingarc · serving window](https://www.instagram.com/reel/DhYfj68S4GS/) | Circulation and thresholds |
 
-The eight cases cover all 47 finished panels. Each case links to the built site evidence, a named precedent, the exact panel that applies the idea, and a test for another project. Daily references are dated where documented. Finished examples link to the original episode artwork.
+The nine cases cover all 53 finished panels. Each case links to the built site evidence, a named precedent, the exact panel that applies the idea, and a test for another project. Daily references are dated where documented. Finished examples link to the original episode artwork.
 
 The architectural precedents include work from the laureates’ wider portfolios. Daily references may be design communication studies. Observe the site and excerpts in their original context before transferring a lesson.

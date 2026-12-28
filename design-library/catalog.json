@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-12-19",
+  "checked": "2026-12-28",
   "series": "Room for Coffee",
   "visual_design": {
     "brief": "design-library/visual-brief.md",
@@ -1328,6 +1328,170 @@
           "takeaway": "Look for a shared view in a familiar café.",
           "check": "Try sitting beside a friend. Look for the first thing you both notice.",
           "limit": "The archival image cannot establish which chairs are available today."
+        }
+      ]
+    },
+    {
+      "episode": "009",
+      "title": "Is this the whole café?",
+      "date": "2026-12-28",
+      "question": "How do you find a table when all you can see is a takeaway window?",
+      "place": "Lan Fong Yuen 蘭芳園, 2 Gage Street, Central, Hong Kong",
+      "slug": "lan-fong-yuen",
+      "credits": "N509FZ, WiNG and Safoule 2558 LausldM · Wikimedia Commons. Five photographs from 2008 to 2025. The exterior and interior pair by WiNG dates to 21 March 2008. Panels 01 and 02 are available under CC BY-SA 4.0.",
+      "daily": {
+        "status": "documented",
+        "creator": "@bgcbuildingarc",
+        "title": "盒中小屋饮品店 · A little house inside a box",
+        "url": "https://www.instagram.com/reel/DhYfj68S4GS/",
+        "date_note": "Viewed 28 December 2026. The original publication date is unconfirmed.",
+        "lesson": "A glazed frontage surrounds a gabled room. A smaller window frames the server and a close view follows the pour.",
+        "used": "Move from street to counter, then open the view back out to the hidden room. The Hong Kong stall has a different history and material palette."
+      },
+      "precedent": {
+        "title": "Hiroshima Nishi Fire Station · 2000",
+        "credits": "Riken Yamamoto, 2024 Pritzker laureate. Photograph by Tomio Ohashi.",
+        "reference": "P2024-06 · A red stair seen through a grid of glazing.",
+        "url": "https://www.pritzkerprize.com/laureates/riken-yamamoto",
+        "award": "https://www.pritzkerprize.com/laureates/riken-yamamoto",
+        "lesson": "Passersby can see the work inside the fire station. At the diner, the opening reveals service but the route to a table takes a second look. This is an editorial comparison."
+      },
+      "examples": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "site": [
+        [
+          "A family account of the original stall",
+          "https://www.hactl.com/en/stories/lan-fong-yuen-an-internationally-renowned-brand-sitting-on-the-street-corner"
+        ],
+        [
+          "Gage Street · from counter to tables",
+          "https://www.j3consultantshongkong.com/j3c-blog/lan-fong-yuen-milk-tea-stall-in-hong-kong-simply-iconic"
+        ],
+        [
+          "Lan Fong Yuen · Central",
+          "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-lan-fong-yuen.html"
+        ],
+        [
+          "Photo 03 · The entrance",
+          "https://commons.wikimedia.org/?curid=3760554"
+        ],
+        [
+          "Photo 04 · Inside the diner",
+          "https://commons.wikimedia.org/?curid=3760605"
+        ],
+        [
+          "Photo credits and licences",
+          "../stories/lan-fong-yuen/photo-credits.md"
+        ]
+      ],
+      "applications": [
+        {
+          "panel": 1,
+          "title": "Is this the whole café?",
+          "alt": "Shoppers gather beside a fruit stall and a small metal café with a green bench. A silver sign bears the red characters 蘭芳園 above the name Lan Fong Yuen.",
+          "panel_path": "stories/lan-fong-yuen/panels/01_The_whole_cafe.png",
+          "principles": [
+            "site-and-thresholds",
+            "materials-and-assembly",
+            "access-and-public-life"
+          ],
+          "evidence_type": "Photograph · 2019",
+          "observed": "A bench, metal panels and red signs stand among shoppers and market produce.",
+          "application": "Place the name and district beside a street photograph before asking the question. Leave the waiting people in the frame.",
+          "takeaway": "The counter looks small enough to be the entire café.",
+          "check": "Identify the first opening you would walk toward.",
+          "limit": "The crowd does not establish the length of a queue."
+        },
+        {
+          "panel": 2,
+          "title": "It started with coffee.",
+          "alt": "A close view of the service window and low wooden stools. Beside the photograph, a line drawing shows a cup, saucer and small stool.",
+          "panel_path": "stories/lan-fong-yuen/panels/02_The_coffee_stall.png",
+          "principles": [
+            "furniture-and-clearances",
+            "materials-and-assembly",
+            "site-and-thresholds"
+          ],
+          "evidence_type": "Photograph and illustration · 2018 view",
+          "observed": "Low stools rest on the green bench under the window.",
+          "application": "Move from the street to a tight crop of the counter. Draw a stool and a cup at the scale of a person’s break.",
+          "takeaway": "A coffee break once fitted on the street. The stools in this 2018 photograph are not dated to the 1950s.",
+          "check": "Look for furniture that can move outside at opening time.",
+          "limit": "The stools in the picture date from a later photograph than the story of the original coffee stall."
+        },
+        {
+          "panel": 3,
+          "title": "Look between the menus.",
+          "alt": "In a 2008 street photograph, an arrow points into the narrow gap between two menu boards to the left of the metal counter.",
+          "panel_path": "stories/lan-fong-yuen/panels/03_Between_the_menus.png",
+          "principles": [
+            "program-and-circulation",
+            "site-and-thresholds",
+            "access-and-public-life"
+          ],
+          "evidence_type": "Photograph · March 2008",
+          "observed": "A dark floor gap appears to the left of the service window.",
+          "application": "Point to the actual floor gap in the 2008 photograph. Leave both menu boards visible.",
+          "takeaway": "The window and the way in are separate openings.",
+          "check": "Cover the arrow. Can you still spot the entrance?",
+          "limit": "The boards in a 2008 view cannot confirm the clear width today."
+        },
+        {
+          "panel": 4,
+          "title": "A room full of tables.",
+          "alt": "Inside Lan Fong Yuen on the same date in 2008, diners sit close together around tables. A worker and shelves of cups are visible under a low ceiling.",
+          "panel_path": "stories/lan-fong-yuen/panels/04_The_dining_room.png",
+          "principles": [
+            "section-and-volume",
+            "furniture-and-clearances",
+            "daylight-and-lighting",
+            "acoustics-and-comfort"
+          ],
+          "evidence_type": "Photograph · March 2008",
+          "observed": "Electric lights hang above groups of diners in the low room.",
+          "application": "Expand to the full width using WiNG’s interior photograph from the same date as panel 03.",
+          "takeaway": "A small street frontage can conceal a busy dining room.",
+          "check": "Locate the place where a worker can reach the tables.",
+          "limit": "The photograph cannot tell us how loud or warm the room felt."
+        },
+        {
+          "panel": 5,
+          "title": "One stall, two stops.",
+          "alt": "An original cutaway shows a street counter and a dining room behind it. A short line stops at the window. A second route follows the left side of the stall to the tables. The drawing is schematic.",
+          "panel_path": "stories/lan-fong-yuen/panels/05_Two_ways_in.png",
+          "principles": [
+            "program-and-circulation",
+            "site-and-thresholds",
+            "section-and-volume",
+            "access-and-public-life"
+          ],
+          "evidence_type": "Original schematic cutaway",
+          "observed": "The short line ends at the window. The longer line continues beside the stall.",
+          "application": "Draw the two choices together with a cutaway, distinct line patterns and words. Show the tables symbolically.",
+          "takeaway": "Separate the stopping point for the cup from the path to a table. The diagram is interpretive.",
+          "check": "Trace each path from the street and find the first stopping point.",
+          "limit": "The cutaway has no surveyed dimensions. The tables and fittings are illustrative."
+        },
+        {
+          "panel": 6,
+          "title": "Coffee or tea? Both.",
+          "alt": "A wider street view from 2025 shows a customer beside the green stall, an opening next to the fruit shop and the café window. The characters 鴛鴦 name a blend of coffee and milk tea.",
+          "panel_path": "stories/lan-fong-yuen/panels/06_Coffee_and_tea.png",
+          "principles": [
+            "site-and-thresholds",
+            "program-and-circulation",
+            "access-and-public-life"
+          ],
+          "evidence_type": "Photograph · 2025",
+          "observed": "A figure stands beside the stall. The entrance and counter share the same street edge.",
+          "application": "Return to the street view with a local drink and a choice of where to have it. Keep both openings visible.",
+          "takeaway": "Try reading the front of another café by tracing where a drink and a person can go.",
+          "check": "Compare the 2025 street with the 2008 view. What still marks the entrance?",
+          "limit": "The drink is a menu example. Nobody pictured is identified as ordering it."
         }
       ]
     }

@@ -134,5 +134,22 @@
     "summary": "The chairs face the pavement. The people turn toward one another. A different seat changes what they can see together.",
     "gallery": "stories/les-deux-magots/README.md",
     "frame_count": 6
+  },
+  {
+    "id": "lan-fong-yuen",
+    "episode": "009",
+    "title": "Is this the whole café?",
+    "place": "Lan Fong Yuen 蘭芳園, 2 Gage Street, Central, Hong Kong",
+    "label": "Lan Fong Yuen",
+    "date": "2026-12-28",
+    "coordinates": [
+      114.153881,
+      22.282713
+    ],
+    "location_source": "https://commons.wikimedia.org/?curid=159509454",
+    "place_source": "https://www.j3consultantshongkong.com/j3c-blog/lan-fong-yuen-milk-tea-stall-in-hong-kong-simply-iconic",
+    "summary": "The window is easy to spot. Between two menu boards, a passage leads to a room full of tables.",
+    "gallery": "stories/lan-fong-yuen/README.md",
+    "frame_count": 6
   }
 ]

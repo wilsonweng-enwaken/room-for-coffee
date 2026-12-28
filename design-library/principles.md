@@ -30,6 +30,7 @@ Draw the street edge, first visible or audible cue, entrance condition and first
 - **Find where a destination first becomes visible.** [Salon de Thé ROND · panel 01](cases/salon-de-the-rond.md#panel-01)
 - **Cross the threshold with a person before drawing the line.** [Caffè Florian · panel 01](cases/caffe-florian.md#panel-01)
 - **Look for a choice a guest can make.** [Les Deux Magots · panel 01](cases/les-deux-magots.md#panel-01)
+- **The counter looks small enough to be the entire café.** [Lan Fong Yuen · panel 01](cases/lan-fong-yuen.md#panel-01)
 
 <a name="program-and-circulation"></a>
 ## Space planning, circulation and adjacencies
@@ -45,6 +46,7 @@ Draw the diner and staff paths separately. Sketch the queue, seats and service p
 - **Destinations with similar silhouettes need another reliable cue.** [Salon de Thé ROND · panel 02](cases/salon-de-the-rond.md#panel-02)
 - **Cross the threshold with a person before drawing the line.** [Caffè Florian · panel 01](cases/caffe-florian.md#panel-01)
 - **The place where someone stands need not be the place where they sit.** [Les Deux Magots · panel 02](cases/les-deux-magots.md#panel-02)
+- **Separate the stopping point for the cup from the path to a table. The diagram is interpretive.** [Lan Fong Yuen · panel 05](cases/lan-fong-yuen.md#panel-05)
 
 <a name="section-and-volume"></a>
 ## Section, enclosure and volume
@@ -60,6 +62,7 @@ Cut a section through one important route or seat. Mark what can be seen, what p
 - **Find where a destination first becomes visible.** [Salon de Thé ROND · panel 01](cases/salon-de-the-rond.md#panel-01)
 - **Follow one material from beside the body to overhead.** [Caffè Florian · panel 02](cases/caffe-florian.md#panel-02)
 - **An outward-facing seat can make street life part of the conversation.** [Les Deux Magots · panel 05](cases/les-deux-magots.md#panel-05)
+- **A small street frontage can conceal a busy dining room.** [Lan Fong Yuen · panel 04](cases/lan-fong-yuen.md#panel-04)
 
 <a name="furniture-and-clearances"></a>
 ## Human scale, furniture and clearances
@@ -76,6 +79,7 @@ Draw occupied and unoccupied layouts, including a pulled-out chair and a passing
 - **A seated view can keep a connection to circulation below.** [Salon de Thé ROND · panel 05](cases/salon-de-the-rond.md#panel-05)
 - **Follow one material from beside the body to overhead.** [Caffè Florian · panel 02](cases/caffe-florian.md#panel-02)
 - **A shared view is possible with a change to the seating arrangement.** [Les Deux Magots · panel 04](cases/les-deux-magots.md#panel-04)
+- **A coffee break once fitted on the street. The stools in this 2018 photograph are not dated to the 1950s.** [Lan Fong Yuen · panel 02](cases/lan-fong-yuen.md#panel-02)
 
 <a name="materials-and-assembly"></a>
 ## Materials, assemblies and detailing
@@ -90,6 +94,7 @@ Draw one representative detail. Check how it is made, cleaned and repaired, and 
 - **Plan and eye-level view answer different route questions.** [Salon de Thé ROND · panel 04](cases/salon-de-the-rond.md#panel-04)
 - **Follow one material from beside the body to overhead.** [Caffè Florian · panel 02](cases/caffe-florian.md#panel-02)
 - **Look for a shared view in a familiar café.** [Les Deux Magots · panel 06](cases/les-deux-magots.md#panel-06)
+- **The counter looks small enough to be the entire café.** [Lan Fong Yuen · panel 01](cases/lan-fong-yuen.md#panel-01)
 
 <a name="daylight-and-lighting"></a>
 ## Daylight and electric lighting
@@ -106,6 +111,7 @@ The source cases mainly document daylight. Electric lighting remains open for a 
 - **Find where a destination first becomes visible.** [Salon de Thé ROND · panel 01](cases/salon-de-the-rond.md#panel-01)
 - **Follow one material from beside the body to overhead.** [Caffè Florian · panel 02](cases/caffe-florian.md#panel-02)
 - **An outward-facing seat can make street life part of the conversation.** [Les Deux Magots · panel 05](cases/les-deux-magots.md#panel-05)
+- **A small street frontage can conceal a busy dining room.** [Lan Fong Yuen · panel 04](cases/lan-fong-yuen.md#panel-04)
 
 <a name="acoustics-and-comfort"></a>
 ## Acoustics and environmental comfort
@@ -118,6 +124,7 @@ Listen at comparable positions. If performance matters, measure under documented
 - **Study a material detail by what it does at the occupant’s position.** [The next table is uphill · panel 05](cases/indian-coffee-house.md#panel-05)
 - **Check the edge of overhead shelter from the seat.** [Caffè Florian · panel 04](cases/caffe-florian.md#panel-04)
 - **An outward-facing seat can make street life part of the conversation.** [Les Deux Magots · panel 05](cases/les-deux-magots.md#panel-05)
+- **A small street frontage can conceal a busy dining room.** [Lan Fong Yuen · panel 04](cases/lan-fong-yuen.md#panel-04)
 
 <a name="access-and-public-life"></a>
 ## Accessibility and public life
@@ -132,6 +139,7 @@ Trace an accessible arrival and a choice of seating from the public route. Check
 - **Give a recognizable landmark and the next route decision.** [Salon de Thé ROND · panel 06](cases/salon-de-the-rond.md#panel-06)
 - **Give the through route as much attention as the seats.** [Caffè Florian · panel 03](cases/caffe-florian.md#panel-03)
 - **Look for a choice a guest can make.** [Les Deux Magots · panel 01](cases/les-deux-magots.md#panel-01)
+- **The counter looks small enough to be the entire café.** [Lan Fong Yuen · panel 01](cases/lan-fong-yuen.md#panel-01)
 
 ## Professional practice references
 
