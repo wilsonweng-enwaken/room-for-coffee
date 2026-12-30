@@ -1,0 +1,372 @@
+{
+  "updated": "2026-12-30",
+  "target": 20,
+  "years": 48,
+  "people": 55,
+  "left": 40,
+  "missing": 211,
+  "entries": [
+    {
+      "id": "P2026",
+      "used": [],
+      "episode": "010",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2025",
+      "used": [],
+      "episode": "011",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2024",
+      "used": [
+        "009"
+      ],
+      "episode": "",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2023",
+      "used": [],
+      "episode": "012",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2022",
+      "used": [
+        "007"
+      ],
+      "episode": "",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2021",
+      "used": [],
+      "episode": "013",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2020",
+      "used": [],
+      "episode": "014",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2019",
+      "used": [],
+      "episode": "015",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2018",
+      "used": [],
+      "episode": "016",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2017",
+      "used": [
+        "002"
+      ],
+      "episode": "",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2016",
+      "used": [],
+      "episode": "017",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2015",
+      "used": [],
+      "episode": "018",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2014",
+      "used": [],
+      "episode": "019",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2013",
+      "used": [],
+      "episode": "020",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2012",
+      "used": [],
+      "episode": "021",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2011",
+      "used": [],
+      "episode": "022",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2010",
+      "used": [
+        "005"
+      ],
+      "episode": "",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2009",
+      "used": [],
+      "episode": "023",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2008",
+      "used": [],
+      "episode": "024",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2007",
+      "used": [
+        "004"
+      ],
+      "episode": "",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2006",
+      "used": [
+        "006",
+        "008"
+      ],
+      "episode": "",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2005",
+      "used": [],
+      "episode": "025",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2004",
+      "used": [],
+      "episode": "026",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2003",
+      "used": [],
+      "episode": "027",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2002",
+      "used": [],
+      "episode": "028",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2001",
+      "used": [],
+      "episode": "029",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P2000",
+      "used": [
+        "003"
+      ],
+      "episode": "",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P1999",
+      "used": [],
+      "episode": "030",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P1998",
+      "used": [
+        "004"
+      ],
+      "episode": "",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P1997",
+      "used": [
+        "001"
+      ],
+      "episode": "",
+      "count": 20,
+      "gap": 0
+    },
+    {
+      "id": "P1996",
+      "used": [],
+      "episode": "031",
+      "count": 10,
+      "gap": 10
+    },
+    {
+      "id": "P1995",
+      "used": [],
+      "episode": "032",
+      "count": 10,
+      "gap": 10
+    },
+    {
+      "id": "P1994",
+      "used": [],
+      "episode": "033",
+      "count": 8,
+      "gap": 12
+    },
+    {
+      "id": "P1993",
+      "used": [],
+      "episode": "034",
+      "count": 10,
+      "gap": 10
+    },
+    {
+      "id": "P1992",
+      "used": [],
+      "episode": "035",
+      "count": 8,
+      "gap": 12
+    },
+    {
+      "id": "P1991",
+      "used": [],
+      "episode": "036",
+      "count": 7,
+      "gap": 13
+    },
+    {
+      "id": "P1990",
+      "used": [],
+      "episode": "037",
+      "count": 10,
+      "gap": 10
+    },
+    {
+      "id": "P1989",
+      "used": [],
+      "episode": "038",
+      "count": 7,
+      "gap": 13
+    },
+    {
+      "id": "P1988B",
+      "used": [],
+      "episode": "039",
+      "count": 10,
+      "gap": 10
+    },
+    {
+      "id": "P1988N",
+      "used": [],
+      "episode": "040",
+      "count": 6,
+      "gap": 14
+    },
+    {
+      "id": "P1987",
+      "used": [],
+      "episode": "041",
+      "count": 8,
+      "gap": 12
+    },
+    {
+      "id": "P1986",
+      "used": [],
+      "episode": "042",
+      "count": 7,
+      "gap": 13
+    },
+    {
+      "id": "P1985",
+      "used": [],
+      "episode": "043",
+      "count": 9,
+      "gap": 11
+    },
+    {
+      "id": "P1984",
+      "used": [],
+      "episode": "044",
+      "count": 10,
+      "gap": 10
+    },
+    {
+      "id": "P1983",
+      "used": [],
+      "episode": "045",
+      "count": 10,
+      "gap": 10
+    },
+    {
+      "id": "P1982",
+      "used": [],
+      "episode": "046",
+      "count": 10,
+      "gap": 10
+    },
+    {
+      "id": "P1981",
+      "used": [],
+      "episode": "047",
+      "count": 9,
+      "gap": 11
+    },
+    {
+      "id": "P1980",
+      "used": [],
+      "episode": "048",
+      "count": 10,
+      "gap": 10
+    },
+    {
+      "id": "P1979",
+      "used": [],
+      "episode": "049",
+      "count": 10,
+      "gap": 10
+    }
+  ]
+}

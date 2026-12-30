@@ -2,6 +2,12 @@
 
 17 December 2026 · Arch & Coffee · [Spatial principles](principles.md) · [Seven visual categories](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites#seven-ways-into-the-archive) · [Inspiration links](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites/examples) · [Daily design reviews](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites/reviews)
 
+## Choose the next laureate
+
+[Open the rotation](spatial/rotation.md) before selecting the café. Study the newest unused Pritzker profile and work back to 1979. Read one exact view and describe a single architectural decision. Turn it into a question someone could answer over coffee. Find a real setting where the evidence makes that decision visible. Separate the architect of the reference from the designer of the coffee space. Verify both when they coincide.
+
+Keep joint laureates together. The independent 1988 awards have separate entries. Earlier credits count. A proposal stays open until the finished case enters the archive. If evidence for the proposed café is thin, change the café and keep the same lesson. With each episode, add newly verified views, prioritising missing drawings and credits. Keep the accompanying graphic lesson distinct.
+
 ## Begin with the person
 
 Write one sentence about something a person can do, see, hear or wonder while having coffee. Turn it into a spatial question the reader can answer by the end. Pick the site photographs and one explanatory view before fixing a palette or choosing a layout. Let the story determine the number of images. Six is a useful starting point.

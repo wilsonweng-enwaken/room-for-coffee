@@ -4,6 +4,10 @@
 
 Open the downloaded HTML in a browser. The interactive cutaway, search and comparison tools work locally. The public reader loads finished panels from this repository and links to the original portfolios. The pages below can also be read directly on GitHub.
 
+## One laureate, one question, one room
+
+[Work down the Pritzker list](spatial/rotation.md) from the newest unused profile. Select **Laureate rotation** in the reader to search by architect, building or café. Check the number of missing references before adding a view. [The opening London brief](spatial/london-2014.md) shows how the weight of a stone can lead to a question about a seat.
+
 ## Hong Kong · Is this the whole café?
 
 [<img src="../stories/lan-fong-yuen/panels/05_Two_ways_in.png" width="310" alt="Two ways to approach the Gage Street stall.">](cases/lan-fong-yuen.md)
@@ -29,7 +33,7 @@ Open the downloaded HTML in a browser. The interactive cutaway, search and compa
 | [Framework](spatial/framework.md) | Follow one question from a person’s seat through a plan, section or cutaway to a test in a second place. |
 | [Eight spatial principles](principles.md) | Compare arrival, circulation, enclosure, furniture, materials, light, comfort and public life. |
 | [Daily studies](spatial/daily.md) | Look up 53 finished panels across nine places. Compare 63 graphic decisions with their limits and next tests. |
-| [Pritzker portfolios](spatial/precedents.md) | Find 600 source views across 30 award years. Identify the medium and original context of a reference. |
+| [Pritzker portfolios](spatial/precedents.md) | Browse the full prize history from 1979, including both 1988 portfolios. Identify the medium and original context of a reference. |
 | [Visual design library](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites) | Use the same seven checks for images, diagrams, text and storytelling across both archives. |
 
 [Start here](START_HERE.md) · [Design brief](visual-brief.md) · [Inspiration links](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites/examples) · [Principles by topic](principles.md) · [Agent-readable catalog](catalog.json) · [Room for Coffee stories](../README.md)

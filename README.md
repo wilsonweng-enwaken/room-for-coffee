@@ -21,7 +21,7 @@ Zoom into a region or country and select a label to read the story.
 
 ## Design library
 
-[**The spatial index**](design-library/README.md) · [Framework](design-library/spatial/framework.md) · [Principles](design-library/principles.md) · [Daily studies](design-library/spatial/daily.md) · [600 reference views](design-library/spatial/precedents.md)
+[**The spatial index**](design-library/README.md) · [Framework](design-library/spatial/framework.md) · [Principles](design-library/principles.md) · [Daily studies](design-library/spatial/daily.md) · [Pritzker rotation](design-library/spatial/rotation.md) · [Portfolio views since 1979](design-library/spatial/precedents.md)
 
 [Interactive spatial index · Download HTML](https://github.com/wilsonweng-enwaken/room-for-coffee/raw/refs/heads/main/design-library/index.html) · Open the downloaded file in a browser to compare seats, filter examples and search the archive.
 

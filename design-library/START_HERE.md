@@ -2,6 +2,12 @@
 
 Use these records to study the design of real spaces and learn how to explain a spatial decision with a photograph, sketch or diagram. The archive carries the evidence and reasoning between projects and agents.
 
+## Choose the next laureate
+
+[Open the rotation](spatial/rotation.md) before selecting the café. Study the newest unused Pritzker profile and work back to 1979. Read one exact view and describe a single architectural decision. Turn it into a question someone could answer over coffee. Find a real setting where the evidence makes that decision visible. Separate the architect of the reference from the designer of the coffee space. Verify both when they coincide.
+
+Keep joint laureates together. The independent 1988 awards have separate entries. Earlier credits count. A proposal stays open until the finished case enters the archive. If evidence for the proposed café is thin, change the café and keep the same lesson. With each episode, add newly verified views, prioritising missing drawings and credits. Keep the accompanying graphic lesson distinct.
+
 ## Before storyboarding
 
 Follow the [design brief](visual-brief.md) and inspect the [inspiration examples](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites/examples) before choosing a visual treatment. Pair the architectural question with an explicit graphic decision. Check the actual panels against the seven visual categories and save the results with the existing spatial study.
